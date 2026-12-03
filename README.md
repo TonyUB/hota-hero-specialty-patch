@@ -6,12 +6,12 @@
 
 <p align="center"><sub><a href="docs/EXPERIENCE_ACCESS.md">开发经验资料访问与借阅申请 / Development Experience Access Request</a></sub></p>
 
-<p align="center"><strong>当前版本 / Latest：1.8</strong> · <strong>历史版本 / History：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md">1.73</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md">1.71</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md">1.61</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md">1.6</a></p>
+<p align="center"><strong>当前版本 / Latest：1.80</strong> · <strong>历史版本 / History：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.8/README.md">1.8（挽昼 / Sunbringers）</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md">1.73</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md">1.71</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md">1.61</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md">1.6</a></p>
 
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-**当前版本下载：** [HOTA_NEW_HERO_V1.8.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.8.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.8_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.8_HERO_HANDBOOK.docx)
+**当前版本下载：** [HOTA_NEW_HERO_V1.80.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.80.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx)
 
 [全局按钮说明](docs/GLOBAL_OPTIONS.md)
 
@@ -79,6 +79,34 @@
 | <img src="assets/wanzhou/throw.png" width="64" alt="掷光"> | 掷光 | 目标 2 层残痕 | 掷出盾牌击中一队敌军后收回，造成该部队生命上限 25% 的伤害。 |
 
 ---
+### 克拉斯
+
+<p><img src="assets/klas/portrait.png" alt="克拉斯头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/specialty.png" alt="圣龙特长图标" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="魔法书" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/slow.png" alt="迟缓大法" height="72"></p>
+
+**英雄简介：** 在尼贡的术士眼中，黑龙已是地底力量的巅峰，但克拉斯却将目光投向了传说中的圣龙。为了通过召唤之门触及这份禁忌之力，他钻研出了一套惨烈至极的古老献祭仪式。只要能换来一条圣龙的降临，他会毫不犹豫地将一整座城镇彻底夷平，并连同城中的生命和财富付之一炬。
+
+**英雄阵营：** 地下城阵营；替换原鹰眼术特长英雄吉恩。
+
+**特长效果：** 圣龙——克拉斯无法挖掘，但是可以焚毁城镇，并通过献祭至少一只龙族和足量驻扎在城中的驻军以及金币与资源（资源算5点，每100金币算1点，累计1000点），召唤一条圣龙。
+
+**初始兵力：** 1 赤龙。
+
+**职业：** 妖术师
+
+**四维：** 0/0/3/2
+
+**初始技能：** 初级智慧术 / 初级火系魔法。
+
+**初始装备：** 魔法书（初始魔法为迟缓大法）。
+
+#### 圣龙使用说明
+
+- 让克拉斯站在己方城门，用「焚毁」按钮代替挖掘。右键查看该城上排部队与当前国库的贡献。献祭前须撤出驻防英雄，再把祭品放入上排。
+- 驻军按兵种基础生命值贡献，至少须有一只龙族。六种资源每份计 5 点，金币每满 100 计 1 点。合计达到 1000 点并确认后，清空上排驻军和全部金币、资源，包括超额部分。圣龙以游戏内的碧龙加入克拉斯部队。
+- 废墟仅保留酒馆，收入为零。玩家可以访问酒馆，上排禁止驻防和驻兵，城镇列表持续标记红叉。电脑占领并完成重建后，城镇恢复正常，玩家夺回后可再次献祭。
+- 撤退后从酒馆重新招募，克拉斯只带 1 个洞穴人。
+
+---
 ### 姬嘉
 
 <p><img src="assets/portraits/kija.png" alt="头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/kija.png" alt="寒冰之剑特长图标" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="魔法书" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spells/ice-bolt.png" alt="冰弹" height="72"></p>
@@ -102,7 +130,7 @@
 #### 寒冰之剑使用说明
 
 - 装备寒冰之剑可施放凛冬裁决。这是消耗 24 点魔法值的 4 级水系战斗魔法，冻结可受影响的敌军 3 回合。冻结单位受到首次兵种物理攻击时，伤害增加 25%，随后解除冻结。
-- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.8_HERO_HANDBOOK.docx)。
+- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx)。
 - 姬嘉持剑时，中级／高级符文术在开战时额外叠加 3／6 层符文。中级／高级气系魔法使己方部队速度 +1／+2。
 - 周一酒馆自然刷新时，姬嘉只保留原有的寒冰之剑。
 
@@ -497,7 +525,7 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-**Current version:** [Download HOTA_NEW_HERO_V1.8.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.8.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.8_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.8_HERO_HANDBOOK.docx)
+**Current version:** [Download HOTA_NEW_HERO_V1.80.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.80.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx)
 
 [Global Options Guide](docs/GLOBAL_OPTIONS.md#global-options)
 
@@ -565,6 +593,34 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 | <img src="assets/wanzhou/throw.png" width="64" alt="Light Throw"> | Light Throw | 2 Scars on the target | Throws her shield at an enemy stack and catches it on return. Deals damage equal to 25% of the stack’s maximum health. |
 
 ---
+### Klas
+
+<p><img src="assets/klas/portrait.png" alt="Klas portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/specialty.png" alt="Azure Dragon specialty icon" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="Spell Book" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/slow.png" alt="Slow" height="72"></p>
+
+**Hero biography:** To the warlocks of Nighon, black dragons are the pinnacle of power beneath the earth, but Klas has set his sights on the legendary Azure Dragon. To reach this forbidden power through the Portal of Summoning, he devised a brutal ritual of sacrifice. If it would bring forth an Azure Dragon, he would level an entire town without hesitation and consign its lives and wealth to the flames.
+
+**Hero faction:** Dungeon. Replaces Geon, the Eagle Eye specialist.
+
+**Specialty effect:** Azure Dragon — Klas cannot dig, but he can burn down a town and summon one Azure Dragon by sacrificing at least one dragon, enough troops stationed in the town, and gold and resources (5 points per unit of resource, 1 point per 100 gold, 1,000 points in total).
+
+**Starting army:** 1 Red Dragon.
+
+**Class:** Warlock
+
+**Primary stats:** 0/0/3/2
+
+**Starting skills:** Basic Wisdom / Basic Fire Magic.
+
+**Starting equipment:** Spell Book (starts with Slow).
+
+#### Azure Dragon Rules
+
+- Stand Klas at the entrance of an owned town and click Burn Town in place of Dig. Right-click it to check the upper garrison row and treasury contributions. Move any garrisoned hero out before leaving the sacrificial troops in the upper row.
+- Troops contribute their base HP, and the garrison must include at least one dragon. Each unit of any of the six resources adds 5 points. Each full 100 gold adds 1 point. At 1,000 points, confirming consumes the entire garrison and treasury, including any surplus, and adds one Azure Dragon to Klas's army.
+- Ruins retain only their tavern and earn no income. Players can visit the tavern, while the upper row forbids stationing heroes or troops. The town list marks ruins with a red X. Once the AI captures and rebuilds the town, its normal functions return. Recapture it to perform the ritual again.
+- When rehired from a tavern after retreating, Klas brings one Troglodyte.
+
+---
 ### Kija
 
 <p><img src="assets/portraits/kija.png" alt="Portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/kija.png" alt="Sword of Frost specialty" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="Spellbook" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spells/ice-bolt.png" alt="Ice Bolt" height="72"></p>
@@ -588,7 +644,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 #### Sword of Frost Guide
 
 - Equipping the Sword of Frost grants Winter Judgment, a level-4 Water combat spell costing 24 spell points. It freezes eligible enemy stacks for 3 rounds. The first creature physical attack against a frozen stack deals 25% more damage and breaks the freeze.
-- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.8_HERO_HANDBOOK.docx) lists each skill and its bonuses.
+- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx) lists each skill and its bonuses.
 - While wielding the sword, Advanced/Expert Runes adds 3/6 rune stacks at combat start, and Advanced/Expert Air Magic gives friendly creatures +1/+2 Speed.
 - The Monday tavern refresh no longer gives Kija a second Sword of Frost.
 

@@ -1,0 +1,438 @@
+{
+  "version": "1.80",
+  "release_date": "2026-12-02",
+  "game": "HotA 1.8.0 Chinese HD",
+  "parent_release": "v1.8",
+  "zip": "HOTA_NEW_HERO_V1.80.zip",
+  "sha256": "d52b09186670e490c919867efd9e48c71befc0c2dad97de95feac2a6ea50a9a7",
+  "runtime_files": {
+    "Data/AzBurn.def": {
+      "bytes": 5092,
+      "sha256": "2f498801d0b600de79c392f4afc10455a171d36a59a4b0c21c0c773a1f652e32"
+    },
+    "Data/AzDunB.def": {
+      "bytes": 202104,
+      "sha256": "199153ae076fb33ae939bc26ac31d41bd558530d4862152940164cbd10eba1c4"
+    },
+    "Data/AzDunR.def": {
+      "bytes": 17609,
+      "sha256": "56c46d49e6ddd8cdf43f2b2dfa6666710a928eeeb06b144e128d723ebbd48d54"
+    },
+    "Data/AzT00B.def": {
+      "bytes": 147717,
+      "sha256": "7ce18ea2755db335f09643e42351dcaecb719384e45b578a6645dae4cbef13ae"
+    },
+    "Data/AzT00R.def": {
+      "bytes": 16087,
+      "sha256": "0c5a7c6ecda653c4da9c8867f441227174174ae6aaf4690b5980acc3063eab20"
+    },
+    "Data/AzT01B.def": {
+      "bytes": 189561,
+      "sha256": "edc579ed0b70f3b0ec65485f862f0d73989e85b07793c2d94b73e9937ae83eb6"
+    },
+    "Data/AzT01R.def": {
+      "bytes": 18353,
+      "sha256": "cd915b5d601ab2f07d8bc3bf49fd44303ceb9f5abc1f50e06e562321478c5c15"
+    },
+    "Data/AzT02B.def": {
+      "bytes": 128078,
+      "sha256": "01ce440e3ca1c933df00887dd7407f041a7b33baac09a2cbf272e2f2ac4ab441"
+    },
+    "Data/AzT02R.def": {
+      "bytes": 12032,
+      "sha256": "5657382d7614f739378f5f2963b6e104fbaafde5a1bd845ab75dd29e8e8a11cb"
+    },
+    "Data/AzT03B.def": {
+      "bytes": 160753,
+      "sha256": "871ad23b7cedd6ee501f61e7118e6282b60a167c48299de7b62f5e854375e288"
+    },
+    "Data/AzT03R.def": {
+      "bytes": 15336,
+      "sha256": "795abc95432787b7a033668ca3fee464a2180fd4d5f27dd54d59b1767aff10c5"
+    },
+    "Data/AzT04B.def": {
+      "bytes": 148512,
+      "sha256": "a31bb2868822e7c554a16b94e2a49f43940e5b589ac0249f1f2956aab65f4024"
+    },
+    "Data/AzT04R.def": {
+      "bytes": 14219,
+      "sha256": "d3911734d36296e42795b888d889895c229c08503830cc9c5b569dc9bd88897f"
+    },
+    "Data/AzT06B.def": {
+      "bytes": 156819,
+      "sha256": "37befead5859fbf84ea7519440cddbb6d47f64983661e6ee95dab75417b72600"
+    },
+    "Data/AzT06R.def": {
+      "bytes": 16985,
+      "sha256": "adb6a479af5e8d50c98100ef335546891624190f62091ae1caba30846966595b"
+    },
+    "Data/AzT07B.def": {
+      "bytes": 179988,
+      "sha256": "88976a867338225ac86e04ee6281deaa128457e70ca1b7f215b42794bf906bf5"
+    },
+    "Data/AzT07R.def": {
+      "bytes": 18070,
+      "sha256": "a12a322a05bd139a5210af7d7d69475d23228f338faefdd455c02e8819ea8eb0"
+    },
+    "Data/AzT08B.def": {
+      "bytes": 136239,
+      "sha256": "214260c530aa59e9f2de9863c964cf7bdf938dbb1b3dfb4ba577207346669231"
+    },
+    "Data/AzT08R.def": {
+      "bytes": 14929,
+      "sha256": "60f8d6b7c672140acb1c726340a30ed8cbc8e8e439312c96f8ef3cacc45f1565"
+    },
+    "Data/AzT09B.def": {
+      "bytes": 185570,
+      "sha256": "c0d12b610db7bc7ec8ffb263f83f3b31b0d17b97ed71504c16865aa37e74d1e5"
+    },
+    "Data/AzT09R.def": {
+      "bytes": 21146,
+      "sha256": "723593cee1bbca23a36db56f60ad394ddf1f013dc0f3d3c8e84ec17517e0cf11"
+    },
+    "Data/AzT10B.def": {
+      "bytes": 181808,
+      "sha256": "c9e46409d63ecd89a2bd1d4e8b60bc0419bbbd9413379e9ea2a84f8e017a3c47"
+    },
+    "Data/AzT10R.def": {
+      "bytes": 16855,
+      "sha256": "7091bc02de215964d6249fda140b92a232f80852027a98e0db80bf02035be5b7"
+    },
+    "Data/AzT11B.def": {
+      "bytes": 156090,
+      "sha256": "9110798c5d4ec5cd76b8f9732aee5a50925700c1917de5737015ac3776f62982"
+    },
+    "Data/AzT11R.def": {
+      "bytes": 17155,
+      "sha256": "fdf4957a18aeb9f3eb9efb0689f786cfb9b6b207af7d21dea6b1e810ff17d726"
+    },
+    "Data/AzV00B.def": {
+      "bytes": 142174,
+      "sha256": "a0d42204b3eee93dc6e214ba937e52310cc86e6a50bc5a139eb94aac503faf51"
+    },
+    "Data/AzV00R.def": {
+      "bytes": 16087,
+      "sha256": "0c5a7c6ecda653c4da9c8867f441227174174ae6aaf4690b5980acc3063eab20"
+    },
+    "Data/AzV01B.def": {
+      "bytes": 153848,
+      "sha256": "775be3f488c7e7d008d7e6a113ceb32f2ebf7ffd7b8fd4c3715c0bc6a9cbe063"
+    },
+    "Data/AzV01R.def": {
+      "bytes": 18353,
+      "sha256": "cd915b5d601ab2f07d8bc3bf49fd44303ceb9f5abc1f50e06e562321478c5c15"
+    },
+    "Data/AzV02B.def": {
+      "bytes": 118669,
+      "sha256": "b1593f652ccc5ac96751bf6d67c96b800d0f9e9a3e16b98ad598c7b7ad705d9e"
+    },
+    "Data/AzV02R.def": {
+      "bytes": 12032,
+      "sha256": "5657382d7614f739378f5f2963b6e104fbaafde5a1bd845ab75dd29e8e8a11cb"
+    },
+    "Data/AzV03B.def": {
+      "bytes": 129021,
+      "sha256": "31322186289bcf8345f00aebe97ea889e5adacadf153a7dba6218b589ba7cca2"
+    },
+    "Data/AzV03R.def": {
+      "bytes": 15336,
+      "sha256": "795abc95432787b7a033668ca3fee464a2180fd4d5f27dd54d59b1767aff10c5"
+    },
+    "Data/AzV04B.def": {
+      "bytes": 132744,
+      "sha256": "66d26d665dc370a1d08cea909489b9f13fbec5916515b6eb871e400d1f1633e1"
+    },
+    "Data/AzV04R.def": {
+      "bytes": 14219,
+      "sha256": "d3911734d36296e42795b888d889895c229c08503830cc9c5b569dc9bd88897f"
+    },
+    "Data/AzV05B.def": {
+      "bytes": 140351,
+      "sha256": "378cf2d17c8d7f576ca2148e5e2505d39494ff4d809d66f788396e702df60199"
+    },
+    "Data/AzV05R.def": {
+      "bytes": 17609,
+      "sha256": "56c46d49e6ddd8cdf43f2b2dfa6666710a928eeeb06b144e128d723ebbd48d54"
+    },
+    "Data/AzV06B.def": {
+      "bytes": 146289,
+      "sha256": "67ea1859c39617134ac5adafb901b76d2e34c95811411a6b23dd85e2bcd6c654"
+    },
+    "Data/AzV06R.def": {
+      "bytes": 16985,
+      "sha256": "adb6a479af5e8d50c98100ef335546891624190f62091ae1caba30846966595b"
+    },
+    "Data/AzV07B.def": {
+      "bytes": 147161,
+      "sha256": "f1baf9d58e185034a467e851dc0b94e4efdb1122e8de8b31a1f22ddfbedd5590"
+    },
+    "Data/AzV07R.def": {
+      "bytes": 18070,
+      "sha256": "a12a322a05bd139a5210af7d7d69475d23228f338faefdd455c02e8819ea8eb0"
+    },
+    "Data/AzV08B.def": {
+      "bytes": 145173,
+      "sha256": "f8c5cfbdc2a2df01cd1aaacfbe959b18f7a073a95bb999d9f55efeafa7adb28a"
+    },
+    "Data/AzV08R.def": {
+      "bytes": 14929,
+      "sha256": "60f8d6b7c672140acb1c726340a30ed8cbc8e8e439312c96f8ef3cacc45f1565"
+    },
+    "Data/AzV09B.def": {
+      "bytes": 164452,
+      "sha256": "e3dd9c80c9ec33953fcfa483edfddcd3cad52a7264cf1263e2b3c13f6a51b5f4"
+    },
+    "Data/AzV09R.def": {
+      "bytes": 21146,
+      "sha256": "723593cee1bbca23a36db56f60ad394ddf1f013dc0f3d3c8e84ec17517e0cf11"
+    },
+    "Data/AzV10B.def": {
+      "bytes": 152758,
+      "sha256": "36f6c2a1ad1712bc6a1d74cbbf0e0e6eb2501e176b8cbd7723d4d718b7001304"
+    },
+    "Data/AzV10R.def": {
+      "bytes": 16855,
+      "sha256": "7091bc02de215964d6249fda140b92a232f80852027a98e0db80bf02035be5b7"
+    },
+    "Data/AzV11B.def": {
+      "bytes": 144304,
+      "sha256": "639d7d2717571ee2a57c819c3419e2149be9feb9e63ced0dee278a2bc387125d"
+    },
+    "Data/AzV11R.def": {
+      "bytes": 17155,
+      "sha256": "fdf4957a18aeb9f3eb9efb0689f786cfb9b6b207af7d21dea6b1e810ff17d726"
+    },
+    "Data/CCHYDR.DEF": {
+      "bytes": 538036,
+      "sha256": "3597726f77ae554edc175b1502868cacea17a3c7c29ecf1475ae13b1356a19ea"
+    },
+    "Data/CCHYDRA.DEF": {
+      "bytes": 538036,
+      "sha256": "3597726f77ae554edc175b1502868cacea17a3c7c29ecf1475ae13b1356a19ea"
+    },
+    "Data/CHYDRA.DEF": {
+      "bytes": 427804,
+      "sha256": "3c0df5e1e8272663f8a6f944eefc2017af71a928bb7657a89c5f58ecff8e7d1f"
+    },
+    "Data/HPL002Kn.PCX": {
+      "bytes": 4506,
+      "sha256": "e3ef2cca1d81c9194f896dec771fa689baad435f4f9363cf41d592aea5a8f2ed"
+    },
+    "Data/HPL005EL.PCX": {
+      "bytes": 5466,
+      "sha256": "6a3f6e6957b763cbc8c41935e6b4675cfd2cc07171296e35e03609e15acc60cd"
+    },
+    "Data/HPL028DR.PCX": {
+      "bytes": 5456,
+      "sha256": "fc9701d8d03220bfc706cd45ff502850a67d266686348428b897aba3bbece5c1"
+    },
+    "Data/HPL034AL.PCX": {
+      "bytes": 5365,
+      "sha256": "b9e0251de4b24ba26063eeab1f3ad95af405591d06c2266692d673fdb39cd084"
+    },
+    "Data/HPL063Dm.PCX": {
+      "bytes": 5634,
+      "sha256": "f94667a2c1e7566bc0a5f6489e1bd8690cfb426fb5778e5c33719dc5170c664c"
+    },
+    "Data/HPL064DK.PCX": {
+      "bytes": 5686,
+      "sha256": "cf309e8927532236ff8fd58eabcd1a4a13236fb28343cf509acf638ef50e4581"
+    },
+    "Data/HPL092Wl.PCX": {
+      "bytes": 5440,
+      "sha256": "925259cb743e04ea5979d224b01b072a80530f82469bdb40821defadbd9ea07a"
+    },
+    "Data/HPL110BM.PCX": {
+      "bytes": 5557,
+      "sha256": "86d47d3a816808bfe2c2223407511a0dacbd2b14dee7ebe811c9f3f98b10168b"
+    },
+    "Data/HPL127WH.PCX": {
+      "bytes": 5570,
+      "sha256": "7a69136bd5435f1429cdc07bf8bbda265bb0d562752ad52912ef8f33e3ad211f"
+    },
+    "Data/HPL221.PCX": {
+      "bytes": 5460,
+      "sha256": "4318d5f2350a8a1a6762c6e7a9ceb42292e2b4c8673cbaff1cde88910ad80ab8"
+    },
+    "Data/HPS002Kn.PCX": {
+      "bytes": 2407,
+      "sha256": "ffbeba7b0851710224bf6d2d4405f630f0a16e81fe64f8246b090c29bdba7fd8"
+    },
+    "Data/HPS005EL.PCX": {
+      "bytes": 2790,
+      "sha256": "e8c1a4d872ce344c212b2df15b710d3bddece84eab0daa184668fa1c83858f91"
+    },
+    "Data/HPS028DR.PCX": {
+      "bytes": 2807,
+      "sha256": "8763166f29af7e25b8816d530f007ec5f07642cc1435d9974672e3a4cb9e184f"
+    },
+    "Data/HPS034AL.PCX": {
+      "bytes": 2792,
+      "sha256": "667879e5e5e0fbd89d4d3f8d9f10ee1a7c58c5b93d9d6c0741d050d48ccd57d0"
+    },
+    "Data/HPS063Dm.PCX": {
+      "bytes": 2880,
+      "sha256": "a20b6a1d1b56384a819bade2946bf678d50cee7bb779a6120d325a1096b131ca"
+    },
+    "Data/HPS064DK.PCX": {
+      "bytes": 2927,
+      "sha256": "43712d0dca21dd03e02829bb3525a3c863e2d24a879959146e661e24ef9d0005"
+    },
+    "Data/HPS092Wl.PCX": {
+      "bytes": 2804,
+      "sha256": "283ab7a390b4e5ab884be3780a8b89f2dc75678621b264d5de3606af88d4d8cb"
+    },
+    "Data/HPS110BM.PCX": {
+      "bytes": 2831,
+      "sha256": "a5124c80c1214f63a30147c50ffbe183473450fffb7e2205cb5fd9bcecbb8708"
+    },
+    "Data/HPS127WH.PCX": {
+      "bytes": 2845,
+      "sha256": "1b8c603167b4387d6f2a367ecde2cebc4be4ce487d8b4456da92ddca28eff3e8"
+    },
+    "Data/HPS221.PCX": {
+      "bytes": 2774,
+      "sha256": "08a91d5855735acff40cdcb330b6c10450f2a7bcf9060b17650fc2e39e32e520"
+    },
+    "Data/HotA.snd": {
+      "bytes": 13647988,
+      "sha256": "c6cc57a4b3f35947a1846190c0d877e264c4d13c72000cd9348158cd1ac6478f"
+    },
+    "Data/HotA_ext.lod": {
+      "bytes": 17768077,
+      "sha256": "8f60142aef445106a235f5ad3ea0813c93b5e95f2383c6c0a6d658e5a50bd869"
+    },
+    "Data/HotA_l_ext.lod": {
+      "bytes": 8737767,
+      "sha256": "bee38058dc094e98cb72738589d58d96fca9bca16cd4b1bc8f4072e9fcdc4841"
+    },
+    "Data/HotA_lng.lod": {
+      "bytes": 9100921,
+      "sha256": "170f0f42d26bd62e200fa85800333bb964808a6dd9da6f833e986078b2d918c1"
+    },
+    "Data/WZLHPM.PCX": {
+      "bytes": 4460,
+      "sha256": "e399e99480152eba2240d4b00b6fc96123f01507a9bffebe4853cbc4d22ab6f8"
+    },
+    "Data/WZLHPS.PCX": {
+      "bytes": 4491,
+      "sha256": "974fde40887dcc3ed6adae8da507cd1f2b0e3ff77246d645e504c85d90a8838b"
+    },
+    "Data/WZSHPM.PCX": {
+      "bytes": 2414,
+      "sha256": "2fbfda7a516be9f97c450a1cd5c7975be4992373ce65c78f6401a8e2c306cf97"
+    },
+    "Data/WZSHPS.PCX": {
+      "bytes": 2418,
+      "sha256": "ca4e353f1254b98a595ba46350bae2b06c92a5d4407ecb6141887f7ff35f795f"
+    },
+    "HD_HOTA.dll": {
+      "bytes": 2913792,
+      "sha256": "3b16e4325cb492b43fcc8ebd76a7b8c920e81d6bb1c473c2168db985e8efe114"
+    },
+    "HotA.dat": {
+      "bytes": 351694,
+      "sha256": "e7ce17758bd8f5f85927197e93e387fe5652d88bf169c4bb5bb17bf5368579f2"
+    },
+    "HotA.dll": {
+      "bytes": 2563584,
+      "sha256": "5e6b35818c6dd1bfc70cb753cfa65762915a7a71ffdd48a36688fe106e907935"
+    },
+    "Licenses/WJWind_CC0.txt": {
+      "bytes": 996,
+      "sha256": "c5d5a8f32bdbff79528ca72d7ed3bac1958bd9de5a20cb89963cf951f83e6df9"
+    },
+    "_HD3_Data/Compability/#hota15/CCHYDR.DEF": {
+      "bytes": 538036,
+      "sha256": "3597726f77ae554edc175b1502868cacea17a3c7c29ecf1475ae13b1356a19ea"
+    },
+    "_HD3_Data/Compability/#hota15/CCHYDRA.DEF": {
+      "bytes": 538036,
+      "sha256": "3597726f77ae554edc175b1502868cacea17a3c7c29ecf1475ae13b1356a19ea"
+    },
+    "_HD3_Data/Compability/#hota15/CHYDRA.DEF": {
+      "bytes": 427804,
+      "sha256": "3c0df5e1e8272663f8a6f944eefc2017af71a928bb7657a89c5f58ecff8e7d1f"
+    },
+    "_HD3_Data/Compability/#hota15/E64IVCR.DEF": {
+      "bytes": 9852,
+      "sha256": "9573b3b7eeb4b56d34188d8bbadfaf0ce44deb68f7059e7455d0fc46aae7e742"
+    },
+    "_HD3_Data/Compability/#hota15/Files.ini": {
+      "bytes": 178,
+      "sha256": "d8e7c049f2e4c486cfe48f6c6a47e372c884acfde0b53b003dc96e77253cc9a9"
+    },
+    "_HD3_Data/Compability/#hota15/Pack.ini": {
+      "bytes": 136,
+      "sha256": "15db9fe45cd4f5ef9ddd5951e8a6772cf62e83226c269c92900f86c20edfe9de"
+    },
+    "_HD3_Data/Compability/#hota15/UN32.DEF": {
+      "bytes": 907775,
+      "sha256": "b10e3aae710dd3f98e45726994b0cfc44d83395d2e66d5ec871b43b48325addc"
+    },
+    "_HD3_Data/Compability/#hota15/UN44.DEF": {
+      "bytes": 1706687,
+      "sha256": "6bc9fc5897196ec5d8c4f524cf4fd3fcb5929bffa0ff4ce3c0eabadaeb4400fe"
+    },
+    "_HD3_Data/Packs/H3中文-基础资源/HCTRAITS.TXT": {
+      "bytes": 3459,
+      "sha256": "1a683af8f47888c324dcd16e7cae3d15aaa4a26163b8eeb293f0c950750e4058"
+    },
+    "_HD3_Data/Packs/H3中文-基础资源/HOTRAITS.TXT": {
+      "bytes": 8091,
+      "sha256": "c5361f1cf738bbe5b55f6c21ea189134864ac22a8a9bf947ec749c630e90cd7f"
+    },
+    "_HD3_Data/Packs/H3中文-基础资源/HeroBios.txt": {
+      "bytes": 20860,
+      "sha256": "46fa9428b3cdc962a0f230eea0a2488ce97839cdcdb8bb082204f29a62bd6c82"
+    },
+    "_HD3_Data/Packs/H3中文-基础资源/HeroSpec.txt": {
+      "bytes": 12632,
+      "sha256": "e659d62816db8348d8ca6d51edcb6aecc40c365733b60b774a62194c2c747005"
+    },
+    "aztown.dll": {
+      "bytes": 28160,
+      "sha256": "b7067cbc5bc97c2202b47dadd85cb5d849063d1441df7bb1519ec509283ace7f"
+    },
+    "centaur_probe.dll": {
+      "bytes": 10240,
+      "sha256": "727e643d6ddd97ba06169c622cd7920f83a263a0c66aa4dcdef781fb05ef73fb"
+    },
+    "h3hota HD.exe": {
+      "bytes": 3125248,
+      "sha256": "2229ec59259f4a58f1332429aa35f05fdf12340a50519936eb9b915ffad23086"
+    },
+    "h3hota.exe": {
+      "bytes": 3010560,
+      "sha256": "b228d470aa341862c5048ee6a5f15b5d9474c1f1972ce3e1bfb59f58ab6e3f3f"
+    },
+    "wzbind.dll": {
+      "bytes": 10240,
+      "sha256": "25b92db676288f784bb1ec11019ea17a34d4ffcd0762d39f4be0979fff4b7155"
+    },
+    "wzbooks.dll": {
+      "bytes": 19456,
+      "sha256": "76de8d626377bf213ea300b82caaab3752ac18e7cc8ea5722dd7c664e0640bc0"
+    },
+    "wzguard.dll": {
+      "bytes": 16896,
+      "sha256": "fdf5df98dd651686fc78cb3de7adcf4e64b545dc11b7446775d4eea433ad9132"
+    },
+    "wzmarks.dll": {
+      "bytes": 8704,
+      "sha256": "2c61513aceb70aa8c0514a5deda9566d63d064403caf77fbe12d630177db72da"
+    },
+    "wzstate.dll": {
+      "bytes": 23040,
+      "sha256": "cd2555d23fc904dd614cb944d953bd8499b56721a038b070d9fd9bf44ca856f3"
+    },
+    "wzthird.dll": {
+      "bytes": 41984,
+      "sha256": "5c00d5d75ddb0a3c038112cd5d7dd2cdffd3b0ead2d287694cd26f27c1acb2c9"
+    }
+  },
+  "handbook": {
+    "filename": "HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx",
+    "sha256": "6a41337b64a55b39107c629cf66fd92017ad7dc6c9545abca875d401008c8001"
+  }
+}

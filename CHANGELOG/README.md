@@ -1,10 +1,16 @@
 # 公开版本摘要
 
+## HOTA_NEW_HERO_V1.80
+
+2026-12-02 发布。地下城新增克拉斯及焚城献祭、废墟重建机制。
+
+[当前正式版](releases/HOTA_NEW_HERO_V1.80.md)
+
 ## HOTA_NEW_HERO_V1.8
 
 2026-11-27 发布。城堡新增挽昼、三名专属兵种和十二个兵种法术。
 
-[当前正式版](releases/HOTA_NEW_HERO_V1.8.md)
+[V1.8 版本说明](releases/HOTA_NEW_HERO_V1.8.md)
 
 ## HOTA_NEW_HERO_V1.73
 
