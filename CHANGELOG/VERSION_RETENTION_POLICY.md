@@ -1,6 +1,6 @@
 # 正式版本保留与还原
 
-当前 V1.80 的 SHA-256 为 `d52b09186670e490c919867efd9e48c71befc0c2dad97de95feac2a6ea50a9a7`。上一版 [V1.8 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.8/README.md)及下载文件保留。
+当前 V1.80 的 SHA-256 为 `b9c647b68efef6c57748d815ae23dcb649fae046156c4adafbdd20b47cf89b93`。上一版 [V1.8 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.8/README.md)及下载文件保留。
 
 上一版 V1.8 的 SHA-256 为 `b24ef44aea5530c812badf6d841019a5446a4a9d6005f52ca32968e7b65f0e8e`。历史 [V1.73 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md) 与下载文件保留。
 

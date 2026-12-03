@@ -81,7 +81,7 @@
 ---
 ### 克拉斯
 
-<p><img src="assets/klas/portrait.png" alt="克拉斯头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/specialty.png" alt="圣龙特长图标" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="魔法书" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/slow.png" alt="迟缓大法" height="72"></p>
+<p><img src="assets/klas/portrait.png" alt="克拉斯头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/specialty.png" alt="圣龙特长图标" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="魔法书" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/lightning-bolt.png" alt="霹雳闪电" height="72"></p>
 
 **英雄简介：** 在尼贡的术士眼中，黑龙已是地底力量的巅峰，但克拉斯却将目光投向了传说中的圣龙。为了通过召唤之门触及这份禁忌之力，他钻研出了一套惨烈至极的古老献祭仪式。只要能换来一条圣龙的降临，他会毫不犹豫地将一整座城镇彻底夷平，并连同城中的生命和财富付之一炬。
 
@@ -97,11 +97,11 @@
 
 **初始技能：** 初级智慧术 / 初级火系魔法。
 
-**初始装备：** 魔法书（初始魔法为迟缓大法）。
+**初始装备：** 魔法书（初始魔法为霹雳闪电）。
 
 #### 圣龙使用说明
 
-- 让克拉斯站在己方城门，用「焚毁」按钮代替挖掘。右键查看该城上排部队与当前国库的贡献。献祭前须撤出驻防英雄，再把祭品放入上排。
+- 选中克拉斯后，单击右侧城镇栏，再右键「焚毁」，可查看所选城镇的名称、驻军数量、基础生命值和国库贡献。焚毁时，须让克拉斯站在城门口，撤出驻防英雄并把祭品放入上排。
 - 驻军按兵种基础生命值贡献，至少须有一只龙族。六种资源每份计 5 点，金币每满 100 计 1 点。合计达到 1000 点并确认后，清空上排驻军和全部金币、资源，包括超额部分。圣龙以游戏内的碧龙加入克拉斯部队。
 - 废墟仅保留酒馆，收入为零。玩家可以访问酒馆，上排禁止驻防和驻兵，城镇列表持续标记红叉。电脑占领并完成重建后，城镇恢复正常，玩家夺回后可再次献祭。
 - 撤退后从酒馆重新招募，克拉斯只带 1 个洞穴人。
@@ -595,7 +595,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 ---
 ### Klas
 
-<p><img src="assets/klas/portrait.png" alt="Klas portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/specialty.png" alt="Azure Dragon specialty icon" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="Spell Book" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/slow.png" alt="Slow" height="72"></p>
+<p><img src="assets/klas/portrait.png" alt="Klas portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/specialty.png" alt="Azure Dragon specialty icon" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="Spell Book" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/klas/lightning-bolt.png" alt="Lightning Bolt" height="72"></p>
 
 **Hero biography:** To the warlocks of Nighon, black dragons are the pinnacle of power beneath the earth, but Klas has set his sights on the legendary Azure Dragon. To reach this forbidden power through the Portal of Summoning, he devised a brutal ritual of sacrifice. If it would bring forth an Azure Dragon, he would level an entire town without hesitation and consign its lives and wealth to the flames.
 
@@ -611,11 +611,11 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 **Starting skills:** Basic Wisdom / Basic Fire Magic.
 
-**Starting equipment:** Spell Book (starts with Slow).
+**Starting equipment:** Spell Book (starts with Lightning Bolt).
 
 #### Azure Dragon Rules
 
-- Stand Klas at the entrance of an owned town and click Burn Town in place of Dig. Right-click it to check the upper garrison row and treasury contributions. Move any garrisoned hero out before leaving the sacrificial troops in the upper row.
+- Select Klas, click a town in the sidebar, then right-click Burn Town to see the town name, garrison counts, base HP and treasury contribution. To burn a town, stand Klas at its gate, move the garrisoned hero out and put the offering in the upper row.
 - Troops contribute their base HP, and the garrison must include at least one dragon. Each unit of any of the six resources adds 5 points. Each full 100 gold adds 1 point. At 1,000 points, confirming consumes the entire garrison and treasury, including any surplus, and adds one Azure Dragon to Klas's army.
 - Ruins retain only their tavern and earn no income. Players can visit the tavern, while the upper row forbids stationing heroes or troops. The town list marks ruins with a red X. Once the AI captures and rebuilds the town, its normal functions return. Recapture it to perform the ritual again.
 - When rehired from a tavern after retreating, Klas brings one Troglodyte.

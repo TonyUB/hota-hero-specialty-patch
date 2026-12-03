@@ -4,7 +4,7 @@
   "game": "HotA 1.8.0 Chinese HD",
   "parent_release": "v1.8",
   "zip": "HOTA_NEW_HERO_V1.80.zip",
-  "sha256": "d52b09186670e490c919867efd9e48c71befc0c2dad97de95feac2a6ea50a9a7",
+  "sha256": "b9c647b68efef6c57748d815ae23dcb649fae046156c4adafbdd20b47cf89b93",
   "runtime_files": {
     "Data/AzBurn.def": {
       "bytes": 5092,
@@ -391,8 +391,8 @@
       "sha256": "e659d62816db8348d8ca6d51edcb6aecc40c365733b60b774a62194c2c747005"
     },
     "aztown.dll": {
-      "bytes": 28160,
-      "sha256": "b7067cbc5bc97c2202b47dadd85cb5d849063d1441df7bb1519ec509283ace7f"
+      "bytes": 29184,
+      "sha256": "d514586c5985b3fae60f818a9bebee40860bdb9c40c084b5cfc61730acbc2ab9"
     },
     "centaur_probe.dll": {
       "bytes": 10240,
@@ -400,11 +400,11 @@
     },
     "h3hota HD.exe": {
       "bytes": 3125248,
-      "sha256": "2229ec59259f4a58f1332429aa35f05fdf12340a50519936eb9b915ffad23086"
+      "sha256": "618b4029022f430008ec20e31fd54dc86578bacd22450b4585c5af56035f867a"
     },
     "h3hota.exe": {
       "bytes": 3010560,
-      "sha256": "b228d470aa341862c5048ee6a5f15b5d9474c1f1972ce3e1bfb59f58ab6e3f3f"
+      "sha256": "9e1a417998494491ee08eac9ccece9ccfb7bb38a61ccd859d3c916aac433b5bf"
     },
     "wzbind.dll": {
       "bytes": 10240,
@@ -433,6 +433,6 @@
   },
   "handbook": {
     "filename": "HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx",
-    "sha256": "6a41337b64a55b39107c629cf66fd92017ad7dc6c9545abca875d401008c8001"
+    "sha256": "0dd732753f4d0c79ecbc166a9002e0705428982f8c05ed32d760510bf4b2a0ee"
   }
 }

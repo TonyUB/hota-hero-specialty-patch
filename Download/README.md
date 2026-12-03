@@ -2,7 +2,7 @@
 
 当前正式版：[HOTA_NEW_HERO_V1.80.zip](HOTA_NEW_HERO_V1.80.zip)
 
-SHA-256：`d52b09186670e490c919867efd9e48c71befc0c2dad97de95feac2a6ea50a9a7`
+SHA-256：`b9c647b68efef6c57748d815ae23dcb649fae046156c4adafbdd20b47cf89b93`
 
 [安装说明](HOTA_NEW_HERO_V1.80_README.md) · [文件清单](HOTA_NEW_HERO_V1.80_manifest.json) · [中英文英雄手册](../Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx) · [全局按钮说明](../docs/GLOBAL_OPTIONS.md)
 
