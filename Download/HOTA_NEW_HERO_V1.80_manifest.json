@@ -4,7 +4,7 @@
   "game": "HotA 1.8.0 Chinese HD",
   "parent_release": "v1.8",
   "zip": "HOTA_NEW_HERO_V1.80.zip",
-  "sha256": "b9c647b68efef6c57748d815ae23dcb649fae046156c4adafbdd20b47cf89b93",
+  "sha256": "9949201bff414f00e7a2495914ba56c1a9bd60f8d53b17244e2e3f2a83ca679e",
   "runtime_files": {
     "Data/AzBurn.def": {
       "bytes": 5092,
@@ -299,8 +299,8 @@
       "sha256": "c6cc57a4b3f35947a1846190c0d877e264c4d13c72000cd9348158cd1ac6478f"
     },
     "Data/HotA_ext.lod": {
-      "bytes": 17768077,
-      "sha256": "8f60142aef445106a235f5ad3ea0813c93b5e95f2383c6c0a6d658e5a50bd869"
+      "bytes": 17803823,
+      "sha256": "b27b510834615d2a0ac025b4128700a2da1ffae30cdc9ec4c0f126baf2d9a3f1"
     },
     "Data/HotA_l_ext.lod": {
       "bytes": 8737767,
@@ -336,7 +336,7 @@
     },
     "HotA.dll": {
       "bytes": 2563584,
-      "sha256": "5e6b35818c6dd1bfc70cb753cfa65762915a7a71ffdd48a36688fe106e907935"
+      "sha256": "edfea1be67a45691626f613f775fea690c915617d237900011291bf67a025d7c"
     },
     "Licenses/WJWind_CC0.txt": {
       "bytes": 996,
@@ -405,6 +405,10 @@
     "h3hota.exe": {
       "bytes": 3010560,
       "sha256": "9e1a417998494491ee08eac9ccece9ccfb7bb38a61ccd859d3c916aac433b5bf"
+    },
+    "hota_me.dll": {
+      "bytes": 2715648,
+      "sha256": "dc187aec42ac5f573b039c340ee3cf90b4036a8cb8b7c919aec8dc3c6832391c"
     },
     "wzbind.dll": {
       "bytes": 10240,
