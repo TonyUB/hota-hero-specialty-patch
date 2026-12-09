@@ -2,7 +2,7 @@
 
 [返回首页 / Back to the project page](../README.md) · [English](#global-options)
 
-在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选四个按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时四项均默认关闭，原有的对战规则仍可单独选择。
+在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选六个按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时六项均默认关闭，原有的对战规则仍可单独选择。
 
 这些选项是本机全局设置。确认后会记住选择，载入存档也会使用本机现有设置。选项不会写入单个存档或在联机玩家之间同步，本版验证范围为 HD 单人场景。
 
@@ -22,15 +22,25 @@
 
 要拆分组合宝，先把它移入背包，再右键确认。若它还装备在身上，游戏会提示「请先将组合宝物放入背包，再进行拆分。」拆分时所有组件进入背包，组合宝腾出的那一格也计入容量。例如，拆出六件组件只需要再有五个空格。容量不足时显示原提示「你的行囊已满。」，不消耗或拆散宝物。英雄界面和英雄交换界面都适用。
 
+开启「组合宝物只占一格」后，右键身上的组合宝物可以同时查看原有效果和移到包裹后拆分的提示。
+
 ## 4. 卷轴学习
 
 有魔法书的英雄可以在英雄界面或英雄交换界面右键装备栏、背包中的魔法卷轴。游戏会显示卷轴的魔法，并询问「是否消耗这张魔法卷轴，永久学会其中的魔法？」确认后消耗选中的一张卷轴，魔法永久加入该英雄的魔法书，不受智慧术或学习等级限制。
 
 取消、没有魔法书或已经永久学会该魔法时，卷轴会保留。关闭选项后，右键恢复原本的查看操作，已经学会的魔法仍保存在存档中。凛冬裁决仍由寒冰之剑授予。
 
+## 5. 升级技能选项加一
+
+英雄升级时，从本职业剩余的合法候选中再抽一项。三个选项各不相同，每次仍只学一项。候选不足三项时，按实际数量显示。
+
+## 6. 12技能栏
+
+英雄最多可学十二项辅助技能。在英雄详情页向下滑动，可依次查看第 3–10 项和第 5–12 项。关闭选项后，已有的额外技能仍可查看。
+
 ## Global Options
 
-Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the four options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All four are off on a fresh installation. The tournament rules toggle remains available.
+Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the six options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All six are off on a fresh installation. The tournament rules toggle remains available.
 
 The options apply to the local installation, including games loaded from saves. The settings are remembered locally and do not travel with a save or synchronize across multiplayer clients. This release was tested in HD single-player scenarios.
 
@@ -48,8 +58,18 @@ An assembled combination artifact uses one of the 14 regular equipment slots, in
 
 Move the artifact to the backpack before right-clicking to disassemble it. All components go into the backpack, and the slot freed by the combination artifact counts toward the required space. For example, six components require five additional empty slots. If there is insufficient space, the game shows its usual full-backpack message and keeps the combination intact. This also works in the hero exchange screen.
 
+With One Slot per Combination Artifact enabled, right-click an equipped combination artifact to see its original effects and the reminder to move it to the backpack for disassembly.
+
 ### 4. Learn from Scrolls
 
 A hero with a spellbook can right-click an equipped scroll or a scroll in the backpack, including in the hero exchange screen. The prompt shows the spell and asks for confirmation. Confirming consumes the selected scroll and teaches its spell permanently to the hero who holds it, regardless of Wisdom or spell level.
 
 Canceling the prompt, lacking a spellbook, or already knowing the spell permanently leaves the scroll intact. Disabling the option restores the standard right-click inspection. Previously learned spells remain in the save. Winter Judgment is still granted by the Sword of Frost.
+
+### 5. One More Skill Choice
+
+At level-up, the game draws one additional legal skill from the hero’s class pool. Choose one of up to three distinct skills. Fewer appear if fewer are eligible.
+
+### 6. 12 Secondary Skill Slots
+
+Heroes can learn up to twelve secondary skills. Scroll down on the hero screen to see slots 3–10 or 5–12. Extra skills already learned remain visible if you turn the option off.

@@ -1,10 +1,16 @@
 # 公开版本摘要
 
+## HOTA_NEW_HERO_V1.81
+
+2026-12-09 发布。斯强克回归，厄瑞玻斯换位，烬获得雪地优势，新增两个全局技能选项。
+
+[当前正式版](releases/HOTA_NEW_HERO_V1.81.md)
+
 ## HOTA_NEW_HERO_V1.80
 
 2026-12-02 发布。地下城新增克拉斯及焚城献祭、废墟重建机制。
 
-[当前正式版](releases/HOTA_NEW_HERO_V1.80.md)
+[V1.80 版本说明](releases/HOTA_NEW_HERO_V1.80.md)
 
 ## HOTA_NEW_HERO_V1.8
 

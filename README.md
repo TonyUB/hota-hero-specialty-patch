@@ -6,12 +6,12 @@
 
 <p align="center"><sub><a href="docs/EXPERIENCE_ACCESS.md">开发经验资料访问与借阅申请 / Development Experience Access Request</a></sub></p>
 
-<p align="center"><strong>当前版本 / Latest：1.80</strong> · <strong>历史版本 / History：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.8/README.md">1.8（挽昼 / Sunbringers）</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md">1.73</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md">1.71</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md">1.61</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md">1.6</a></p>
+<p align="center"><strong>当前版本 / Latest：1.81</strong> · <strong>历史版本 / History：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.80/README.md">1.80（克拉斯 / Klas）</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.8/README.md">1.8（挽昼 / Sunbringers）</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md">1.73</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md">1.71</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md">1.61</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md">1.6</a></p>
 
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-**当前版本下载：** [HOTA_NEW_HERO_V1.80.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.80.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx)
+**当前版本下载：** [HOTA_NEW_HERO_V1.81.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.81.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx)
 
 [全局按钮说明](docs/GLOBAL_OPTIONS.md)
 
@@ -130,7 +130,7 @@
 #### 寒冰之剑使用说明
 
 - 装备寒冰之剑可施放凛冬裁决。这是消耗 24 点魔法值的 4 级水系战斗魔法，冻结可受影响的敌军 3 回合。冻结单位受到首次兵种物理攻击时，伤害增加 25%，随后解除冻结。
-- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx)。
+- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx)。
 - 姬嘉持剑时，中级／高级符文术在开战时额外叠加 3／6 层符文。中级／高级气系魔法使己方部队速度 +1／+2。
 - 周一酒馆自然刷新时，姬嘉只保留原有的寒冰之剑。
 
@@ -143,7 +143,7 @@
 
 **英雄阵营：** 塔楼阵营；替换原石人特长英雄琼斯菲尔。
 
-**特长效果：** 傀儡——麾下四种魔像免疫减速且拥有[先制反击]特技；速度+1，石、铁魔像可升级为金或钻石魔像；每只金魔像每日产出50金币；钻石魔像受到的物理伤害降低40%；初始掌握源质重构，可永久复活己方魔像。麾下有非亡灵无生命体时，仅这些部队出战；否则全军出战。
+**特长效果：** 傀儡——麾下四种魔像免疫减速且拥有[先制反击]特技；速度+1，石、铁魔像可升级为金或钻石魔像；每只金魔像每日产出50金币；钻石魔像受到的物理伤害降低40%；初始掌握源质重构，可永久复活己方魔像。麾下有非亡灵无生命体时，仅这些部队出战；否则全军出战。麾下的金人与钻石人视雪地为优势地形，雪地作战时攻击、防御和速度各加1，行军时按雪地原生部队计算移动消耗。
 
 **初始兵力：** 30–40 小妖精 / 4–5 石人 / 4–5 石人。
 
@@ -302,7 +302,7 @@
 
 **英雄简介：** 厄瑞玻斯是远古时代最早诞生的纯血黑龙之一。他自愿拥抱死亡并凭借自身意志重生，成为世间第一位鬼龙之王。环绕其身的破灭之力扭曲了死灵法则，在他的威压下，普通亡灵的骨骸会崩解重组，化作令人胆寒的骨龙为他而战。
 
-**英雄阵营：** 墓园阵营；替换原行尸英雄斯强克。
+**英雄阵营：** 墓园阵营；替换原鹰眼术英雄尼姆巴斯。
 
 **特长效果：** 破灭重塑——允许英雄将麾下1-6级墓园兵种转化为骨龙，有龙族时，非龙单位不能参战。
 
@@ -368,6 +368,26 @@
 ---
 
 ## 第二大类  原版英雄加强
+
+### 雷暴特长英雄
+
+#### 斯强克
+
+<p><img src="assets/portraits/straker.png" alt="斯强克头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/straker.png" alt="斯强克特长图标" height="72">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="魔法书" title="魔法书" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spells/haste.png" alt="初始魔法：攻击加速" title="初始魔法：攻击加速" height="72"></p>
+
+**英雄简介：** 斯强克选择了巫术这一黑暗道路，但很快发现他的格斗技巧大大超过他的魔法能力。他现在在迪雅的不死军团中服役，梦想着有一天能加入到真正的巫师行列中。
+
+**英雄阵营：** 墓园阵营。
+
+**特长效果：** 雷暴——麾下的行尸和僵尸速度+1。每次攻击或反击命中后，它们都会对目标释放一次雷鸣爆弹，基础伤害为英雄当前力量×75＋100，不消耗魔法值。战后招魂只能唤起未升级的行尸。
+
+**初始兵力：** 4–6 行尸 / 4–6 行尸 / 4–6 行尸。
+
+**职业：** 死亡骑士
+
+**四维：** 1/2/2/1
+
+**初始技能：** 初级招魂术 / 初级干扰术；魔法书自带攻击加速。
 
 ### 治愈特长英雄
 
@@ -525,7 +545,7 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-**Current version:** [Download HOTA_NEW_HERO_V1.80.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.80.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx)
+**Current version:** [Download HOTA_NEW_HERO_V1.81.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.81.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx)
 
 [Global Options Guide](docs/GLOBAL_OPTIONS.md#global-options)
 
@@ -644,7 +664,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 #### Sword of Frost Guide
 
 - Equipping the Sword of Frost grants Winter Judgment, a level-4 Water combat spell costing 24 spell points. It freezes eligible enemy stacks for 3 rounds. The first creature physical attack against a frozen stack deals 25% more damage and breaks the freeze.
-- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx) lists each skill and its bonuses.
+- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx) lists each skill and its bonuses.
 - While wielding the sword, Advanced/Expert Runes adds 3/6 rune stacks at combat start, and Advanced/Expert Air Magic gives friendly creatures +1/+2 Speed.
 - The Monday tavern refresh no longer gives Kija a second Sword of Frost.
 
@@ -657,7 +677,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 **Hero faction:** Tower; replaces Josephine, the Stone Golem specialist.
 
-**Specialty effect:** Golems — His four golem types are immune to Slow and have [Preemptive Retaliation]. They gain +1 Speed, and Stone and Iron Golems can be upgraded to Gold or Diamond Golems. Each Gold Golem yields 50 gold per day. Diamond Golems take 40% less physical damage. Ash starts with Elemental Reconstruction, which permanently resurrects friendly golems. If his army has non-undead, non-living creatures, only they enter battle. Otherwise the entire army fights.
+**Specialty effect:** Golems — His four golem types are immune to Slow and have [Preemptive Retaliation]. They gain +1 Speed, and Stone and Iron Golems can be upgraded to Gold or Diamond Golems. Each Gold Golem yields 50 gold per day. Diamond Golems take 40% less physical damage. Ash starts with Elemental Reconstruction, which permanently resurrects friendly golems. If his army has non-undead, non-living creatures, only they enter battle. Otherwise the entire army fights. His Gold and Diamond Golems treat snow as native terrain. On snow they gain +1 Attack, Defense and Speed, and count as snow-native troops for movement.
 
 **Starting army:** 30–40 Gremlins / 4–5 Stone Golems / 4–5 Stone Golems.
 
@@ -816,7 +836,7 @@ War-machine action-chain extensions, post-combat repair and dynamic bonuses, Amm
 
 **Hero biography:** Erebus was one of the earliest pure-blooded Black Dragons born in the ancient age. He willingly embraced death and, through sheer force of will, returned as the world's first Ghost Dragon king. The power of annihilation surrounding him twists the laws of necromancy; under his dominion, the bones of lesser undead collapse and reform into terrifying Bone Dragons that fight for him.
 
-**Hero faction:** Necropolis; replaces Straker, the Walking Dead specialist.
+**Hero faction:** Necropolis; replaces Nimbus, the Eagle Eye specialist.
 
 **Specialty effect:** Ruinous Reforging — Allows the hero to convert tier 1–6 Necropolis creatures under his command into Bone Dragons. When dragons are present, non-dragon units cannot enter combat.
 
@@ -882,6 +902,26 @@ Where the project began and the technical foundation for every original hero; ne
 ---
 
 ## Category Two  Enhanced Original Heroes
+
+### Thunderstorm Specialty Hero
+
+#### Straker
+
+<p><img src="assets/portraits/straker.png" alt="Straker portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/straker.png" alt="Straker specialty icon" height="72">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="Spell book" title="Spell book" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spells/haste.png" alt="Starting spell: Haste" title="Starting spell: Haste" height="72"></p>
+
+**Hero biography:** Straker chose the dark path of sorcery, but soon discovered that his fighting skills far surpassed his magical abilities. He now serves in Deyja’s undead legions, dreaming of the day he can join the ranks of the true sorcerers.
+
+**Hero faction:** Necropolis.
+
+**Specialty effect:** Thunderstorm — Walking Dead and Zombies under his command gain +1 Speed. Each time their attack or retaliation hits, they cast Implosion on the target. Its base damage is 75 × the hero’s current Spell Power + 100, and it costs no spell points. After battle, Necromancy can raise only unupgraded Walking Dead.
+
+**Starting army:** 4–6 Walking Dead / 4–6 Walking Dead / 4–6 Walking Dead.
+
+**Class:** Death Knight
+
+**Primary stats:** 1/2/2/1
+
+**Starting skills:** Basic Necromancy / Basic Interference. Starts with Haste in the spellbook.
 
 ### Cure Specialty Heroes
 
