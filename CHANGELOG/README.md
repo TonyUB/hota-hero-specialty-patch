@@ -1,10 +1,16 @@
 # 公开版本摘要
 
+## HOTA_NEW_HERO_V1.82
+
+2026-12-10 发布。新增薇薇安、乔安黛和手册头像导航。
+
+[当前正式版](releases/HOTA_NEW_HERO_V1.82.md)
+
 ## HOTA_NEW_HERO_V1.81
 
 2026-12-09 发布。斯强克回归，厄瑞玻斯换位，烬获得雪地优势，新增两个全局技能选项。
 
-[当前正式版](releases/HOTA_NEW_HERO_V1.81.md)
+[V1.81 版本说明](releases/HOTA_NEW_HERO_V1.81.md)
 
 ## HOTA_NEW_HERO_V1.80
 

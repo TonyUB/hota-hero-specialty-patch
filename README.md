@@ -1,17 +1,24 @@
 <h1 align="center">英雄无敌3-HOTA-新英雄特长开发专栏<br>Heroes of Might and Magic III: Horn of the Abyss — New Hero Specialty Development</h1>
 
+<p align="center"><strong>作者 / Author：</strong>会安魂祈祷的小猫<br>
+<strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
+<a href="https://space.bilibili.com/226309384/dynamic"><strong>GreatSword_高</strong></a><br>
+<a href="https://space.bilibili.com/477966023">风和自由</a><br>
+<strong>GitHub：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch">https://github.com/TonyUB/hota-hero-specialty-patch</a><br>
+<a href="#版权声明与发布授权">版权声明与发布授权 / Copyright and release permission</a></p>
+
 <p align="center"><sub>点击左侧三角图标，展开对应语言或版权声明的详细内容。<br>Click the triangle icon on the left to expand your preferred language or the copyright notice.</sub></p>
 
 <p align="center">本项目专注于《英雄无敌 III：深渊号角》（HotA）1.8.0 版本的英雄新特长开发、机制研究与实机验证。<br>This project focuses on developing, researching, and playtesting new hero specialties for Heroes of Might and Magic III: Horn of the Abyss (HotA) 1.8.0.</p>
 
 <p align="center"><sub><a href="docs/EXPERIENCE_ACCESS.md">开发经验资料访问与借阅申请 / Development Experience Access Request</a></sub></p>
 
-<p align="center"><strong>当前版本 / Latest：<a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/tag/v1.81">1.81</a></strong> · <strong>历史版本 / History：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md">1.73</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md">1.71</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md">1.61</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md">1.6</a></p>
+<p align="center"><strong>当前版本 / Latest：<a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/tag/v1.82">1.82</a></strong> · <strong>历史版本 / History：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md">1.73</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md">1.71</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md">1.61</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md">1.6</a></p>
 
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-**当前版本下载：** [HOTA_NEW_HERO_V1.81.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.81.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx)
+**当前版本下载：** [HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx)
 
 [全局按钮说明](docs/GLOBAL_OPTIONS.md)
 
@@ -130,7 +137,7 @@
 #### 寒冰之剑使用说明
 
 - 装备寒冰之剑可施放凛冬裁决。这是消耗 24 点魔法值的 4 级水系战斗魔法，冻结可受影响的敌军 3 回合。冻结单位受到首次兵种物理攻击时，伤害增加 25%，随后解除冻结。
-- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx)。
+- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx)。
 - 姬嘉持剑时，中级／高级符文术在开战时额外叠加 3／6 层符文。中级／高级气系魔法使己方部队速度 +1／+2。
 - 周一酒馆自然刷新时，姬嘉只保留原有的寒冰之剑。
 
@@ -339,6 +346,46 @@
 - 厄瑞玻斯初次登场及隔周正常刷新到酒馆时携带 1 骨龙；战败或逃跑后在当周酒馆返场时仅携带 1 骷髅兵；投降按原生规则保留全部兵力。
 
 ---
+### 薇薇安
+
+<p><img src="assets/portraits/vivian.png" alt="薇薇安" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/vivian.png" alt="元素巫裔" height="72"></p>
+
+**英雄简介：** 薇薇安继承了父亲的魔力和母亲与元素沟通的天赋。她以法师为荣，宁可远远击溃敌人。左键点击头像，阅读完整传记。
+
+**英雄阵营：** 地下城阵营；替换原石肤英雄达克斯多。
+
+**特长效果：** 元素巫裔——元素学派、同系元素和超额法力都能强化伤害魔法。薇薇安每轮可施法两次。左键点击特长图标，查看完整技能说明。
+
+**初始兵力：** 20–30 洞穴人 / 6–8 鹰身女妖 / 3–4 眼怪
+
+**职业：** 术士
+
+**四维：** 0/0/3/2
+
+**初始技能：** 初级智慧术 / 初级魔力。魔法书自带魔箭。
+
+---
+
+### 乔安黛
+
+<p><img src="assets/portraits/joandane.png" alt="乔安黛" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/joandane.png" alt="神谕" height="72"></p>
+
+**英雄简介：** 埃拉西亚沦陷后，农家出身的牧师乔安黛在祈祷中获得号令天使的权柄，披上白袍，召集军民踏上归乡之路。左键点击头像，阅读完整传记。
+
+**英雄阵营：** 城堡阵营；替换原鹰眼术英雄塞亚。
+
+**特长效果：** 神谕——乔安黛以天使和城堡军光复埃拉西亚。领导术逐级解锁各兵种的神迹，高级时可感召野外城堡部队。左键点击特长图标，查看完整技能说明。
+
+**初始兵力：** 1 天使
+
+**职业：** 牧师
+
+**四维：** 1/0/2/2
+
+**初始技能：** 初级智慧术 / 初级领导术。魔法书自带祝福。
+
+---
+
 ### 埃尔芙
 
 <p><img src="assets/portraits/elf-queen.png" alt="埃尔芙头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/elf-queen.png" alt="埃尔芙特长图标" height="72"></p>
@@ -545,7 +592,7 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-**Current version:** [Download HOTA_NEW_HERO_V1.81.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.81.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx)
+**Current version:** [Download HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx)
 
 [Global Options Guide](docs/GLOBAL_OPTIONS.md#global-options)
 
@@ -664,7 +711,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 #### Sword of Frost Guide
 
 - Equipping the Sword of Frost grants Winter Judgment, a level-4 Water combat spell costing 24 spell points. It freezes eligible enemy stacks for 3 rounds. The first creature physical attack against a frozen stack deals 25% more damage and breaks the freeze.
-- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx) lists each skill and its bonuses.
+- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx) lists each skill and its bonuses.
 - While wielding the sword, Advanced/Expert Runes adds 3/6 rune stacks at combat start, and Advanced/Expert Air Magic gives friendly creatures +1/+2 Speed.
 - The Monday tavern refresh no longer gives Kija a second Sword of Frost.
 
@@ -873,6 +920,46 @@ Creature-conversion framework design, base-HP sacrifice settlement, custom butto
 - Erebus starts and enters a normal weekly tavern refresh with 1 Bone Dragon. A midweek tavern return after defeat or retreat carries only 1 Skeleton. Surrender retains the full army under native rules.
 
 ---
+### Vivian
+
+<p><img src="assets/portraits/vivian.png" alt="Vivian" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/vivian.png" alt="Elemental Scion" height="72"></p>
+
+**Hero biography:** Vivian inherited her father’s magical power and her mother’s gift for communicating with elementals. She takes pride in being a mage and would rather strike down her enemies from afar. Left-click her portrait to read the full biography.
+
+**Hero faction:** Dungeon; replaces Daxtos, the Stone Skin specialist.
+
+**Specialty effect:** Elemental Scion — Elemental Magic skills, matching elementals, and spell points above her normal maximum all strengthen damage spells. Vivian can cast twice per round. Left-click the specialty icon to read the full skill rules.
+
+**Starting army:** 20–30 Troglodytes / 6–8 Harpies / 3–4 Beholders
+
+**Class:** Warlock
+
+**Primary stats:** 0/0/3/2
+
+**Starting skills:** Basic Wisdom / Basic Sorcery. Starts with Magic Arrow in the spellbook.
+
+---
+
+### Joandane
+
+<p><img src="assets/portraits/joandane.png" alt="Joandane" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/joandane.png" alt="Oracle" height="72"></p>
+
+**Hero biography:** After Erathia fell, Joandane, a cleric from a farming family, received the power to command angels in answer to her prayers. She put on her white robes and rallied soldiers and civilians to lead them home. Left-click her portrait to read the full biography.
+
+**Hero faction:** Castle; replaces Sanya, the Eagle Eye specialist.
+
+**Specialty effect:** Oracle — Joandane leads angels and Castle troops to reclaim Erathia. Each rank of Leadership unlocks new miracles for her troops. At Expert, she can persuade wandering Castle creatures to join. Left-click the specialty icon to read the full skill rules.
+
+**Starting army:** 1 Angel
+
+**Class:** Cleric
+
+**Primary stats:** 1/0/2/2
+
+**Starting skills:** Basic Wisdom / Basic Leadership. Starts with Bless in the spellbook.
+
+---
+
 ### Elf Queen
 
 <p><img src="assets/portraits/elf-queen.png" alt="Elf Queen portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/elf-queen.png" alt="Elf Queen specialty icon" height="72"></p>
@@ -1076,23 +1163,27 @@ Native secondary-skill specialty redesign and bidirectional hero-interaction rul
 
 </details>
 
-<details name="section">
-<summary><strong>🛡️ 版权声明 / Copyright Notice</strong></summary>
+<details open>
+<summary><strong>🛡️ 版权声明与发布授权 / Copyright and Release Permission</strong></summary>
 
-## 版权声明与免责声明
+## 版权声明与发布授权
 
-1. 本补丁是免费、公开源代码的非商业同人项目，不以任何形式出售、收费或营利。补丁所涉及的《英雄无敌 III》及 Horn of the Abyss（HotA）原作内容、程序、名称、美术、音效和其他素材，其相关权利均归 HotA 制作组以及《英雄无敌 III》的开发商、发行商、制作者和其他合法权利人所有。
-2. 严禁将本补丁或其中任何内容用于商业用途，包括但不限于付费下载、捆绑销售、收费代装、以会员或赞助为条件提供，以及其他直接或间接营利行为。任何人因未经授权或违法商业使用而产生的纠纷、损失或法律责任，均由行为人自行承担，本补丁作者不承担任何责任。
-3. 任何由第三方擅自修改、重新打包、合并或添加且不属于本作者创作的内容，均不代表本作者的行为或立场，由此产生的一切问题与本作者无关。
-4. 本作者从未授权任何个人或商家销售本补丁。如果您为本补丁或其中任何内容支付了费用，请立即向销售方索要退款。
-5. 在不影响原作权利人合法权益的前提下，本项目中由补丁作者独立完成的修改、脚本、文档与打包成果，其相应权利归补丁作者所有，仅供个人游玩及非商业二次创作。未经作者事先许可，不得将本补丁转载、镜像或重新发布至本 GitHub 仓库以外的论坛、网站或其他平台。
+《英雄无敌 III》（H3）与《深渊号角》（HotA）的原作内容及素材，版权归各自原制作组及相关权利人。
 
-## Copyright Notice and Disclaimer
+本 MOD 的原创内容与对应素材，由会安魂祈祷的小猫、GreatSword_高（老高）、风和自由各自享有其创作部分的权利。组合宝物只占一格、升级技能选项 +1、12 技能树（游戏内「12技能栏」）、卷轴学习及英雄「烬」的 MOD 内容与对应素材归 GreatSword_高（老高）。薇薇安、天使特英雄乔安黛及其对应素材归风和自由。会安魂祈祷的小猫保有其余由本人创作的 MOD 内容及素材的权利。
 
-1. This patch is a free, source-available, non-commercial fan project. It is not sold, licensed for a fee, or operated for profit. All rights in the original content, software, names, artwork, audio, and other assets of Heroes of Might and Magic III and Horn of the Abyss (HotA) remain with the HotA team and the respective developers, publishers, creators, and other lawful rights holders of Heroes of Might and Magic III.
-2. Commercial use of this patch or any part of it is strictly prohibited. This includes paid downloads, bundled sales, paid installation services, access conditioned on membership or sponsorship, and any other direct or indirect profit-making activity. Anyone engaging in unauthorized or unlawful commercial use is solely responsible for all resulting disputes, losses, and legal liabilities; the patch author accepts no responsibility for such conduct.
-3. Any content independently modified, repackaged, combined, or added by a third party without the author's authorization does not represent the author's work or position. The author is not responsible for any issue arising from such content.
-4. The author has never authorized any person or business to sell this patch. If you paid for this patch or any content included in it, request a refund from the seller immediately.
-5. Without affecting the lawful rights of the original rights holders, the original modifications, scripts, documentation, and packaging created independently for this project remain the property of the patch author. They are provided only for personal play and non-commercial derivative creation. Prior permission from the author is required before reposting, mirroring, or redistributing the patch on any forum, website, or platform outside this GitHub repository.
+允许基于本 MOD 进行非商业二次创作。发布前须先 @会安魂祈祷的小猫 并取得授权。只要让修改者本人以外的任何一人有机会取得或游玩修改版，即视为发布。私下分享、邀请试玩、封闭测试及其他内测均适用。转载、镜像或重新打包分发本 MOD 同样须事先取得授权。
+
+本 MOD 为免费非商业项目。禁止付费下载、捆绑销售、收费代装以及以会员、赞助或其他付费条件提供本 MOD。
+
+## Copyright and Release Permission
+
+The original content and assets of Heroes of Might and Magic III (H3) and Horn of the Abyss (HotA) belong to their respective development teams and rights holders.
+
+The mod’s original content and associated assets belong to their respective creators: 会安魂祈祷的小猫, GreatSword_高, and 风和自由. GreatSword_高 owns the mod content and associated assets for One Slot per Combination Artifact, One More Skill Choice, 12 Secondary Skill Slots, Learn from Scrolls, and Ash. 风和自由 owns Vivian and the Angel specialist Joandane, along with their associated assets. 会安魂祈祷的小猫 retains the rights to the other mod content and assets they created.
+
+Non-commercial derivative work is allowed. Before releasing it, tag @会安魂祈祷的小猫 and obtain their permission. It counts as a release as soon as anyone other than the person making the changes can obtain or play the modified version. This includes private sharing, invited playtests, closed betas, and other internal testing. Reposting, mirroring, or distributing a repackaged copy of this mod also requires prior permission.
+
+This mod is free and non-commercial. Paid downloads, bundling it for sale, charging to install it, and making access conditional on membership, sponsorship, or any other payment are prohibited.
 
 </details>
