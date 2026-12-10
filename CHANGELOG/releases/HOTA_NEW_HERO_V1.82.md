@@ -13,3 +13,9 @@
 - Joandane, the Oracle, takes Sanya’s Castle slot. She starts with one Angel. Each rank of Leadership unlocks new abilities for her Castle troops, and Expert Leadership lets her recruit wandering Castle creatures.
 - Both heroes use the original creator’s portraits and specialty icons. Left-click the specialty icon for full rules or the hero portrait for the biography.
 - Both heroes appear directly before Elf Queen in the bilingual overview and handbook. Click a portrait or name in the handbook’s 5×4 opening grid to jump to that hero’s profile.
+
+## 手册修订 / Handbook revision
+
+当前手册为 PDF 版。首页头像仍可跳转。已统一英雄资料格式，移除难度星级，并补齐薇薇安、乔安黛的完整特长说明。厄瑞玻斯与斯强克的槽位说明已同步到门帘和机制文档。
+
+The current handbook is a PDF with clickable cover portraits. Profile formatting is consistent, difficulty ratings have been removed, the full specialty rules for Vivian and Joandane are included, and Erebus and Straker’s slots are documented.

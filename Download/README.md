@@ -4,7 +4,7 @@
 
 SHA-256：`0f8c9d021d73038573de213badab8765baf516ed2f28aee09253920db575234e`
 
-[安装说明](HOTA_NEW_HERO_V1.82_README.md) · [文件清单](HOTA_NEW_HERO_V1.82_manifest.json) · [中英文英雄手册](../Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx) · [全局按钮说明](../docs/GLOBAL_OPTIONS.md)
+[安装说明](HOTA_NEW_HERO_V1.82_README.md) · [文件清单](HOTA_NEW_HERO_V1.82_manifest.json) · [中英文英雄手册](../Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf) · [全局按钮说明](../docs/GLOBAL_OPTIONS.md)
 
 V1.82 新增薇薇安「元素巫裔」和乔安黛「神谕」。
 

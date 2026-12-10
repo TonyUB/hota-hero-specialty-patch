@@ -116,7 +116,11 @@ See the complete icon gallery: [奖池详情](OLEGA_PRIZE_POOLS.md#prize-pool-ga
 
 ## 破灭重塑 / Ruinous Reforging
 
-### V1.61 骷髅余数 / Skeleton remainder
+厄瑞玻斯现占墓园 75 号位，替换原鹰眼术英雄尼姆巴斯。64 号位为斯强克，使用「雷暴」特长。
+
+Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Straker occupies slot 64 with Thunderstorm.
+
+### 骷髅余数 / Skeleton remainder
 
 骷髅兵和骷髅勇士每60只兑换1只骨龙，自动计算可兑换的最大骨龙数量。骨龙放回来源兵槽；余下的骷髅保留到空余部队栏。没有余数时无需空位；有余数但没有空位时，提示正常的部队已满，部队和资源不变。其他兵种的兑换比例和结算不变。
 
@@ -137,7 +141,7 @@ Skeletons and Skeleton Warriors convert at 60 per Bone Dragon, using the maximum
 | 等级倍率 | 来源兵种 1—6 级依次为 `2.0 / 1.8 / 1.6 / 1.4 / 1.2 / 1.0`，对应生命门槛为 `480 / 432 / 384 / 336 / 288 / 240`。基础与升级形态使用同一等级倍率。 |
 | 余数处理 | 骷髅兵和骷髅勇士每60只兑换1只骨龙，自动计算最大数量并保留余下骷髅；其他兵种维持原整队结算。 |
 | 兵槽处理 | 骨龙生成在来源兵槽。骷髅有余数时需要空余兵槽；没有空位则提示正常的部队已满且不结算。没有余数时无需空位。 |
-| 零结果/取消 | 计算结果为 0、来源不合格或取消确认时，部队不发生变化；不足 240 基础生命值时按钮显示为禁用态。 |
+| 零结果/取消 | 计算结果为 0、来源不合格或取消确认时，部队不发生变化；达不到对应兵种的献祭门槛时按钮显示为禁用态。 |
 | 界面与结算 | 按钮、右键说明、确认弹窗和结算均正常。 |
 | 普通升级 | 厄瑞玻斯的该按钮专用于献祭，不能同时承担城镇内普通升级；需要升级时请把部队交给其他英雄。 |
 | 龙族范围 | 与“龙之血瓶”的加成范围一致：绿龙、金龙、骨龙、鬼龙、红龙、黑龙、圣龙、水晶龙、魔法龙、毒龙。 |
@@ -161,7 +165,7 @@ Skeletons and Skeleton Warriors convert at 60 per Bone Dragon, using the maximum
 | Tier multipliers | Source tiers 1–6 use `2.0 / 1.8 / 1.6 / 1.4 / 1.2 / 1.0`, producing HP thresholds of `480 / 432 / 384 / 336 / 288 / 240`. Base and upgraded forms share their tier multiplier. |
 | Remainder | Skeletons and Skeleton Warriors convert at 60 per Bone Dragon and retain leftover skeletons; other creatures retain their existing whole-stack settlement. |
 | Slot behavior | Bone Dragons replace the source stack. Leftover skeletons require a free slot; if none is free, conversion is rejected with the native army-full warning and no changes. Exact multiples need no extra slot. |
-| Zero/cancel | An ineligible source, a zero result, or canceling leaves the army unchanged; a sub-240 stack shows the disabled state. |
+| Zero/cancel | An ineligible source, a zero result, or canceling leaves the army unchanged; a stack below its applicable threshold shows the disabled state. |
 | UI and settlement | The button, right-click help, confirmation dialog, and settlement all work normally. |
 | Normal upgrades | Erebus's one native button is dedicated to sacrifice; transfer a stack to another hero for an ordinary town upgrade. |
 | Dragon set | Matches the creatures affected by the Vial of Dragon Blood: Green, Gold, Bone, Ghost, Red, Black, Azure, Crystal, Faerie, and Rust Dragons. |

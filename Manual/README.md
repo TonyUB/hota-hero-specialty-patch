@@ -1,6 +1,6 @@
 # 英雄手册 / Hero Handbook
 
-[当前 V1.82 中英文英雄手册](HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx)
+[当前 V1.82 中英文英雄手册](HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)
 
 薇薇安和乔安黛位于埃尔芙之前。点击首页 5×4 网格中的头像或姓名可直达对应英雄章节。
 

@@ -2,9 +2,8 @@
 
 <p align="center"><strong>作者 / Author：</strong>会安魂祈祷的小猫<br>
 <strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
-<a href="https://space.bilibili.com/226309384/dynamic"><strong>GreatSword_高</strong></a><br>
-<a href="https://space.bilibili.com/477966023">风和自由</a><br>
-<strong>GitHub：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch">https://github.com/TonyUB/hota-hero-specialty-patch</a><br>
+<strong>GreatSword_高</strong>　B站空间：<a href="https://space.bilibili.com/226309384/dynamic">https://space.bilibili.com/226309384/dynamic</a><br>
+<strong>风和自由</strong>　B站空间：<a href="https://space.bilibili.com/477966023">https://space.bilibili.com/477966023</a><br>
 <a href="#版权声明与发布授权">版权声明与发布授权 / Copyright and release permission</a></p>
 
 <p align="center"><sub>点击左侧三角图标，展开对应语言或版权声明的详细内容。<br>Click the triangle icon on the left to expand your preferred language or the copyright notice.</sub></p>
@@ -18,7 +17,7 @@
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-**当前版本下载：** [HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx)
+**当前版本下载：** [HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)
 
 [全局按钮说明](docs/GLOBAL_OPTIONS.md)
 
@@ -137,7 +136,7 @@
 #### 寒冰之剑使用说明
 
 - 装备寒冰之剑可施放凛冬裁决。这是消耗 24 点魔法值的 4 级水系战斗魔法，冻结可受影响的敌军 3 回合。冻结单位受到首次兵种物理攻击时，伤害增加 25%，随后解除冻结。
-- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx)。
+- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)。
 - 姬嘉持剑时，中级／高级符文术在开战时额外叠加 3／6 层符文。中级／高级气系魔法使己方部队速度 +1／+2。
 - 周一酒馆自然刷新时，姬嘉只保留原有的寒冰之剑。
 
@@ -152,7 +151,7 @@
 
 **特长效果：** 傀儡——麾下四种魔像免疫减速且拥有[先制反击]特技；速度+1，石、铁魔像可升级为金或钻石魔像；每只金魔像每日产出50金币；钻石魔像受到的物理伤害降低40%；初始掌握源质重构，可永久复活己方魔像。麾下有非亡灵无生命体时，仅这些部队出战；否则全军出战。麾下的金人与钻石人视雪地为优势地形，雪地作战时攻击、防御和速度各加1，行军时按雪地原生部队计算移动消耗。
 
-**初始兵力：** 30–40 小妖精 / 4–5 石人 / 4–5 石人。
+**初始兵力：** 30–40 精怪 / 4–5 石魔像 / 4–5 石魔像。
 
 **职业：** 炼金术士
 
@@ -186,10 +185,6 @@
 
 **初始技能：** 初级进攻术 / 初级箭术；无魔法书与初始法术。
 
-#### 创作难度
-
-★★★★<img src="assets/ui/half-star.svg" alt="半星" title="半星" height="16">（4.5 / 5）
-
 #### 创作方向
 
 新增两种兵种、原生三选数量升级、射击与飞行机制、完整像素动画和界面实时刷新。
@@ -222,10 +217,6 @@
 
 **初始技能：** 初级防御术 / 初级进攻术；无魔法书与初始法术。
 
-#### 创作难度
-
-★★★★<img src="assets/ui/half-star.svg" alt="半星" title="半星" height="16">（4.5 / 5）
-
 #### 创作方向
 
 英雄限定钻地移动、分级反击机制、大小九头破土动画，以及头像与兵种说明整合。
@@ -255,10 +246,6 @@
 
 **初始技能：** 初级智慧术 / 初级侦察术。
 
-#### 创作难度
-
-★★★★☆（4 / 5）
-
 #### 创作方向
 
 移动后挖掘、方尖塔同步、大小保底机制设计。
@@ -285,10 +272,6 @@
 **四维：** 2/2/1/1
 
 **初始技能：** 初级弹道术 / 初级炮术；无魔法书与初始法术。
-
-#### 创作难度
-
-★★★★★（5 / 5）
 
 #### 创作方向
 
@@ -321,15 +304,13 @@
 
 **初始技能：** 中级招魂术；魔法书自带悲泣。
 
-#### 创作难度
-
-★★★★★（5 / 5）
-
 #### 创作方向
 
 兵种转换框架设计、基础生命值献祭结算、自定义按钮设计、HotA/HD 双运行路径的兼容适配。
 
 #### 破灭重塑使用说明
+
+厄瑞玻斯现占墓园 75 号位，替换原鹰眼术英雄尼姆巴斯。64 号位为斯强克，使用「雷暴」特长。
 
 - 骷髅兵和骷髅勇士每60只转化1只骨龙，自动计算最大数量，余数放入空兵槽；需要保留余数而没有空位时提示部队已满，不结算。其他兵种的等级倍率按来源兵种等级计算：1级 2.0、2级 1.8、3级 1.6、4级 1.4、5级 1.2、6级 1.0；对应生命门槛为 `240 × 等级倍率`。
 - 仅能在冒险地图中厄瑞玻斯自己的英雄军队兵种信息窗使用；战斗、城镇驻军及另一名英雄的军队不能直接献祭。
@@ -350,19 +331,29 @@
 
 <p><img src="assets/portraits/vivian.png" alt="薇薇安" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/vivian.png" alt="元素巫裔" height="72"></p>
 
-**英雄简介：** 薇薇安继承了父亲的魔力和母亲与元素沟通的天赋。她以法师为荣，宁可远远击溃敌人。左键点击头像，阅读完整传记。
-
-**英雄阵营：** 地下城阵营；替换原石肤英雄达克斯多。
-
 **特长效果：** 元素巫裔——元素学派、同系元素和超额法力都能强化伤害魔法。薇薇安每轮可施法两次。左键点击特长图标，查看完整技能说明。
 
-**初始兵力：** 20–30 洞穴人 / 6–8 鹰身女妖 / 3–4 眼怪
+<details><summary>完整特长说明</summary>
 
-**职业：** 术士
+**元素爆发**　气、水、火、土系技能分别强化本系伤害魔法。初级增加20%，中级50%，高级100%。魔箭取四系中最高等级。升至高级，可在战斗中打开魔法书或施法时习得本系伤害魔法及召唤元素。
 
-**四维：** 0/0/3/2
+**元素共鸣**　战场上至少有一队存活的己方同系元素时，该系伤害魔法威力增加100%。出战、召唤和升级形态都算，多队同系元素只计一次。
 
-**初始技能：** 初级智慧术 / 初级魔力。魔法书自带魔箭。
+**法力超载**　学会智力后，如果施法前的魔法值超过上限，此次伤害魔法威力增加100%。
+
+**魔力血脉**　以上三项加成通常相加，掌握高级魔力后改为相乘。例如三项各增加100%时，总倍率由4倍变为8倍，再结算其余修正。
+
+**施法者之心**　升级抽到攻击时改增力量，抽到防御时改增知识。1至9级的力量、知识成长概率分别为60%、40%，此后各为50%。
+
+**施法者的骄傲**　当前攻击与防御合计超过10点后，每超出1点，伤害魔法威力降低2%，最多降低30%。装备和建筑带来的攻防也计入。
+
+**法术穿透**　伤害魔法无视石人、铁人、金人、钻石人、钢魔像及火鸟的法术减伤。仍须遵守魔法免疫、学派免疫和抵抗判定。
+
+**二重咏唱**　每轮可施法两次。施放第一道法术后，点击战场上的英雄发动第二次施法。
+
+**魔力延伸**　无论哪一方携带禁魔球，薇薇安都能施法，对方英雄仍受禁魔球限制。
+
+</details>
 
 ---
 
@@ -370,19 +361,45 @@
 
 <p><img src="assets/portraits/joandane.png" alt="乔安黛" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/joandane.png" alt="神谕" height="72"></p>
 
-**英雄简介：** 埃拉西亚沦陷后，农家出身的牧师乔安黛在祈祷中获得号令天使的权柄，披上白袍，召集军民踏上归乡之路。左键点击头像，阅读完整传记。
-
-**英雄阵营：** 城堡阵营；替换原鹰眼术英雄塞亚。
-
 **特长效果：** 神谕——乔安黛以天使和城堡军光复埃拉西亚。领导术逐级解锁各兵种的神迹，高级时可感召野外城堡部队。左键点击特长图标，查看完整技能说明。
 
-**初始兵力：** 1 天使
+<details><summary>完整特长说明</summary>
 
-**职业：** 牧师
+**初级领导术**
 
-**四维：** 1/0/2/2
+天使和大天使的攻击、防御、最低与最高杀伤各加10。开战时若有天使或大天使，己方城堡兵速度加2，天使阵亡后仍有效。
 
-**初始技能：** 初级智慧术 / 初级领导术。魔法书自带祝福。
+剑士、十字军、僧侣、祭司从首回合起每轮获得孤注一掷。祭司还能主动施放疗伤，清除可治愈的负面状态并固定恢复50点生命，与祭司数量和英雄力量无关。
+
+**中级领导术**
+
+开战时若有天使或大天使，城堡兵近战和远射命中可驱散目标身上的增益，天使阵亡后仍有效。
+
+枪兵、戟兵整队阵亡时，对相邻敌军各造成70＋5×临死前兵数的伤害。爆炸不伤友军，尸体仍可复活。
+
+弩手、神射手射击时忽略目标30%防御。有伤害的每一箭额外造成一个目标单位生命值的伤害，神射手的两箭分别结算。
+
+狮鹫、皇家狮鹫反击时也波及周围敌军。本轮第一次反击为原伤害，此后依次为1.5、2、2.5倍，最高2.5倍；新回合重新累计。
+
+骑士、冠军骑士在本轮冲锋移动后攻击，伤害翻倍，目标不能反击。
+
+**高级领导术**
+
+胜利后，每支开战时已有的城堡部队，分别按每只存活大天使100点生命复活阵亡者，人数不超过开战时。大天使自身、外族兵除外，此效果不消耗战场复活次数。
+
+野外城堡部队愿意全数免费加入，无需外交术。拒绝后部队留在原地，不会开战。
+
+**光复天赋　初始生效**
+
+光复之师：有城堡兵时，外族兵暂离战场，战后归队；若全军均为外族，照常出战。
+
+复仇者之怒：己方一队城堡兵阵亡，其余存活城堡兵攻击加5，可叠加，复活不清除既有加成。
+
+乘胜追击：己方任一城堡建有奇迹后，城堡兵歼灭一队敌军，可再次行动。
+
+同仇敌忾：城堡兵对地狱、墓园、地下城、据点和要塞兵种的物理伤害翻倍。英雄伤害魔法不受加成。
+
+</details>
 
 ---
 
@@ -403,10 +420,6 @@
 **四维：** 3/1/1/1
 
 **初始技能：** 初级战术 / 初级进攻术。
-
-#### 创作难度
-
-★★★<img src="assets/ui/half-star.svg" alt="半星" title="半星" height="16">☆（3.5 / 5）
 
 #### 创作方向
 
@@ -474,10 +487,6 @@
 
 **初始技能：** 初级智慧术 / 初级水系魔法；魔法书自带治愈。
 
-#### 创作难度
-
-★★★★☆（4 / 5）
-
 #### 创作方向
 
 原创魔法效果、永久复活结算与新魔法机制开发。
@@ -544,10 +553,6 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 
 **初始技能：** 初级智慧术 / 初级智力；魔法书自带观天。
 
-#### 创作难度
-
-★★★☆☆（3 / 5）
-
 #### 额外说明
 
 厄运沙漏、诅咒之地等直接禁止幸运生效的效果仍然有效。
@@ -577,10 +582,6 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 
 **初始技能：** 初级智慧术 / 初级学术；魔法书自带屠戮。
 
-#### 创作难度
-
-★☆☆☆☆（1 / 5）
-
 #### 创作方向
 
 原生辅助技能特长重构与双向英雄交互规则扩展。
@@ -592,7 +593,7 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-**Current version:** [Download HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx)
+**Current version:** [Download HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)
 
 [Global Options Guide](docs/GLOBAL_OPTIONS.md#global-options)
 
@@ -711,7 +712,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 #### Sword of Frost Guide
 
 - Equipping the Sword of Frost grants Winter Judgment, a level-4 Water combat spell costing 24 spell points. It freezes eligible enemy stacks for 3 rounds. The first creature physical attack against a frozen stack deals 25% more damage and breaks the freeze.
-- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.docx) lists each skill and its bonuses.
+- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf) lists each skill and its bonuses.
 - While wielding the sword, Advanced/Expert Runes adds 3/6 rune stacks at combat start, and Advanced/Expert Air Magic gives friendly creatures +1/+2 Speed.
 - The Monday tavern refresh no longer gives Kija a second Sword of Frost.
 
@@ -760,10 +761,6 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 **Starting skills:** Basic Offense / Basic Archery; no spell book or starting spell.
 
-#### Creation Difficulty
-
-★★★★<img src="assets/ui/half-star.svg" alt="Half star" title="Half star" height="16"> (4.5 / 5)
-
 #### Creative Direction
 
 Two new creatures, native three-choice quantity upgrades, shooting and flight, complete pixel animations, and live interface updates.
@@ -796,10 +793,6 @@ Two new creatures, native three-choice quantity upgrades, shooting and flight, c
 
 **Starting skills:** Basic Armorer / Basic Offense; no spell book or starting spell.
 
-#### Creation Difficulty
-
-★★★★<img src="assets/ui/half-star.svg" alt="Half star" title="Half star" height="16"> (4.5 / 5)
-
 #### Creative Direction
 
 Hero-scoped burrowing, separate retaliation rules for both Hydra types, custom dirt effects, portraits, and creature descriptions.
@@ -829,10 +822,6 @@ Hero-scoped burrowing, separate retaliation rules for both Hydra types, custom d
 
 **Starting skills:** Basic Wisdom / Basic Scouting.
 
-#### Creation Difficulty
-
-★★★★☆ (4 / 5)
-
 #### Creative Direction
 
 Digging after movement, synchronized Obelisk state, and dual pity mechanism design.
@@ -859,10 +848,6 @@ Digging after movement, synchronized Obelisk state, and dual pity mechanism desi
 **Primary stats:** 2/2/1/1
 
 **Starting skills:** Basic Ballistics / Basic Artillery; no spell book or starting spell.
-
-#### Creation Difficulty
-
-★★★★★ (5 / 5)
 
 #### Creative Direction
 
@@ -895,15 +880,13 @@ War-machine action-chain extensions, post-combat repair and dynamic bonuses, Amm
 
 **Starting skills:** Advanced Necromancy; the spell book starts with Sorrow.
 
-#### Creation Difficulty
-
-★★★★★ (5 / 5)
-
 #### Creative Direction
 
 Creature-conversion framework design, base-HP sacrifice settlement, custom button design, and compatibility across the HotA and HD runtime paths.
 
 #### Ruinous Reforging Rules
+
+Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Straker occupies slot 64 with Thunderstorm.
 
 - Skeletons and Skeleton Warriors convert at 60 per Bone Dragon. The maximum number is calculated automatically and any remaining skeletons use a free army slot. If a remainder requires a slot and none is free, the native army-full warning appears and nothing is changed. Other creatures retain the tier multiplier of 2.0 / 1.8 / 1.6 / 1.4 / 1.2 / 1.0 for tiers 1–6 respectively; the required HP threshold is `240 × tier multiplier`.
 - Available only from Erebus's own hero-army creature window on the adventure map; never in combat, a town garrison, or another hero's army.
@@ -924,19 +907,21 @@ Creature-conversion framework design, base-HP sacrifice settlement, custom butto
 
 <p><img src="assets/portraits/vivian.png" alt="Vivian" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/vivian.png" alt="Elemental Scion" height="72"></p>
 
-**Hero biography:** Vivian inherited her father’s magical power and her mother’s gift for communicating with elementals. She takes pride in being a mage and would rather strike down her enemies from afar. Left-click her portrait to read the full biography.
-
-**Hero faction:** Dungeon; replaces Daxtos, the Stone Skin specialist.
-
 **Specialty effect:** Elemental Scion — Elemental Magic skills, matching elementals, and spell points above her normal maximum all strengthen damage spells. Vivian can cast twice per round. Left-click the specialty icon to read the full skill rules.
 
-**Starting army:** 20–30 Troglodytes / 6–8 Harpies / 3–4 Beholders
+<details><summary>Full specialty rules</summary>
 
-**Class:** Warlock
+**Elemental Burst and Resonance**  Basic, Advanced, and Expert elemental magic increase the damage of spells in that school by 20%, 50%, and 100%. Magic Arrow uses the highest of the four schools. At Expert, opening the spellbook in combat or casting a spell teaches that school’s damage spells and corresponding elemental summon. A surviving friendly elemental of the matching school adds 100%, including upgraded and summoned elementals. Multiple matching stacks count once.
 
-**Primary stats:** 0/0/3/2
+**Mana Overload and Magical Bloodline**  With Intelligence, damage spells gain 100% damage if Vivian starts the cast above her normal spell-point maximum. Burst, Resonance, and Overload add together until Expert Sorcery makes them multiply. Three bonuses of 100% give four times the damage before Expert Sorcery and eight times the damage with it, before other adjustments.
 
-**Starting skills:** Basic Wisdom / Basic Sorcery. Starts with Magic Arrow in the spellbook.
+**A Caster’s Heart and Pride**  Level-ups that roll Attack grant Spell Power, and those that roll Defense grant Knowledge. The odds are 60% and 40% through level 9, then 50% each. Each point of combined Attack and Defense above 10 reduces damage spell power by 2%, capped at 30%. Both equipment and adventure-map bonuses count.
+
+**Spell Penetration**  Damage spells bypass the damage reduction of Stone, Iron, Gold, Diamond and Steel Golems and Firebirds. Magic immunity, school immunity and magic resistance still apply.
+
+**Double Casting and Magic Extension**  After casting once, click Vivian on the battlefield to cast a second spell that round. The Orb of Inhibition blocks the enemy hero as usual, whichever side carries it, while Vivian can still cast.
+
+</details>
 
 ---
 
@@ -944,19 +929,19 @@ Creature-conversion framework design, base-HP sacrifice settlement, custom butto
 
 <p><img src="assets/portraits/joandane.png" alt="Joandane" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/joandane.png" alt="Oracle" height="72"></p>
 
-**Hero biography:** After Erathia fell, Joandane, a cleric from a farming family, received the power to command angels in answer to her prayers. She put on her white robes and rallied soldiers and civilians to lead them home. Left-click her portrait to read the full biography.
-
-**Hero faction:** Castle; replaces Sanya, the Eagle Eye specialist.
-
 **Specialty effect:** Oracle — Joandane leads angels and Castle troops to reclaim Erathia. Each rank of Leadership unlocks new miracles for her troops. At Expert, she can persuade wandering Castle creatures to join. Left-click the specialty icon to read the full skill rules.
 
-**Starting army:** 1 Angel
+<details><summary>Full specialty rules</summary>
 
-**Class:** Cleric
+**Basic Leadership**  Angels and Archangels gain +10 Attack, Defense, minimum damage and maximum damage. If one is present at the start of battle, Castle troops gain +2 Speed for the entire battle. Swordsmen, Crusaders, Monks and Zealots gain Frenzy each round starting in round one. Zealots can cast Cure to remove curable debuffs and restore a fixed 50 HP.
 
-**Primary stats:** 1/0/2/2
+**Advanced Leadership**  Starting with Angels or Archangels grants Castle troops offensive dispel for the battle. Fallen Pikemen and Halberdiers deal 70 + 5 × their pre-death count to each adjacent enemy, leaving a corpse. Archers and Marksmen ignore 30% of the target’s Defense and add one target creature’s HP in damage to each damaging shot. Each Griffin retaliation after the first that round adds 50% damage, up to 2.5 times normal, and hits adjacent enemies. Cavaliers and Champions that make a charge move that round deal double damage on attack and prevent retaliation.
 
-**Starting skills:** Basic Wisdom / Basic Leadership. Starts with Bless in the spellbook.
+**Expert Leadership**  After victory, each Castle stack present at the start can recover casualties worth 100 HP per surviving Archangel. This excludes Archangels and non-Castle troops and does not use up the in-battle resurrection. Wandering Castle creatures offer to join in full at no cost and without Diplomacy. Declining leaves them in place without a fight.
+
+**Restoration abilities**  With any Castle stack in the army, non-Castle troops sit out the battle and return afterward. An all-foreign army fights as usual. When a friendly Castle stack falls, the surviving Castle stacks gain a cumulative +5 Attack retained through resurrection. Once any allied Castle owned by the player has its Grail structure, Castle stacks can act again after defeating an enemy stack. Castle troops deal double physical damage to Inferno, Necropolis, Dungeon, Stronghold and Fortress creatures, without affecting the hero’s spell damage.
+
+</details>
 
 ---
 
@@ -977,10 +962,6 @@ Creature-conversion framework design, base-HP sacrifice settlement, custom butto
 **Primary stats:** 3/1/1/1
 
 **Starting skills:** Basic Tactics / Basic Offense.
-
-#### Creation Difficulty
-
-★★★<img src="assets/ui/half-star.svg" alt="Half star" title="Half star" height="16">☆ (3.5 / 5)
 
 #### Creative Direction
 
@@ -1048,10 +1029,6 @@ Where the project began and the technical foundation for every original hero; ne
 
 **Starting skills:** Basic Wisdom / Basic Water Magic; the spell book starts with Cure.
 
-#### Creation Difficulty
-
-★★★★☆ (4 / 5)
-
 #### Creative Direction
 
 Original spell effects, permanent resurrection settlement, and new spell-mechanic development.
@@ -1118,10 +1095,6 @@ H = native HotA 1.8.0 settlement: add 10% of B for every complete
 
 **Starting skills:** Basic Wisdom / Basic Intelligence; the spell book starts with View Air.
 
-#### Creation Difficulty
-
-★★★☆☆ (3 / 5)
-
 #### Additional Note
 
 The Hourglass of the Evil Hour, Cursed Ground, and other effects that directly disable Luck remain effective.
@@ -1150,10 +1123,6 @@ Fixed Luck, guaranteed Luck on every stack's first active attack, and compatibil
 **Primary stats:** 0/2/1/2
 
 **Starting skills:** Basic Wisdom / Basic Scholar; the spell book starts with Slayer.
-
-#### Creation Difficulty
-
-★☆☆☆☆ (1 / 5)
 
 #### Creative Direction
 
