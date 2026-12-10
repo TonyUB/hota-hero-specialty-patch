@@ -1,9 +1,9 @@
 <h1 align="center">英雄无敌3-HOTA-新英雄特长开发专栏<br>Heroes of Might and Magic III: Horn of the Abyss — New Hero Specialty Development</h1>
 
-<p align="center"><strong>作者 / Author：</strong>会安魂祈祷的小猫<br>
+<p align="center"><strong>作者 / Author：</strong><img src="assets/credits/author.png" alt="会安魂祈祷的小猫" height="23" align="middle"><br>
 <strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
-<strong>GreatSword_高</strong>　B站空间：<a href="https://space.bilibili.com/226309384/dynamic">https://space.bilibili.com/226309384/dynamic</a><br>
-<strong>风和自由</strong>　B站空间：<a href="https://space.bilibili.com/477966023">https://space.bilibili.com/477966023</a><br>
+<img src="assets/credits/gao.png" alt="GreatSword_高" height="23" align="middle">　B站空间：<a href="https://space.bilibili.com/226309384/dynamic">https://space.bilibili.com/226309384/dynamic</a><br>
+<img src="assets/credits/creator.png" alt="风和自由" height="23" align="middle">　B站空间：<a href="https://space.bilibili.com/477966023">https://space.bilibili.com/477966023</a><br>
 <a href="#版权声明与发布授权">版权声明与发布授权 / Copyright and release permission</a></p>
 
 <p align="center"><sub>点击左侧三角图标，展开对应语言或版权声明的详细内容。<br>Click the triangle icon on the left to expand your preferred language or the copyright notice.</sub></p>
@@ -331,7 +331,19 @@
 
 <p><img src="assets/portraits/vivian.png" alt="薇薇安" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/vivian.png" alt="元素巫裔" height="72"></p>
 
+**英雄简介：** 薇薇安继承了父亲的魔力和母亲与元素沟通的天赋。她以法师为荣，宁可远远击溃敌人。左键点击头像，阅读完整传记。
+
+**英雄阵营：** 地下城阵营；替换原石肤英雄达克斯多。
+
 **特长效果：** 元素巫裔——元素学派、同系元素和超额法力都能强化伤害魔法。薇薇安每轮可施法两次。左键点击特长图标，查看完整技能说明。
+
+**初始兵力：** 20–30 洞穴人 / 6–8 鹰身女妖 / 3–4 眼怪
+
+**职业：** 术士
+
+**四维：** 0/0/3/2
+
+**初始技能：** 初级智慧术 / 初级魔力。魔法书自带魔箭。
 
 <details><summary>完整特长说明</summary>
 
@@ -361,7 +373,19 @@
 
 <p><img src="assets/portraits/joandane.png" alt="乔安黛" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/joandane.png" alt="神谕" height="72"></p>
 
+**英雄简介：** 埃拉西亚沦陷后，农家出身的牧师乔安黛在祈祷中获得号令天使的权柄，披上白袍，召集军民踏上归乡之路。左键点击头像，阅读完整传记。
+
+**英雄阵营：** 城堡阵营；替换原鹰眼术英雄塞亚。
+
 **特长效果：** 神谕——乔安黛以天使和城堡军光复埃拉西亚。领导术逐级解锁各兵种的神迹，高级时可感召野外城堡部队。左键点击特长图标，查看完整技能说明。
+
+**初始兵力：** 1 天使
+
+**职业：** 牧师
+
+**四维：** 1/0/2/2
+
+**初始技能：** 初级智慧术 / 初级领导术。魔法书自带祝福。
 
 <details><summary>完整特长说明</summary>
 
@@ -907,7 +931,19 @@ Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Str
 
 <p><img src="assets/portraits/vivian.png" alt="Vivian" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/vivian.png" alt="Elemental Scion" height="72"></p>
 
+**Hero biography:** Vivian inherited her father’s magical power and her mother’s gift for communicating with elementals. She takes pride in being a mage and would rather strike down her enemies from afar. Left-click her portrait to read the full biography.
+
+**Hero faction:** Dungeon; replaces Daxtos, the Stone Skin specialist.
+
 **Specialty effect:** Elemental Scion — Elemental Magic skills, matching elementals, and spell points above her normal maximum all strengthen damage spells. Vivian can cast twice per round. Left-click the specialty icon to read the full skill rules.
+
+**Starting army:** 20–30 Troglodytes / 6–8 Harpies / 3–4 Beholders
+
+**Class:** Warlock
+
+**Primary stats:** 0/0/3/2
+
+**Starting skills:** Basic Wisdom / Basic Sorcery. Starts with Magic Arrow in the spellbook.
 
 <details><summary>Full specialty rules</summary>
 
@@ -929,7 +965,19 @@ Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Str
 
 <p><img src="assets/portraits/joandane.png" alt="Joandane" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/joandane.png" alt="Oracle" height="72"></p>
 
+**Hero biography:** After Erathia fell, Joandane, a cleric from a farming family, received the power to command angels in answer to her prayers. She put on her white robes and rallied soldiers and civilians to lead them home. Left-click her portrait to read the full biography.
+
+**Hero faction:** Castle; replaces Sanya, the Eagle Eye specialist.
+
 **Specialty effect:** Oracle — Joandane leads angels and Castle troops to reclaim Erathia. Each rank of Leadership unlocks new miracles for her troops. At Expert, she can persuade wandering Castle creatures to join. Left-click the specialty icon to read the full skill rules.
+
+**Starting army:** 1 Angel
+
+**Class:** Cleric
+
+**Primary stats:** 1/0/2/2
+
+**Starting skills:** Basic Wisdom / Basic Leadership. Starts with Bless in the spellbook.
 
 <details><summary>Full specialty rules</summary>
 
