@@ -1,12 +1,20 @@
 # 公开版本摘要 / Release History
 
+## 史诗英雄 V1.01 / Epic Heroes V1.01
+
+2026-12-13 · 修复地编单层地图查找崩溃和克拉斯电脑回合卡住的问题。地编可连续定位同类目标，中英文手册已删除重复段落。
+
+The map editor now supports repeated searches and avoids reading a missing underground level. AI turns no longer wait for Klas’s confirmation dialog. The handbook has been corrected in both languages.
+
+[当前版本说明 / Current release](releases/Epic_Heroes_V1.01.md) · [旧版补丁导航 / Previous versions](../OLD/README.md)
+
 ## 史诗英雄 V1.0 / Epic Heroes V1.0
 
 2026-12-12 · 史诗英雄 V1.0 延续新英雄特长补丁 V1.82，整合双编辑器并更新双语手册。
 
 Epic Heroes V1.0 succeeds V1.82 and includes both editors and an updated bilingual handbook.
 
-[当前版本说明 / Current release](releases/Epic_Heroes_V1.0.md) · [旧版补丁导航 / Previous versions](../OLD/README.md)
+[版本说明 / Release notes](releases/Epic_Heroes_V1.0.md) · [旧版补丁导航 / Previous versions](../OLD/README.md)
 
 ## HOTA_NEW_HERO_V1.82
 

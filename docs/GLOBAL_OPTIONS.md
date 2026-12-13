@@ -42,7 +42,7 @@
 
 在本地手动战斗中，左键点击左侧空格选择英雄魔法，指向目标按 Shift 加对应数字键绑定。按该数字键或左键点击图标施放。右键单击清空整格，Shift 加右键只清除目标，Shift 加左键更换法术。HD 内部分辨率至少为 1076 × 630。
 
-[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf)
+[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01_Handbook.pdf)
 
 ## Global Options
 
@@ -84,4 +84,4 @@ Heroes can learn up to twelve secondary skills. Scroll down on the hero screen t
 
 In manual local battles, click an empty slot on the left to choose a hero spell. Point at a target and press Shift plus the slot number to bind it. Press the number or click the spell to cast. Right-click to clear the slot, Shift + right-click to clear just the target, or Shift + left-click to change the spell. Use an HD internal resolution of at least 1076 × 630.
 
-[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf)
+[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01_Handbook.pdf)
