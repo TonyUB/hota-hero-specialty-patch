@@ -2,7 +2,7 @@
 
 [返回首页 / Back to the project page](../README.md) · [English](#global-options)
 
-在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选六个按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时六项均默认关闭，原有的对战规则仍可单独选择。
+在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选七个新增按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时七项均默认关闭，原有的对战规则仍可单独选择。
 
 这些选项是本机全局设置。确认后会记住选择，载入存档也会使用本机现有设置。选项不会写入单个存档或在联机玩家之间同步，本版验证范围为 HD 单人场景。
 
@@ -38,9 +38,15 @@
 
 英雄最多可学十二项辅助技能。在英雄详情页向下滑动，可依次查看第 3–10 项和第 5–12 项。关闭选项后，已有的额外技能仍可查看。
 
+## 7. 一键施法
+
+在本地手动战斗中，左键点击左侧空格选择英雄魔法，指向目标按 Shift 加对应数字键绑定。按该数字键或左键点击图标施放。右键单击清空整格，Shift 加右键只清除目标，Shift 加左键更换法术。HD 内部分辨率至少为 1076 × 630。
+
+[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf)
+
 ## Global Options
 
-Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the six options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All six are off on a fresh installation. The tournament rules toggle remains available.
+Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the seven added options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All seven are off on a fresh installation. The tournament rules toggle remains available.
 
 The options apply to the local installation, including games loaded from saves. The settings are remembered locally and do not travel with a save or synchronize across multiplayer clients. This release was tested in HD single-player scenarios.
 
@@ -73,3 +79,9 @@ At level-up, the game draws one additional legal skill from the hero’s class p
 ### 6. 12 Secondary Skill Slots
 
 Heroes can learn up to twelve secondary skills. Scroll down on the hero screen to see slots 3–10 or 5–12. Extra skills already learned remain visible if you turn the option off.
+
+### 7. Quick Cast
+
+In manual local battles, click an empty slot on the left to choose a hero spell. Point at a target and press Shift plus the slot number to bind it. Press the number or click the spell to cast. Right-click to clear the slot, Shift + right-click to clear just the target, or Shift + left-click to change the spell. Use an HD internal resolution of at least 1076 × 630.
+
+[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf)

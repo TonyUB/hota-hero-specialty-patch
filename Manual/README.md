@@ -1,7 +1,9 @@
-# 英雄手册 / Hero Handbook
+# 史诗英雄 V1.0 使用手册 / Epic Heroes V1.0 Handbook
 
-[当前 V1.82 中英文英雄手册](HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)
+[下载中英文手册 / Download the bilingual PDF](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf)
 
-薇薇安和乔安黛位于埃尔芙之前。点击首页 5×4 网格中的头像或姓名可直达对应英雄章节。
+点封面头像或姓名可直达英雄资料。第 2 页为目录，第 3–5 页为全局选项，第 6 页起为英雄资料。
 
-[V1.81 手册](HOTA_NEW_HERO_V1.81_HERO_HANDBOOK.docx) · [V1.80 手册](HOTA_NEW_HERO_V1.80_HERO_HANDBOOK.docx) · [V1.8 手册](HOTA_NEW_HERO_V1.8_HERO_HANDBOOK.docx) · [V1.73 手册](HOTA_NEW_HERO_V1.73_HERO_HANDBOOK.docx) · [V1.71 手册](HOTA_NEW_HERO_V1.71_HERO_HANDBOOK.docx) · [V1.61 手册](HOTA_NEW_HERO_V1.61_HERO_HANDBOOK.docx) · [V1.6 手册](HOTA_NEW_HERO_V1.6_HERO_HANDBOOK.docx)
+Select a portrait or name on the cover to open a hero profile. The contents are on page 2, global options on pages 3–5 and hero profiles from page 6.
+
+[返回首页 / Home](../README.md) · [旧版补丁与手册 / Previous versions](../OLD/README.md)

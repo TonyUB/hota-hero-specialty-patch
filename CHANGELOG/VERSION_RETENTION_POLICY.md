@@ -1,6 +1,14 @@
 # 正式版本保留与还原
 
-当前 V1.82 的 SHA-256 为 `0f8c9d021d73038573de213badab8765baf516ed2f28aee09253920db575234e`。
+## 史诗英雄 V1.0 · 2026-12-12
+
+当前正式版 [Epic Heroes V1.0](releases/Epic_Heroes_V1.0.md) 继承新英雄特长补丁 V1.82，使用独立标签 `epic-heroes-v1.0`。完整包 SHA-256 为 `a591258c53e764d9419cf87d777422a2763dd2a69b1440ecdec04a81884e7066`。
+
+[旧版补丁导航 / Previous versions](../OLD/README.md) 汇总历代可核验下载、独立补丁和仅存说明的版本。此前的文件地址、标签与 Release 保留原样。[V1.82 最终版门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/c925b6a4a436ed993af4c8fb8ff3492ad7332688/README.md) 保留当时的 PDF 入口。
+
+## 历史记录
+
+V1.82 的 SHA-256 为 `0f8c9d021d73038573de213badab8765baf516ed2f28aee09253920db575234e`。
 
 V1.81 的 SHA-256 为 `1d229c08a5857a12a527104f82bdeccebe34c7f13690d09023e287c7fe9d416e`。上一版 [V1.80 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.80/README.md)及下载文件保留。
 
@@ -13,6 +21,6 @@ V1.80 最终热修的 SHA-256 为 `9949201bff414f00e7a2495914ba56c1a9bd60f8d53b1
 
 历史V1.61：SHA-256 `e40da0f200d3f70d595abab840770f89e756c8ad395f4bcd5a9e4ca9cce750fc`。历史V1.6：SHA-256 `c99859c9f014f121b8982656de16a903277bc60fd482e76126c3a9251f5b0e7c`。
 
-V1.6门帘固定于公开提交[c128a71](https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md)，保持原文不变；其原Download和Manual文件保留原地址和字节，以兼容该门帘的固定下载链接。首页提供 1.8、1.73、1.71、1.61 和 1.6 的历史门帘入口。
+V1.6门帘固定于公开提交[c128a71](https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md)，保持原文不变；其原Download和Manual文件保留原地址和字节，以兼容该门帘的固定下载链接。
 
 更早V1.53从同一公开提交的`OLD/HOTA_NEW_HERO_V1.53.zip`恢复，SHA-256 `1628cf4addf40e3d0f569682ef8179c3d20d3bc1709a5498e42e3572fb7c950f`；当前OLD轮换为V1.6。历史Release保持不变。

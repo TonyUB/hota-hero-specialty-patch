@@ -1,10 +1,18 @@
-# 公开版本摘要
+# 公开版本摘要 / Release History
+
+## 史诗英雄 V1.0 / Epic Heroes V1.0
+
+2026-12-12 · 史诗英雄 V1.0 延续新英雄特长补丁 V1.82，整合双编辑器并更新双语手册。
+
+Epic Heroes V1.0 succeeds V1.82 and includes both editors and an updated bilingual handbook.
+
+[当前版本说明 / Current release](releases/Epic_Heroes_V1.0.md) · [旧版补丁导航 / Previous versions](../OLD/README.md)
 
 ## HOTA_NEW_HERO_V1.82
 
 2026-12-10 发布。新增薇薇安、乔安黛和手册头像导航。
 
-[当前正式版](releases/HOTA_NEW_HERO_V1.82.md)
+[V1.82 版本说明](releases/HOTA_NEW_HERO_V1.82.md)
 
 ## HOTA_NEW_HERO_V1.81
 

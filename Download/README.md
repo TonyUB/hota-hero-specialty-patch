@@ -1,11 +1,11 @@
-# Download
+# 史诗英雄 V1.0 / Epic Heroes V1.0
 
-当前正式版：[HOTA_NEW_HERO_V1.82.zip](HOTA_NEW_HERO_V1.82.zip)
+[下载完整补丁 ZIP / Download full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0.zip) · [中英文手册 PDF / Bilingual handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf)
 
-SHA-256：`0f8c9d021d73038573de213badab8765baf516ed2f28aee09253920db575234e`
+适用于 HotA 1.8.0 中文 HD 版，已包含两个编辑器。请保留压缩包中的目录结构。
 
-[安装说明](HOTA_NEW_HERO_V1.82_README.md) · [文件清单](HOTA_NEW_HERO_V1.82_manifest.json) · [中英文英雄手册](../Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf) · [全局按钮说明](../docs/GLOBAL_OPTIONS.md)
+For Chinese HotA 1.8.0 HD. Both editors are included. Preserve the folder structure when extracting.
 
-V1.82 新增薇薇安「元素巫裔」和乔安黛「神谕」。
+[安装说明 / Installation](Epic_Heroes_V1.0_README.md) · [文件清单 / Manifest](Epic_Heroes_V1.0_manifest.json) · [旧版补丁导航 / Previous versions](../OLD/README.md)
 
-[V1.80 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.80/README.md) · [V1.8 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.8/README.md) · [V1.73 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md) · [V1.71 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md) · [V1.61 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md) · [V1.6 门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.6/README.md)
+**ZIP SHA-256**  `a591258c53e764d9419cf87d777422a2763dd2a69b1440ecdec04a81884e7066`

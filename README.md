@@ -1,4 +1,4 @@
-<h1 align="center">英雄无敌3-HOTA-新英雄特长开发专栏<br>Heroes of Might and Magic III: Horn of the Abyss — New Hero Specialty Development</h1>
+<h1 align="center">史诗英雄 V1.0<br>Epic Heroes V1.0</h1>
 
 <p align="center"><strong>作者 / Author：</strong><img src="assets/credits/author.png" alt="会安魂祈祷的小猫" height="23" align="middle"><br>
 <strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
@@ -6,20 +6,22 @@
 <img src="assets/credits/creator.png" alt="风和自由" height="23" align="middle">　B站空间：<a href="https://space.bilibili.com/477966023">https://space.bilibili.com/477966023</a><br>
 <a href="#版权声明与发布授权">版权声明与发布授权 / Copyright and release permission</a></p>
 
-<p align="center"><sub>点击左侧三角图标，展开对应语言或版权声明的详细内容。<br>Click the triangle icon on the left to expand your preferred language or the copyright notice.</sub></p>
+<p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
-<p align="center">本项目专注于《英雄无敌 III：深渊号角》（HotA）1.8.0 版本的英雄新特长开发、机制研究与实机验证。<br>This project focuses on developing, researching, and playtesting new hero specialties for Heroes of Might and Magic III: Horn of the Abyss (HotA) 1.8.0.</p>
+<p align="center">
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0.zip">下载完整补丁 / Download full patch</a></strong>
+  &nbsp; · &nbsp;
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf">下载中英文手册 / Download bilingual handbook (PDF)</a></strong>
+</p>
 
-<p align="center"><sub><a href="docs/EXPERIENCE_ACCESS.md">开发经验资料访问与借阅申请 / Development Experience Access Request</a></sub></p>
+<p align="center"><a href="OLD/README.md">旧版补丁导航 / Previous versions</a></p>
 
-<p align="center"><strong>当前版本 / Latest：<a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/tag/v1.82">1.82</a></strong> · <strong>历史版本 / History：</strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.73/README.md">1.73</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.71/README.md">1.71</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/v1.61/README.md">1.61</a> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/blob/c128a71c34bf5cead40bd79e0adfae6cc6153eaa/README.md">1.6</a></p>
+<p align="center"><sub>展开下方的中文或英文栏目查看英雄资料。<br>Expand either language section below to browse the hero profiles.</sub></p>
 
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-**当前版本下载：** [HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**手册下载：** [HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)
-
-[全局按钮说明](docs/GLOBAL_OPTIONS.md)
+完整包内含地图编辑器、随机地图模板编辑器和 PDF 手册。关闭游戏与编辑器，将压缩包解压到 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖同名文件。运行 `h3hota HD.exe`，建议新开地图。
 
 ## 第一大类  原创英雄
 
@@ -136,7 +138,7 @@
 #### 寒冰之剑使用说明
 
 - 装备寒冰之剑可施放凛冬裁决。这是消耗 24 点魔法值的 4 级水系战斗魔法，冻结可受影响的敌军 3 回合。冻结单位受到首次兵种物理攻击时，伤害增加 25%，随后解除冻结。
-- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见[中英文英雄手册](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)。
+- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见中英文英雄手册。
 - 姬嘉持剑时，中级／高级符文术在开战时额外叠加 3／6 层符文。中级／高级气系魔法使己方部队速度 +1／+2。
 - 周一酒馆自然刷新时，姬嘉只保留原有的寒冰之剑。
 
@@ -610,16 +612,12 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 
 原生辅助技能特长重构与双向英雄交互规则扩展。
 
-[娱乐包下载](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_ENTERTAINMENT_V0.1.zip)&nbsp;&nbsp;&nbsp;&nbsp;[娱乐包将领说明](docs/ENTERTAINMENT_PACK_GENERALS.md#中文说明)&nbsp;&nbsp;&nbsp;&nbsp;[降灵特独立包下载](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/FRIEREN_PIXIE_HOTA_180_HD.zip)
-
 </details>
 
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-**Current version:** [Download HOTA_NEW_HERO_V1.82.zip](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_NEW_HERO_V1.82.zip)&nbsp;&nbsp;&nbsp;&nbsp;**Handbook:** [Download HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf)
-
-[Global Options Guide](docs/GLOBAL_OPTIONS.md#global-options)
+The full patch includes the map editor, random map template editor and bilingual PDF handbook. Close the game and both editors. Extract the ZIP into the folder containing `h3hota HD.exe`, merge folders and replace matching files. Launch `h3hota HD.exe` and start a new map for the full starting setup.
 
 ## Category One  Original Heroes
 
@@ -736,7 +734,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 #### Sword of Frost Guide
 
 - Equipping the Sword of Frost grants Winter Judgment, a level-4 Water combat spell costing 24 spell points. It freezes eligible enemy stacks for 3 rounds. The first creature physical attack against a frozen stack deals 25% more damage and breaks the freeze.
-- Kija gains additional bonuses from her mastered skills while wielding the sword. The [bilingual hero handbook](Manual/HOTA_NEW_HERO_V1.82_HERO_HANDBOOK.pdf) lists each skill and its bonuses.
+- Kija gains additional bonuses from her mastered skills while wielding the sword. The bilingual hero handbook lists each skill and its bonuses.
 - While wielding the sword, Advanced/Expert Runes adds 3/6 rune stacks at combat start, and Advanced/Expert Air Magic gives friendly creatures +1/+2 Speed.
 - The Monday tavern refresh no longer gives Kija a second Sword of Frost.
 
@@ -1176,9 +1174,9 @@ Fixed Luck, guaranteed Luck on every stack's first active attack, and compatibil
 
 Native secondary-skill specialty redesign and bidirectional hero-interaction rule expansion.
 
-[Entertainment Pack Download](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/HOTA_ENTERTAINMENT_V0.1.zip)&nbsp;&nbsp;&nbsp;&nbsp;[Entertainment Pack Generals](docs/ENTERTAINMENT_PACK_GENERALS.md#english-description)&nbsp;&nbsp;&nbsp;&nbsp;[Download Standalone Spirit Summoning Specialty Pack](https://github.com/TonyUB/hota-hero-specialty-patch/raw/refs/heads/main/Download/FRIEREN_PIXIE_HOTA_180_HD.zip)
-
 </details>
+
+<p align="center"><sub><a href="docs/EXPERIENCE_ACCESS.md">开发经验资料访问与借阅申请 / Development Experience Access Request</a></sub></p>
 
 <details open>
 <summary><strong>🛡️ 版权声明与发布授权 / Copyright and Release Permission</strong></summary>
