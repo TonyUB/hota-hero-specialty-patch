@@ -1,7 +1,5 @@
 # 安装史诗英雄 V1.0 / Installing Epic Heroes V1.0
 
-[下载完整包 / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0.zip) · [手册 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf)
-
 1. 关闭游戏和编辑器，备份 HotA 1.8.0 中文 HD 版目录及自定义配置。
 2. 将 ZIP 解压到 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖同名文件。保留 `Data`、`_HD3_Data`、`EdMod` 和 `Licenses`。
 3. 启动 `h3hota HD.exe`，建议新开地图。地图编辑器为 `h3hota_maped.exe`，随机地图模板编辑器为 `h3hota_tmpled.exe`。

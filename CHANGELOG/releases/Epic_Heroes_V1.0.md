@@ -2,7 +2,7 @@
 
 2026-12-12 · HotA 1.8.0 中文 HD 版
 
-[完整补丁 ZIP / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0.zip) · [中英文手册 PDF / Bilingual handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf) · [旧版补丁导航 / Previous versions](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
+[历史版本下载 / Previous versions](../../OLD/README.md)
 
 ## 中文
 

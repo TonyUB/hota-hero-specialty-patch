@@ -12,7 +12,7 @@
 
 SHA-256：`c99859c9f014f121b8982656de16a903277bc60fd482e76126c3a9251f5b0e7c`
 
-手册：[v1.6 英雄手册](../Manual/HOTA_NEW_HERO_V1.6_HERO_HANDBOOK.docx)。完整玩法规则见[特殊功能详解](../docs/SPECIAL_MECHANICS.md)。
+手册：[在历史版本中下载 v1.6 英雄手册](../OLD/README.md)。完整玩法规则见[特殊功能详解](../docs/SPECIAL_MECHANICS.md)。
 正式清单与验证范围见同名 manifest JSON/Markdown 及包内 TEST_MATRIX。
 
 Standard / HD 均已通过实际主菜单启动；本轮实际核对 HD 瓦伦三种升级及实时显示，

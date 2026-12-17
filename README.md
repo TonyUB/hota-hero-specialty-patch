@@ -1,4 +1,4 @@
-<h1 align="center">史诗英雄 V1.01<br>Epic Heroes V1.01</h1>
+<h1 align="center">史诗英雄 V1.02<br>Epic Heroes V1.02</h1>
 
 <p align="center"><strong>作者 / Author：</strong><img src="assets/credits/author.png" alt="会安魂祈祷的小猫" height="23" align="middle"><br>
 <strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
@@ -9,12 +9,12 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01.zip">下载完整补丁 / Download full patch</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02.zip">下载完整补丁 / Download full patch</a></strong>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01_Handbook.pdf">下载中英文手册 / Download bilingual handbook (PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02_Handbook.pdf">下载中英文手册 / Download bilingual handbook (PDF)</a></strong>
 </p>
 
-<p align="center"><a href="OLD/README.md">旧版补丁导航 / Previous versions</a></p>
+<p align="center"><a href="OLD/README.md">历史版本 / Previous versions</a></p>
 
 <p align="center"><sub>展开下方的中文或英文栏目查看英雄资料。<br>Expand either language section below to browse the hero profiles.</sub></p>
 

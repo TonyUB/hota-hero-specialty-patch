@@ -1,12 +1,16 @@
 # 正式版本保留与还原
 
+## 史诗英雄 V1.02 · 2026-12-17
+
+当前正式版 [Epic Heroes V1.02](releases/Epic_Heroes_V1.02.md) 基于史诗英雄 V1.01，标签为 `epic-heroes-v1.02`。安装后，游戏主菜单显示「史诗英雄 V1.02」。完整包 SHA-256 为 `448017d4e1ae6100faa59ad2d82e91d74b948a76cb5e1a10a0e9ba63a79217af`。历史下载统一从[历史版本](../OLD/README.md)进入。
+
 ## 史诗英雄 V1.01 · 2026-12-13
 
-当前正式版 [Epic Heroes V1.01](releases/Epic_Heroes_V1.01.md) 基于 V1.0，标签为 `epic-heroes-v1.01`。完整包 SHA-256 为 `654933edef02eadd8ffb10e9fb40cfa8960bf54bb509c34c27965d98f5a9927b`。如需还原，请在干净的游戏目录上安装[旧版导航](../OLD/README.md)中的对应版本。
+历史版本 [Epic Heroes V1.01](releases/Epic_Heroes_V1.01.md) 基于 V1.0，标签为 `epic-heroes-v1.01`。完整包 SHA-256 为 `654933edef02eadd8ffb10e9fb40cfa8960bf54bb509c34c27965d98f5a9927b`。如需还原，请在干净的游戏目录上安装[旧版导航](../OLD/README.md)中的对应版本。
 
 ## 史诗英雄 V1.0 · 2026-12-12
 
-前一版 [Epic Heroes V1.0](releases/Epic_Heroes_V1.0.md) 继承新英雄特长补丁 V1.82，使用独立标签 `epic-heroes-v1.0`。完整包 SHA-256 为 `a591258c53e764d9419cf87d777422a2763dd2a69b1440ecdec04a81884e7066`。
+历史版本 [Epic Heroes V1.0](releases/Epic_Heroes_V1.0.md) 继承新英雄特长补丁 V1.82，使用独立标签 `epic-heroes-v1.0`。完整包 SHA-256 为 `a591258c53e764d9419cf87d777422a2763dd2a69b1440ecdec04a81884e7066`。
 
 [旧版补丁导航 / Previous versions](../OLD/README.md) 汇总历代可核验下载、独立补丁和仅存说明的版本。此前的文件地址、标签与 Release 保留原样。[V1.82 最终版门帘](https://github.com/TonyUB/hota-hero-specialty-patch/blob/c925b6a4a436ed993af4c8fb8ff3492ad7332688/README.md) 保留当时的 PDF 入口。
 

@@ -4,7 +4,7 @@
 
 在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选七个新增按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时七项均默认关闭，原有的对战规则仍可单独选择。
 
-这些选项是本机全局设置。确认后会记住选择，载入存档也会使用本机现有设置。选项不会写入单个存档或在联机玩家之间同步，本版验证范围为 HD 单人场景。
+七项扩展功能仅在随机地图生效。战役、教学和普通固定地图会保留本机的勾选状态，但不会启用这些功能。新开单人随机地图时，才会提交这里选择的对战规则。设置不会随存档转移或在联机玩家之间同步。
 
 ## 1. 取消养步规则
 
@@ -32,7 +32,7 @@
 
 ## 5. 升级技能选项加一
 
-英雄升级时，从本职业剩余的合法候选中再抽一项。三个选项各不相同，每次仍只学一项。候选不足三项时，按实际数量显示。
+英雄升级时，从本职业剩余的合法候选中再抽一项。三个选项各不相同，每次仍只学一项。候选不足三项时，按实际数量显示。在第三项的图标或名称上按住右键，可查看本次可选等级的技能说明。
 
 ## 6. 12技能栏
 
@@ -42,13 +42,13 @@
 
 在本地手动战斗中，左键点击左侧空格选择英雄魔法，指向目标按 Shift 加对应数字键绑定。按该数字键或左键点击图标施放。右键单击清空整格，Shift 加右键只清除目标，Shift 加左键更换法术。HD 内部分辨率至少为 1076 × 630。
 
-[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01_Handbook.pdf)
+[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02_Handbook.pdf)
 
 ## Global Options
 
 Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the seven added options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All seven are off on a fresh installation. The tournament rules toggle remains available.
 
-The options apply to the local installation, including games loaded from saves. The settings are remembered locally and do not travel with a save or synchronize across multiplayer clients. This release was tested in HD single-player scenarios.
+The seven additional options apply only to random maps. Campaigns, tutorials and regular fixed maps keep your selections inactive. The tournament checkbox is applied when starting a new single-player random map. Settings stay on this computer and do not sync across saves or multiplayer clients.
 
 ### 1. Ignore slowest troop for land movement
 
@@ -74,7 +74,7 @@ Canceling the prompt, lacking a spellbook, or already knowing the spell permanen
 
 ### 5. One More Skill Choice
 
-At level-up, the game draws one additional legal skill from the hero’s class pool. Choose one of up to three distinct skills. Fewer appear if fewer are eligible.
+At level-up, the game draws one additional legal skill from the hero’s class pool. Choose one of up to three distinct skills. Fewer appear if fewer are eligible. Hold the right mouse button over the third icon or name to read the description for the offered level.
 
 ### 6. 12 Secondary Skill Slots
 
@@ -84,4 +84,4 @@ Heroes can learn up to twelve secondary skills. Scroll down on the hero screen t
 
 In manual local battles, click an empty slot on the left to choose a hero spell. Point at a target and press Shift plus the slot number to bind it. Press the number or click the spell to cast. Right-click to clear the slot, Shift + right-click to clear just the target, or Shift + left-click to change the spell. Use an HD internal resolution of at least 1076 × 630.
 
-[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01_Handbook.pdf)
+[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02_Handbook.pdf)

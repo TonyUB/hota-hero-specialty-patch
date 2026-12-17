@@ -1,12 +1,20 @@
 # 公开版本摘要 / Release History
 
+## 史诗英雄 V1.02 / Epic Heroes V1.02
+
+2026-12-17 · 安装后，游戏主菜单显示「史诗英雄 V1.02」。修复挽昼卖兵与献祭、升级第三项的右键说明、满层符文闪退及一键施法图标问题。七项扩展功能仅在随机图生效。
+
+The main menu displays Epic Heroes V1.02 after installation. This update protects the Sunbringers from sale or sacrifice, restores help for the third skill, fixes a rune crash and corrects Quick Cast icons. The seven extra options apply only to random maps.
+
+[当前版本说明 / Current release](releases/Epic_Heroes_V1.02.md) · [历史版本 / Previous versions](../OLD/README.md)
+
 ## 史诗英雄 V1.01 / Epic Heroes V1.01
 
 2026-12-13 · 修复地编单层地图查找崩溃和克拉斯电脑回合卡住的问题。地编可连续定位同类目标，中英文手册已删除重复段落。
 
 The map editor now supports repeated searches and avoids reading a missing underground level. AI turns no longer wait for Klas’s confirmation dialog. The handbook has been corrected in both languages.
 
-[当前版本说明 / Current release](releases/Epic_Heroes_V1.01.md) · [旧版补丁导航 / Previous versions](../OLD/README.md)
+[版本说明 / Release notes](releases/Epic_Heroes_V1.01.md)
 
 ## 史诗英雄 V1.0 / Epic Heroes V1.0
 
@@ -14,7 +22,7 @@ The map editor now supports repeated searches and avoids reading a missing under
 
 Epic Heroes V1.0 succeeds V1.82 and includes both editors and an updated bilingual handbook.
 
-[版本说明 / Release notes](releases/Epic_Heroes_V1.0.md) · [旧版补丁导航 / Previous versions](../OLD/README.md)
+[版本说明 / Release notes](releases/Epic_Heroes_V1.0.md)
 
 ## HOTA_NEW_HERO_V1.82
 
