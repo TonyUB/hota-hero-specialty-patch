@@ -6,7 +6,7 @@
   "game": "HotA 1.8.0 Chinese HD",
   "parent_release": "epic-heroes-v1.01",
   "zip": "Epic_Heroes_V1.02.zip",
-  "sha256": "448017d4e1ae6100faa59ad2d82e91d74b948a76cb5e1a10a0e9ba63a79217af",
+  "sha256": "a98dcbb54321495c8147d7c4855e647df6fb016ebb85c3041f1bd9eacb80257c",
   "runtime_files": {
     "README.txt": {
       "bytes": 2326,
@@ -531,6 +531,10 @@
     "EdMod/labels.dll": {
       "bytes": 16384,
       "sha256": "fddf3aadc58f350405d0d9bb010583ddbff36ea847f4039b0d761152f1ed0a86"
+    },
+    "HotA_RMGTemplates/8xm8_ultimate_dragon_NG.h3t": {
+      "bytes": 14055,
+      "sha256": "ed5e8a55c386a55a33ef6e8dfa49860a6f0b58206c5cbc3b4fb5413426aef6fd"
     }
   },
   "handbook": {
