@@ -1179,6 +1179,17 @@ Native secondary-skill specialty redesign and bidirectional hero-interaction rul
 <p align="center"><sub><a href="docs/EXPERIENCE_ACCESS.md">开发经验资料访问与借阅申请 / Development Experience Access Request</a></sub></p>
 
 <details open>
+<summary><strong>🗺️ 随机地图模板 / Random Map Templates</strong></summary>
+
+<p align="center">
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/template-8xm8-ultimate-dragon-ng/8xm8_ultimate_dragon_NG.h3t">下载究极龙模板 / Download Ultimate Dragon (.h3t)</a></strong><br>
+  会安魂祈祷的小猫基于《8XM8 超级龙》制作的单人版。取消电脑主城起始区的野外守卫，保留出口守卫。仅额外禁用次元门。<br>
+  A single-player variant of 8XM8 Super Dragon by 会安魂祈祷的小猫. Map objects in AI starting zones are unguarded. Exit guards are unchanged. Dimension Door is the only additional spell ban.
+</p>
+
+</details>
+
+<details open>
 <summary><strong>🛡️ 版权声明与发布授权 / Copyright and Release Permission</strong></summary>
 
 ## 版权声明与发布授权
@@ -1202,9 +1213,3 @@ Non-commercial derivative work is allowed. Before releasing it, tag @会安魂�
 This mod is free and non-commercial. Paid downloads, bundling it for sale, charging to install it, and making access conditional on membership, sponsorship, or any other payment are prohibited.
 
 </details>
-
-<p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/template-8xm8-ultimate-dragon-ng/8xm8_ultimate_dragon_NG.h3t">下载究极龙模板 / Download Ultimate Dragon (.h3t)</a></strong><br>
-  会安魂祈祷的小猫基于《8XM8 超级龙》制作的单人版。取消电脑主城起始区的野外守卫，保留出口守卫。仅额外禁用次元门。<br>
-  A single-player variant of 8XM8 Super Dragon by 会安魂祈祷的小猫. Map objects in AI starting zones are unguarded. Exit guards are unchanged. Dimension Door is the only additional spell ban.
-</p>
