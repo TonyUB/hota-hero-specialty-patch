@@ -5,16 +5,17 @@
   "release_date": "2026-12-21",
   "game": "HotA 1.8.0 Chinese HD",
   "parent_release": "epic-heroes-v1.02",
+  "backpack_slots": 512,
   "zip": "Epic_Heroes_V1.03.zip",
-  "sha256": "33d5d146532e477b1481beac6329989f411cbd22e5134945226fda94bf630ba8",
+  "sha256": "c9df960e2339af40c623743639085b92410ccf9ffa24814f071ce2d2ae2f9256",
   "runtime_files": {
     "README.txt": {
-      "bytes": 3273,
-      "sha256": "34c62ade68cd28a446667ec79f754178c5ae2eb90c0ada6cc9faa46e91b655ed"
+      "bytes": 4100,
+      "sha256": "5fec918b227dbd184ea54d1b23c243e76ae4c9fe4d6a333554500a9ea0fc2585"
     },
     "史诗英雄V1.03_使用手册.pdf": {
-      "bytes": 5277092,
-      "sha256": "e77b4ff4737b68d374f2a1fd41b226625d45867ec0c5097b4459c8e3800fbe37"
+      "bytes": 5322408,
+      "sha256": "06448f401541cbc4f98cfb4c2e3cb1853247cc86818217a1daedc4c2b5f7f7de"
     },
     "Data/AzBurn.def": {
       "bytes": 5092,
@@ -338,7 +339,7 @@
     },
     "HD_HOTA.dll": {
       "bytes": 2917888,
-      "sha256": "6f42d7040de728edbbb21eaf8004f81b6dc84c7a020b3ddce1b7068f2438f994"
+      "sha256": "47d9de30968afed232245a3369e3cf0de551ac358bc4ef62b5e724c5a5a52cf8"
     },
     "HotA.dat": {
       "bytes": 354163,
@@ -409,8 +410,8 @@
       "sha256": "727e643d6ddd97ba06169c622cd7920f83a263a0c66aa4dcdef781fb05ef73fb"
     },
     "h3hota HD.exe": {
-      "bytes": 3297280,
-      "sha256": "3304c52320d870e51b9159e289e0993b6eacb9cd7c569876f73d047d822f1aa3"
+      "bytes": 4608000,
+      "sha256": "14191a09da68efdf03916fc3e58c22e487ba36886dc929b28c17b32691cbc73b"
     },
     "h3hota.exe": {
       "bytes": 3055616,
@@ -544,6 +545,7 @@
   "handbook": {
     "filename": "Epic_Heroes_V1.03_Handbook.pdf",
     "archive_path": "史诗英雄V1.03_使用手册.pdf",
-    "sha256": "e77b4ff4737b68d374f2a1fd41b226625d45867ec0c5097b4459c8e3800fbe37"
+    "sha256": "06448f401541cbc4f98cfb4c2e3cb1853247cc86818217a1daedc4c2b5f7f7de",
+    "pages": 49
   }
 }

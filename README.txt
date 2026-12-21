@@ -9,4 +9,4 @@ https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroe
 历史版本 / Previous versions
 https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md
 
-SHA-256  33d5d146532e477b1481beac6329989f411cbd22e5134945226fda94bf630ba8
+SHA-256  c9df960e2339af40c623743639085b92410ccf9ffa24814f071ce2d2ae2f9256

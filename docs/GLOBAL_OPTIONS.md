@@ -54,7 +54,15 @@
 - **合成**　散件齐全时，右键散件并确认。可混用装备栏和背包里的散件，每种各扣一件。
 - **存档与祭坛**　读取已有宝物堆的存档时，请保持此项开启。献祭前先拆出单件。
 
-[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)
+### 背包与战利品
+
+英雄背包直接扩至 512 格。点击背包，在原有 8 × 8 窗口中滚动鼠标滚轮，每次翻一行。装备预设和按部位筛选的快捷列表仍只读取当前 64 格。
+
+开启资源宝叠加后，胜方按堆接收资源宝，玩家与电脑遵循相同规则。背包已满时，某件宝物放不下也会继续检查后面的战利品。商店无法交付宝物时，退还货款并保留库存。
+
+本次更新沿用 V1.03。已有安装请重新下载完整包并覆盖，首次使用请另存新档。早期程序无法读取扩展的 448 格，覆盖存档可能丢失物品。
+
+[图文与示例见使用手册第 3–5 页和第 48 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)
 
 ## Global Options
 
@@ -108,4 +116,12 @@ Drag identical artifacts together to stack up to 99 copies. The Horn of Plenty, 
 - Right-click a component and confirm to assemble one set from worn or packed items.
 - Keep the option enabled when loading saves with stacks. Split off single items before using the altar.
 
-[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)
+#### Backpack and battle loot
+
+Every hero now has 512 backpack slots. Click the backpack and scroll inside the 8 × 8 grid to move one row at a time. Equipment presets and slot filters still read the current 64 slots.
+
+With stacking enabled, both human and AI winners receive stacked artifacts with their counts intact. A full bag no longer stops the search for other loot that can be equipped or merged. Failed shop purchases are refunded and the item stays in stock.
+
+The version number remains V1.03. If you installed it earlier, download the updated ZIP and replace the game files. Use a new save file. Earlier builds may discard the extra 448 slots when saving.
+
+[See pages 3–5 and 48 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)
