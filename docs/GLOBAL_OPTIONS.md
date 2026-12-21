@@ -2,9 +2,9 @@
 
 [返回首页 / Back to the project page](../README.md) · [English](#global-options)
 
-在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选七个新增按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时七项均默认关闭，原有的对战规则仍可单独选择。
+在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选九个新增按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时九项均默认关闭，原有的对战规则仍可单独选择。
 
-七项扩展功能仅在随机地图生效。战役、教学和普通固定地图会保留本机的勾选状态，但不会启用这些功能。新开单人随机地图时，才会提交这里选择的对战规则。设置不会随存档转移或在联机玩家之间同步。
+九项扩展功能仅在随机地图生效。战役、教学和普通固定地图会保留本机的勾选状态，但不会启用这些功能。新开单人随机地图时，才会提交这里选择的对战规则。设置不会随存档转移或在联机玩家之间同步。
 
 ## 1. 取消养步规则
 
@@ -42,13 +42,25 @@
 
 在本地手动战斗中，左键点击左侧空格选择英雄魔法，指向目标按 Shift 加对应数字键绑定。按该数字键或左键点击图标施放。右键单击清空整格，Shift 加右键只清除目标，Shift 加左键更换法术。HD 内部分辨率至少为 1076 × 630。
 
-[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02_Handbook.pdf)
+## 8. 原版技能数值
+
+按初级、中级、高级排列，后勤学增加 10%、20%、30% 陆地移动力，智力提高 25%、50%、100% 魔法值上限，招魂术基础比例为 10%、20%、30%。玩家与电脑共用这三组数值，其他技能保持 HotA 设定。
+
+## 9. 资源宝叠加
+
+把同名宝物拖在一起，每格最多 99 件。丰收之角、金鹅、这两套组合的七件散件以及木材车、矿石车均可叠加。只有装备在身上的件数计入日产。
+
+- **拆出一件**　按住 Caps Lock，左键点击装备栏或背包里的宝物堆。背包已满时不会扣除。仅点亮大写指示灯不会触发拆分。
+- **合成**　散件齐全时，右键散件并确认。可混用装备栏和背包里的散件，每种各扣一件。
+- **存档与祭坛**　读取已有宝物堆的存档时，请保持此项开启。献祭前先拆出单件。
+
+[图文与示例见使用手册第 3–5 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)
 
 ## Global Options
 
-Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the seven added options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All seven are off on a fresh installation. The tournament rules toggle remains available.
+Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the nine added options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All nine are off on a fresh installation. The tournament rules toggle remains available.
 
-The seven additional options apply only to random maps. Campaigns, tutorials and regular fixed maps keep your selections inactive. The tournament checkbox is applied when starting a new single-player random map. Settings stay on this computer and do not sync across saves or multiplayer clients.
+The nine additional options apply only to random maps. Campaigns, tutorials and regular fixed maps keep your selections inactive. The tournament checkbox is applied when starting a new single-player random map. Settings stay on this computer and do not sync across saves or multiplayer clients.
 
 ### 1. Ignore slowest troop for land movement
 
@@ -84,4 +96,16 @@ Heroes can learn up to twelve secondary skills. Scroll down on the hero screen t
 
 In manual local battles, click an empty slot on the left to choose a hero spell. Point at a target and press Shift plus the slot number to bind it. Press the number or click the spell to cast. Right-click to clear the slot, Shift + right-click to clear just the target, or Shift + left-click to change the spell. Use an HD internal resolution of at least 1076 × 630.
 
-[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02_Handbook.pdf)
+### 8. Original Skill Values
+
+At Basic, Advanced and Expert, Logistics grants 10%, 20% and 30% more land movement. Intelligence increases maximum mana by 25%, 50% and 100%. Necromancy uses 10%, 20% and 30%. These changes apply to both sides. Other skills keep their HotA values.
+
+### 9. Resource Artifact Stacking
+
+Drag identical artifacts together to stack up to 99 copies. The Horn of Plenty, Golden Goose, their seven components and both resource carts can stack. Only equipped copies generate income.
+
+- Hold Caps Lock and left-click an equipped or packed stack to split one copy into a free backpack slot.
+- Right-click a component and confirm to assemble one set from worn or packed items.
+- Keep the option enabled when loading saves with stacks. Split off single items before using the altar.
+
+[See pages 3–5 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)

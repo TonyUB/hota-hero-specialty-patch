@@ -1,12 +1,20 @@
 # 公开版本摘要 / Release History
 
+## 史诗英雄 V1.03 / Epic Heroes V1.03
+
+2026-12-21 · 新增堕惧锁印、幽骨飞蹄及红绿组件提示。挽昼增加普攻范围和残痕显示，修复法术时长加成。随机图可选原版技能数值和资源宝叠加。
+
+Two new combinations, color-coded component lists, a melee preview, visible Scar counts and a spell duration fix. Random maps gain optional original skill values and resource artifact stacking.
+
+[当前版本说明 / Current release](releases/Epic_Heroes_V1.03.md) · [历史版本 / Previous versions](../OLD/README.md)
+
 ## 史诗英雄 V1.02 / Epic Heroes V1.02
 
 2026-12-17 · 安装后，游戏主菜单显示「史诗英雄 V1.02」。修复挽昼卖兵与献祭、升级第三项的右键说明、满层符文闪退及一键施法图标问题。七项扩展功能仅在随机图生效。
 
 The main menu displays Epic Heroes V1.02 after installation. This update protects the Sunbringers from sale or sacrifice, restores help for the third skill, fixes a rune crash and corrects Quick Cast icons. The seven extra options apply only to random maps.
 
-[当前版本说明 / Current release](releases/Epic_Heroes_V1.02.md) · [历史版本 / Previous versions](../OLD/README.md)
+[版本说明 / Release notes](releases/Epic_Heroes_V1.02.md) · [历史版本 / Previous versions](../OLD/README.md)
 
 ## 史诗英雄 V1.01 / Epic Heroes V1.01
 
