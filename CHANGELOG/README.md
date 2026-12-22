@@ -1,12 +1,20 @@
 # 公开版本摘要 / Release History
 
+## 史诗英雄 V1.03B / Epic Heroes V1.03B
+
+2026-12-22 · 每名英雄可保存 9 套装备，换装会检查全部 512 格并自动组装组合宝。优化大地图电脑回合、多英雄存读档和战利品入包。
+
+Each hero has nine equipment sets. Switching checks all 512 slots and can rebuild combination artifacts. This release also improves AI turns on large maps, inventory saves and battle loot handling.
+
+[当前版本说明 / Current release](releases/Epic_Heroes_V1.03B.md) · [历史版本 / Previous versions](../OLD/README.md)
+
 ## 史诗英雄 V1.03 / Epic Heroes V1.03
 
 2026-12-21 · 背包扩至 512 格，修复满包时遗漏战利品及商店扣款问题。新增堕惧锁印、幽骨飞蹄及红绿组件提示。挽昼增加普攻范围和残痕显示，修复法术时长加成。随机图可选原版技能数值和资源宝叠加。
 
 This update expands the backpack to 512 slots and fixes loot collection and shop payments when full. Two new combinations, color-coded component lists, a melee preview, visible Scar counts and a spell duration fix. Random maps gain optional original skill values and resource artifact stacking.
 
-[当前版本说明 / Current release](releases/Epic_Heroes_V1.03.md) · [历史版本 / Previous versions](../OLD/README.md)
+[版本说明 / Release notes](releases/Epic_Heroes_V1.03.md) · [历史版本 / Previous versions](../OLD/README.md)
 
 ## 史诗英雄 V1.02 / Epic Heroes V1.02
 

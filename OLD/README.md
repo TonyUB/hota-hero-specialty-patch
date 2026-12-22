@@ -10,6 +10,7 @@ Newest first. Install one version on a clean copy of Chinese HotA 1.8.0 HD. **1.
 
 | 版本 / Version | 完整补丁 / Full patch | 手册 / Handbook | 版本记录 / Notes |
 | --- | --- | --- | --- |
+| **史诗英雄 V1.03** | [下载 ZIP / Download](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03.zip) | [PDF](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf) | [说明 / Notes](../CHANGELOG/releases/Epic_Heroes_V1.03.md) |
 | **史诗英雄 V1.02** | [下载 ZIP / Download](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02.zip) | [PDF](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.02/Epic_Heroes_V1.02_Handbook.pdf) | [说明 / Notes](../CHANGELOG/releases/Epic_Heroes_V1.02.md) |
 | **史诗英雄 V1.01** | [下载 ZIP / Download](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01.zip) | [PDF](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.01/Epic_Heroes_V1.01_Handbook.pdf) | [说明 / Notes](../CHANGELOG/releases/Epic_Heroes_V1.01.md) |
 | **史诗英雄 V1.0** | [下载 ZIP / Download](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0.zip) | [PDF](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.0/Epic_Heroes_V1.0_Handbook.pdf) | [说明 / Notes](../CHANGELOG/releases/Epic_Heroes_V1.0.md) |

@@ -1,8 +1,16 @@
 # 正式版本保留与还原
 
+## 史诗英雄 V1.03B · 2026-12-22
+
+当前正式版 [Epic Heroes V1.03B](releases/Epic_Heroes_V1.03B.md) 使用独立标签 `epic-heroes-v1.03b`。完整包 SHA-256 为 `566b88d0d04be09ee739f056402a1c1afca0172b3654e1702985b3031da520d4`。还原旧版时请从[历史版本](../OLD/README.md)选择对应完整包，并读取升级前备份的存档。
+
+## 史诗英雄 V1.03 · 2026-12-21
+
+[史诗英雄 V1.03](releases/Epic_Heroes_V1.03.md) 保留 512 格背包版原件。标签为 `epic-heroes-v1.03`，完整包 SHA-256 为 `c9df960e2339af40c623743639085b92410ccf9ffa24814f071ce2d2ae2f9256`。
+
 ## 史诗英雄 V1.02 · 2026-12-17
 
-当前正式版 [Epic Heroes V1.02](releases/Epic_Heroes_V1.02.md) 基于史诗英雄 V1.01，标签为 `epic-heroes-v1.02`。安装后，游戏主菜单显示「史诗英雄 V1.02」。完整包 SHA-256 为 `448017d4e1ae6100faa59ad2d82e91d74b948a76cb5e1a10a0e9ba63a79217af`。历史下载统一从[历史版本](../OLD/README.md)进入。
+历史版本 [Epic Heroes V1.02](releases/Epic_Heroes_V1.02.md) 基于史诗英雄 V1.01，标签为 `epic-heroes-v1.02`。安装后，游戏主菜单显示「史诗英雄 V1.02」。完整包 SHA-256 为 `448017d4e1ae6100faa59ad2d82e91d74b948a76cb5e1a10a0e9ba63a79217af`。历史下载统一从[历史版本](../OLD/README.md)进入。
 
 ## 史诗英雄 V1.01 · 2026-12-13
 

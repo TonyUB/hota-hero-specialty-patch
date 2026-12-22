@@ -56,13 +56,17 @@
 
 ### 背包与战利品
 
-英雄背包直接扩至 512 格。点击背包，在原有 8 × 8 窗口中滚动鼠标滚轮，每次翻一行。装备预设和按部位筛选的快捷列表仍只读取当前 64 格。
+英雄背包直接扩至 512 格。点击背包，在原有 8 × 8 窗口中滚动鼠标滚轮，每次翻一行。按部位筛选的快捷列表仍只显示当前 64 格。装备预设会检查全部 512 格。
 
 开启资源宝叠加后，胜方按堆接收资源宝，玩家与电脑遵循相同规则。背包已满时，某件宝物放不下也会继续检查后面的战利品。商店无法交付宝物时，退还货款并保留库存。
 
-本次更新沿用 V1.03。已有安装请重新下载完整包并覆盖，首次使用请另存新档。早期程序无法读取扩展的 448 格，覆盖存档可能丢失物品。
+#### 每名英雄的装备预设
 
-[图文与示例见使用手册第 3–5 页和第 48 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)
+打开己方英雄面板，按左 Ctrl + 主键盘数字 1–9 保存当前装备，按 1–9 换装，按 0 撤回上一次成功换装。每名英雄的 9 套方案独立保存。背包满时仍能记录，换装时会按需拆分或组装组合宝。缺件、地图禁用配方或换完后放不下时，保留原装备。
+
+升级前请备份存档。旧存档中的共用方案不会自动转入个人预设，请为各英雄重新保存装备并另存新档。回退时使用原存档。
+
+[图文与示例见使用手册第 3–5、48 和 50 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03b/Epic_Heroes_V1.03B_Handbook.pdf)
 
 ## Global Options
 
@@ -118,10 +122,14 @@ Drag identical artifacts together to stack up to 99 copies. The Horn of Plenty, 
 
 #### Backpack and battle loot
 
-Every hero now has 512 backpack slots. Click the backpack and scroll inside the 8 × 8 grid to move one row at a time. Equipment presets and slot filters still read the current 64 slots.
+Every hero now has 512 backpack slots. Click the backpack and scroll inside the 8 × 8 grid to move one row at a time. Slot filters show the current 64 slots. Equipment presets check all 512 slots.
 
 With stacking enabled, both human and AI winners receive stacked artifacts with their counts intact. A full bag no longer stops the search for other loot that can be equipped or merged. Failed shop purchases are refunded and the item stays in stock.
 
-The version number remains V1.03. If you installed it earlier, download the updated ZIP and replace the game files. Use a new save file. Earlier builds may discard the extra 448 slots when saving.
+#### Per-hero equipment sets
 
-[See pages 3–5 and 48 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03/Epic_Heroes_V1.03_Handbook.pdf)
+On a hero’s screen, hold Left Ctrl and press 1–9 on the number row to store a set. Press 1–9 to equip it or 0 to undo the last successful switch. Each hero has nine sets. You can record a set with a full backpack. Switching can assemble and disassemble artifacts. Missing parts, banned recipes or insufficient space after the swap leave the original equipment in place.
+
+Back up your saves before upgrading. Shared sets from earlier versions do not transfer to individual heroes. Save each hero’s sets again and use a new save file. If you roll back, restore the original save.
+
+[See pages 3–5, 48 and 50 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03b/Epic_Heroes_V1.03B_Handbook.pdf)
