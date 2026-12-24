@@ -1,12 +1,20 @@
 # 公开版本摘要 / Release History
 
+## 史诗英雄 V1.03C / Epic Heroes V1.03C
+
+2026-12-24 · 官图与战役可用全局选项。新增加强小地图、背包一键整理和一键组合。修复跨页手动组合、资源宝叠加、缺件换装、战前存档、经验结算与战役返回主菜单时的画面残留。
+
+Global settings now work in standalone scenarios and campaigns. New minimap markers, Sort and Combine controls, and fixes for manual assembly, stacking, partial sets, pre-battle saves, experience and the campaign menu.
+
+[当前版本说明 / Current release](releases/Epic_Heroes_V1.03C.md) · [历史版本 / Previous versions](../OLD/README.md)
+
 ## 史诗英雄 V1.03B / Epic Heroes V1.03B
 
 2026-12-22 · 每名英雄可保存 9 套装备，换装会检查全部 512 格并自动组装组合宝。优化大地图电脑回合、多英雄存读档和战利品入包。
 
 Each hero has nine equipment sets. Switching checks all 512 slots and can rebuild combination artifacts. This release also improves AI turns on large maps, inventory saves and battle loot handling.
 
-[当前版本说明 / Current release](releases/Epic_Heroes_V1.03B.md) · [历史版本 / Previous versions](../OLD/README.md)
+[版本说明 / Release notes](releases/Epic_Heroes_V1.03B.md) · [历史版本 / Previous versions](../OLD/README.md)
 
 ## 史诗英雄 V1.03 / Epic Heroes V1.03
 

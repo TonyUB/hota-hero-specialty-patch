@@ -1,4 +1,4 @@
-<h1 align="center">史诗英雄 V1.03B<br>Epic Heroes V1.03B</h1>
+<h1 align="center">史诗英雄 V1.03C<br>Epic Heroes V1.03C</h1>
 
 <p align="center"><strong>作者 / Author：</strong><img src="assets/credits/author.png" alt="会安魂祈祷的小猫" height="23" align="middle"><br>
 <strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
@@ -9,12 +9,14 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03b/Epic_Heroes_V1.03B.zip">下载完整补丁 / Download full patch</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip">下载完整补丁 / Download full patch</a></strong>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03b/Epic_Heroes_V1.03B_Handbook.pdf">下载中英文手册 / Download bilingual handbook (PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf">下载中英文手册 / Download bilingual handbook (PDF)</a></strong>
 </p>
 
-<p align="center"><a href="OLD/README.md">历史版本 / Previous versions</a></p>
+<p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.03C.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
+
+<p align="center"><img src="assets/ui/epic-103c.png" alt="史诗英雄 V1.03C 游戏主菜单 / Epic Heroes V1.03C main menu" width="560"></p>
 
 <p align="center"><sub>展开下方的中文或英文栏目查看英雄资料。<br>Expand either language section below to browse the hero profiles.</sub></p>
 
@@ -22,6 +24,8 @@
 <summary><strong>🔴 中文说明</strong></summary>
 
 完整包内含地图编辑器、随机地图模板编辑器和 PDF 手册。关闭游戏与编辑器，将压缩包解压到 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖同名文件。运行 `h3hota HD.exe`，建议新开地图。
+
+**V1.03C**　官图和随机图可在「其它选项…」中设置十项功能，战役选关时左键点击难度棋子。开启「大背包及资源宝叠加」后，背包左上可一键整理，右上可一键组合，手动组合也能识别第 512 格。新增「加强小地图」，修复战役返回背景、战前存档和套装换装。升级前请备份存档，升级后另存新档。
 
 ## 第一大类  原创英雄
 
@@ -618,6 +622,8 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <summary><strong>🔵 English Description</strong></summary>
 
 The full patch includes the map editor, random map template editor and bilingual PDF handbook. Close the game and both editors. Extract the ZIP into the folder containing `h3hota HD.exe`, merge folders and replace matching files. Launch `h3hota HD.exe` and start a new map for the full starting setup.
+
+**V1.03C** brings ten options to standalone scenarios, random maps and campaigns. Left-click the campaign difficulty piece to open them. Enable the 512-slot backpack and stacking option for Sort and Combine. Manual assembly also checks all 512 slots. This version adds minimap markers and fixes the campaign menu background, pre-battle saves and equipment switching. Back up your saves and use a fresh save slot after upgrading.
 
 ## Category One  Original Heroes
 

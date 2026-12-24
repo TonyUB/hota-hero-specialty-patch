@@ -2,9 +2,9 @@
 
 [返回首页 / Back to the project page](../README.md) · [English](#global-options)
 
-在 **HotA 1.8.0 中文 HD 版**进入 **新游戏 → 单人场景 → 其它选项…**，可分别勾选九个新增按钮。点「确定」后生效，点「取消」会放弃本次改动。首次安装时九项均默认关闭，原有的对战规则仍可单独选择。
+在 **HotA 1.8.0 中文 HD 版 · 史诗英雄 V1.03C**，开随机图或单张场景时进入 **新游戏 → 单人场景 → 其它选项…**。战役选关时左键点难度棋子，右键仍查看难度说明。使用下方箭头调整难度。
 
-九项扩展功能仅在随机地图生效。战役、教学和普通固定地图会保留本机的勾选状态，但不会启用这些功能。新开单人随机地图时，才会提交这里选择的对战规则。设置不会随存档转移或在联机玩家之间同步。
+十项扩展功能共用本机设置，点确定保存，点取消放弃本次改动。官图等固定场景也可使用。战役保留原有规则，不写入对战规则。教学模式沿用原限制。设置不会随存档转移或在联机玩家之间同步。
 
 ## 1. 取消养步规则
 
@@ -46,33 +46,40 @@
 
 按初级、中级、高级排列，后勤学增加 10%、20%、30% 陆地移动力，智力提高 25%、50%、100% 魔法值上限，招魂术基础比例为 10%、20%、30%。玩家与电脑共用这三组数值，其他技能保持 HotA 设定。
 
-## 9. 资源宝叠加
+## 9. 大背包及资源宝叠加
 
 把同名宝物拖在一起，每格最多 99 件。丰收之角、金鹅、这两套组合的七件散件以及木材车、矿石车均可叠加。只有装备在身上的件数计入日产。
 
 - **拆出一件**　按住 Caps Lock，左键点击装备栏或背包里的宝物堆。背包已满时不会扣除。仅点亮大写指示灯不会触发拆分。
-- **合成**　散件齐全时，右键散件并确认。可混用装备栏和背包里的散件，每种各扣一件。
+- **手动组合**　右键单件材料可使用佩戴的宝物及第 1 至 512 格中的单件。若需要使用叠加材料，先拆出单件再操作。
 - **存档与祭坛**　读取已有宝物堆的存档时，请保持此项开启。献祭前先拆出单件。
 
 ### 背包与战利品
 
-英雄背包直接扩至 512 格。点击背包，在原有 8 × 8 窗口中滚动鼠标滚轮，每次翻一行。按部位筛选的快捷列表仍只显示当前 64 格。装备预设会检查全部 512 格。
+开启后背包容量为 512 格。关闭时通常为 64 格，旧存档若已超过 64 格，保留扩展容量直到物品回落至 64 格以内。打开背包，在 8 × 8 窗口中滚动鼠标滚轮，每次翻一行。按部位筛选的快捷列表只显示当前 64 格，手动组合与换装会检查整个背包。
+
+- **左上「一键整理」**　先排组合宝，再排同一配方的散件和其他道具，最后按魔法 ID 排卷轴。同组按宝物 ID 排序，同款资源宝自动叠加。
+- **右上「一键组合」**　只处理背包里的材料，按可合成的套数扣件，不动身上装备。背包里同款散件已有一堆 3 件和另 1 件，其他材料够 2 套时，合出 2 件成品，剩下 2 件散件。同款资源成品自动叠加。合成成功只提示一次，没合出成品则不提示。
 
 开启资源宝叠加后，胜方按堆接收资源宝，玩家与电脑遵循相同规则。背包已满时，某件宝物放不下也会继续检查后面的战利品。商店无法交付宝物时，退还货款并保留库存。
 
-#### 每名英雄的装备预设
+## 10. 加强小地图
 
-打开己方英雄面板，按左 Ctrl + 主键盘数字 1–9 保存当前装备，按 1–9 换装，按 0 撤回上一次成功换装。每名英雄的 9 套方案独立保存。背包满时仍能记录，换装时会按需拆分或组装组合宝。缺件、地图禁用配方或换完后放不下时，保留原装备。
+显示英雄和城镇标记，默认关闭。大地图上的移动消耗、绿色「已访问」与红色「未访问」提示独立显示。
+
+## 每名英雄的装备预设
+
+打开己方英雄面板，按左 Ctrl + 主键盘数字 1–9 保存当前装备，按 1–9 换装，按 0 撤回上一次成功换装。每名英雄的 9 套方案独立保存。背包满时仍能记录，换装时会按需拆分或组装组合宝。缺件时会列出缺失物品并尽量穿上现有装备。仍遵循地图的配方限制。若换完后放不下，保留原装备。战前自动存档也会记录套装和扩展背包。
 
 升级前请备份存档。旧存档中的共用方案不会自动转入个人预设，请为各英雄重新保存装备并另存新档。回退时使用原存档。
 
-[图文与示例见使用手册第 3–5、48 和 50 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03b/Epic_Heroes_V1.03B_Handbook.pdf)
+[图文与示例见使用手册第 3–5、48、50 和 51 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
 
 ## Global Options
 
-Open **New Game → Single Scenario → Other Options** in Chinese HotA 1.8.0 HD. Each of the nine added options can be enabled independently. Confirm to apply your changes, or cancel to discard them. All nine are off on a fresh installation. The tournament rules toggle remains available.
+In **Epic Heroes V1.03C for Chinese HotA 1.8.0 HD**, open **New Game → Single Scenario → Other Options** for random maps or standalone scenarios. In a campaign, left-click the difficulty piece for settings. Right-click for details and use the arrows to change difficulty.
 
-The nine additional options apply only to random maps. Campaigns, tutorials and regular fixed maps keep your selections inactive. The tournament checkbox is applied when starting a new single-player random map. Settings stay on this computer and do not sync across saves or multiplayer clients.
+The ten options are shared locally. Confirm to save or cancel to discard changes. Campaigns keep their own rules and leave tournament settings unchanged. Tutorial restrictions remain in effect. Settings do not travel with saves or synchronize between players.
 
 ### 1. Ignore slowest troop for land movement
 
@@ -112,24 +119,31 @@ In manual local battles, click an empty slot on the left to choose a hero spell.
 
 At Basic, Advanced and Expert, Logistics grants 10%, 20% and 30% more land movement. Intelligence increases maximum mana by 25%, 50% and 100%. Necromancy uses 10%, 20% and 30%. These changes apply to both sides. Other skills keep their HotA values.
 
-### 9. Resource Artifact Stacking
+### 9. Large Backpack and Resource Artifact Stacking
 
 Drag identical artifacts together to stack up to 99 copies. The Horn of Plenty, Golden Goose, their seven components and both resource carts can stack. Only equipped copies generate income.
 
 - Hold Caps Lock and left-click an equipped or packed stack to split one copy into a free backpack slot.
-- Right-click a component and confirm to assemble one set from worn or packed items.
+- Manual assembly can use equipped items and loose components in any of the 512 slots. Split stacked materials first.
 - Keep the option enabled when loading saves with stacks. Split off single items before using the altar.
 
 #### Backpack and battle loot
 
-Every hero now has 512 backpack slots. Click the backpack and scroll inside the 8 × 8 grid to move one row at a time. Slot filters show the current 64 slots. Equipment presets check all 512 slots.
+Enable this option for 512 slots. When off, the normal capacity is 64. If a save holds more than 64 items, the extended capacity remains until the count drops to 64 or fewer. Scroll inside the 8 × 8 grid to move one row at a time. Slot filters show the current 64 slots. Manual assembly and equipment sets check the entire backpack.
+
+- **Sort** in the upper left puts combinations first, then groups components by recipe alongside other items, using artifact IDs within each group. Scrolls come last in spell ID order. Matching resource items stack automatically.
+- **Combine** in the upper right uses only backpack materials. If a stack of three and one loose component match two complete sets of the other ingredients, you get two products and keep two spare components. Matching resource products stack. A single confirmation appears only if an item was assembled.
 
 With stacking enabled, both human and AI winners receive stacked artifacts with their counts intact. A full bag no longer stops the search for other loot that can be equipped or merged. Failed shop purchases are refunded and the item stays in stock.
 
-#### Per-hero equipment sets
+### 10. Enhanced Minimap
 
-On a hero’s screen, hold Left Ctrl and press 1–9 on the number row to store a set. Press 1–9 to equip it or 0 to undo the last successful switch. Each hero has nine sets. You can record a set with a full backpack. Switching can assemble and disassemble artifacts. Missing parts, banned recipes or insufficient space after the swap leave the original equipment in place.
+Show hero and town markers on the minimap. This option starts off. Travel costs and visit hints on the adventure map are independent. Visited locations appear in green and unvisited ones in red.
+
+### Per-hero equipment sets
+
+On a hero’s screen, hold Left Ctrl and press 1–9 on the number row to store a set. Press 1–9 to equip it or 0 to undo the last successful switch. Each hero has nine sets. You can record a set with a full backpack. Switching can assemble or split artifacts, subject to map rules. Missing pieces are listed and available items are equipped. Insufficient space cancels the switch. Pre-battle saves retain the sets and extended inventory.
 
 Back up your saves before upgrading. Shared sets from earlier versions do not transfer to individual heroes. Save each hero’s sets again and use a new save file. If you roll back, restore the original save.
 
-[See pages 3–5, 48 and 50 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03b/Epic_Heroes_V1.03B_Handbook.pdf)
+[See pages 3–5, 48, 50 and 51 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
