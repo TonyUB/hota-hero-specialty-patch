@@ -1,6 +1,6 @@
 # 全局按钮说明 / Global Options
 
-[返回首页 / Back to the project page](../README.md) · [English](#global-options)
+[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Global_Options.pdf)
 
 在 **HotA 1.8.0 中文 HD 版 · 史诗英雄 V1.03C**，开随机图或单张场景时进入 **新游戏 → 单人场景 → 其它选项…**。战役选关时左键点难度棋子，右键仍查看难度说明。使用下方箭头调整难度。
 
@@ -73,7 +73,7 @@
 
 升级前请备份存档。旧存档中的共用方案不会自动转入个人预设，请为各英雄重新保存装备并另存新档。回退时使用原存档。
 
-[图文与示例见使用手册第 3–5、48、50 和 51 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
+[图文与示例见使用手册第 3–15、58、60 和 61 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
 
 ## Global Options
 
@@ -146,4 +146,4 @@ On a hero’s screen, hold Left Ctrl and press 1–9 on the number row to store 
 
 Back up your saves before upgrading. Shared sets from earlier versions do not transfer to individual heroes. Save each hero’s sets again and use a new save file. If you roll back, restore the original save.
 
-[See pages 3–5, 48, 50 and 51 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
+[See pages 3–15, 58, 60 and 61 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)

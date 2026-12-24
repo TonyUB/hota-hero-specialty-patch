@@ -1,6 +1,10 @@
 # 史诗英雄 V1.03C / Epic Heroes V1.03C
 
-[下载完整补丁 ZIP / Download full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip) · [中英文手册 PDF / Bilingual handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
+[下载完整补丁 ZIP / Download full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip) · [中英文手册 PDF · 61 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf) · [全局实机图解 PDF · 13 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Global_Options.pdf)
+
+完整包保留首发手册。上方 PDF 为实机图解新版。
+
+The ZIP retains the original handbook. The PDFs above include the new illustrated guide.
 
 适用于 HotA 1.8.0 中文 HD 版，已包含两个编辑器和「究极龙」随机地图模板。请保留压缩包中的目录结构。安装后，游戏主菜单显示「史诗英雄 V1.03C」。
 

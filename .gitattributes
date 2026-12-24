@@ -4,6 +4,7 @@
 *.json text eol=lf
 *.zip binary
 *.docx binary
+Manual/Epic_Heroes_V1.03C_*.pdf binary
 *.exe binary
 *.dll binary
 *.dat binary

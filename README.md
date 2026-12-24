@@ -11,7 +11,9 @@
 <p align="center">
   <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip">下载完整补丁 / Download full patch</a></strong>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf">下载中英文手册 / Download bilingual handbook (PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf">中英文手册 / Handbook (61 页 · PDF)</a></strong>
+  &nbsp; · &nbsp;
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Global_Options.pdf">全局实机图解 / Global Options (13 页 · PDF)</a></strong>
 </p>
 
 <p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.03C.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>

@@ -2,11 +2,15 @@
 
 2026-12-24 · HotA 1.8.0 中文 HD 版
 
-[完整补丁 ZIP / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip) · [中英文手册 PDF / Bilingual handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf) · [全局选项 / Global options](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/docs/GLOBAL_OPTIONS.md) · [历史版本 / Previous versions](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
+[完整补丁 ZIP / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip) · [中英文手册 PDF · 61 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf) · [全局实机图解 PDF · 13 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Global_Options.pdf) · [全局选项 / Global options](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/docs/GLOBAL_OPTIONS.md) · [历史版本 / Previous versions](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
+
+**手册更新**　新版第 3–15 页用实机截图介绍全部十项全局功能。点击第 3 页图中的选项即可跳转。已安装 V1.03C 的玩家直接下载上方 PDF 即可。原补丁 ZIP 和校验值保持不变，包内为首发的 51 页手册。
+
+**Handbook update**　Pages 3–15 cover all ten global options with in-game screenshots. Select an option on page 3 to open its guide. If V1.03C is installed, just download the PDF above. The original ZIP and checksum are unchanged. The ZIP includes the original 51-page handbook.
 
 ## 安装与升级
 
-完整包包含两款编辑器、「究极龙」模板和 51 页中英文手册。无需先装旧补丁。退出游戏和编辑器，备份游戏目录、存档与自定义配置。解压到 `h3hota HD.exe` 所在目录，合并同名文件夹，覆盖同名文件。请同时更新主程序、`HD_HOTA.dll`、`HotA.dll` 和 `Data` 中的资源。主菜单应显示「史诗英雄 V1.03C」。
+完整包包含两款编辑器、「究极龙」模板和首发手册。无需先装旧补丁。退出游戏和编辑器，备份游戏目录、存档与自定义配置。解压到 `h3hota HD.exe` 所在目录，合并同名文件夹，覆盖同名文件。请同时更新主程序、`HD_HOTA.dll`、`HotA.dll` 和 `Data` 中的资源。主菜单应显示「史诗英雄 V1.03C」。
 
 使用 GreatSword_高 完整 DLC 的玩家请另用干净的 1.8.0 中文 HD 副本。建议新开地图。沿用旧档时请另存新文件，早期版本的共用套装需要为每位英雄重新登记。回退时请用升级前的存档。
 
@@ -21,7 +25,7 @@
 
 ## Installation and changes
 
-For Chinese HotA 1.8.0 HD. Close the game and both editors. Back up your installation, saves and custom settings. Extract the entire ZIP into the folder containing `h3hota HD.exe`. Merge folders and replace all matching files together. Players using the full GreatSword DLC should use a separate clean installation. Both editors, the Ultimate Dragon template and a 51-page handbook are included. No older patch is required.
+For Chinese HotA 1.8.0 HD. Close the game and both editors. Back up your installation, saves and custom settings. Extract the entire ZIP into the folder containing `h3hota HD.exe`. Merge folders and replace all matching files together. Players using the full GreatSword DLC should use a separate clean installation. Both editors, the Ultimate Dragon template and the original handbook are included. No older patch is required.
 
 Use a new save slot after upgrading. Register old shared presets separately for each hero. If you roll back, restore your original save.
 
