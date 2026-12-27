@@ -2,13 +2,11 @@
 
 ## 史诗英雄 V1.04 / Epic Heroes V1.04
 
-2026-12-26 · 同版修订修复 350 金币英雄分页和薇尔的资源显示，移除背包收益，新增老高分册及开篇英雄池索引。
+2026-12-27 · 史诗英雄 V1.04 同版更新。埃尔芙在Ⅱ阶亲自参战，选将时以橙焰和蓝焰区分强化阶段。建图设置随新存档保留。新版中文手册以界限突破开篇，二阶能力列在对应英雄页。
 
-两阶界限突破、独立英雄位置、两页选将和老高的DLC。更新献祭余兵处理、预览与说明，新增优化 7z 包和 75 页中英文手册。
+2026-12-26 · 修复 350 金币英雄分页和薇尔的资源显示，移除背包收益，新增老高分册及开篇英雄池索引。
 
-This revision corrects gold specialists’ placement, updates the Bulwark income display, removes backpack income and adds a DLC guide and roster index.
-
-Two Limit Break tiers, separate hero slots, a second roster page and Gao’s DLC. Revised conversions, previews and tooltips. Includes a smaller 7z option and the 75-page bilingual handbook.
+The Elf Queen joins the battle at Tier II. Animated portrait frames distinguish the two tiers. New saves retain map settings. The revised Chinese handbook opens with Limit Break and details each hero’s Tier II abilities.
 
 [当前版本说明 / Current release](releases/Epic_Heroes_V1.04.md) · [历史版本 / Previous versions](../OLD/README.md)
 

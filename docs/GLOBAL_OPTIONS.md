@@ -1,10 +1,10 @@
 # 全局按钮说明 / Global Options
 
-[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf) · [老高的DLC 手册 PDF · 8 页 / Gao’s DLC (Chinese)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf)
+[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf?v=4ccdaba01836) · [老高的DLC 手册 PDF / Gao’s DLC (Chinese)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e)
 
 在 **HotA 1.8.0 中文 HD 版 · 史诗英雄 V1.04**，开随机图或单张场景时进入 **新游戏 → 单人场景 → 其它选项…**。战役选关时左键点难度棋子，右键仍查看难度说明。使用下方箭头调整难度。
 
-十一项扩展功能共用本机设置，点确定保存，点取消放弃本次改动。官图等固定场景也可使用。战役保留原有规则，不写入对战规则。教学模式沿用原限制。设置不会随存档转移或在联机玩家之间同步。
+十一项扩展功能共用本机设置，点确定保存，点取消放弃本次改动。官图等固定场景也可使用。战役保留原有规则，不写入对战规则。教学模式沿用原限制。新存档会记录建图时的突破阶位、老高的DLC和其他全局选项。读档按该局设置生效，不会改写主菜单偏好。联机玩家之间不自动同步。
 
 ![全局选项 / Global Options](../assets/ui/options-104.png)
 
@@ -54,7 +54,7 @@
 
 - **拆出一件**　按住 Caps Lock，左键点击装备栏或背包里的宝物堆。背包已满时不会扣除。仅点亮大写指示灯不会触发拆分。
 - **手动组合**　右键单件材料可使用佩戴的宝物及第 1 至 512 格中的单件。若需要使用叠加材料，先拆出单件再操作。
-- **存档与祭坛**　读取已有宝物堆的存档时，请保持此项开启。献祭前先拆出单件。
+- **存档与祭坛**　读取没有完整选项记录且已有宝物堆的旧存档时，请保持此项开启。献祭前先拆出单件。
 
 ### 背包与战利品
 
@@ -73,11 +73,11 @@
 
 老高的DLC 已随《史诗英雄》V1.04 整包安装。在「其它选项…」中勾选「老高的DLC」并确认即可开启，无需另装。原有的 12 名 350 金币特长英雄在两阶突破中都留在第二页。「大背包及资源宝叠加」管理 512 格背包和叠加。资源宝只有装备后才产生收益。
 
-[老高的DLC 手册（PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf)
+[老高的DLC 手册（PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e)
 
-弥瑞尔和沃拉克分别接替麦林德和恩托斯的选将位置。关闭后恢复原将。格鲁、德肯、彼得利与突破名单去重，同时开启时突破英雄优先。莫奈尔、索尔那、费拉、凯尔特的特长分别切换为后勤学、理财术、进攻术、学习能力。薇尔的初始技能预览随开关在鹰眼术和理财术间切换。开启后，薇尔每日获得 1 木材和 1 矿石，取代原有的 350 金币。理财术收入单独计算。
+弥瑞尔和沃拉克分别接替麦林德和恩托斯的选将位置。关闭后恢复原将。格鲁、德肯、彼得利与突破名单去重，重复将领只显示一次。莫奈尔、索尔那、费拉、凯尔特的特长分别切换为后勤学、理财术、进攻术、学习能力。薇尔的初始技能预览随开关在鹰眼术和理财术间切换。开启后，薇尔每日获得 1 木材和 1 矿石，取代原有的 350 金币。理财术收入单独计算。
 
-此开关还控制本版收录的兵种改动和四件额外组合宝物。士气与幸运组合宝物仍可独立使用。姬嘉的九项持剑加成、厄瑞玻斯的龙巫妖和墓园罗德-哈特的死亡骑士升级由界限突破Ⅱ控制。完整对照见手册第 68–70 页。
+此开关还控制本版收录的兵种改动和四件额外组合宝物。士气与幸运组合宝物仍可独立使用。埃尔芙亲自参战、姬嘉的九项持剑加成、厄瑞玻斯的龙巫妖和墓园罗德-哈特的死亡骑士升级由界限突破Ⅱ控制。冲突的数值采用老高的DLC设定。每只龙巫妖所需的兵力从 5 只骨龙或 3 只幽灵龙提高至 10 只骨龙或 5 只幽灵龙。
 
 ![第二页选将 / Second page](../assets/ui/roster-104.png)
 
@@ -87,13 +87,13 @@
 
 升级前请备份存档。旧存档中的共用方案不会自动转入个人预设，请为各英雄重新保存装备并另存新档。回退时使用原存档。
 
-[图文与示例见使用手册第 3–15、58、60–70 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf)
+[查看新版中文手册与实机示例](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6)
 
 ## Global Options
 
 In **Epic Heroes V1.04 for Chinese HotA 1.8.0 HD**, open **New Game → Single Scenario → Other Options** for random maps or standalone scenarios. In a campaign, left-click the difficulty piece for settings. Right-click for details and use the arrows to change difficulty.
 
-The eleven options are shared locally. Confirm to save or cancel to discard changes. Campaigns keep their own rules and leave tournament settings unchanged. Tutorial restrictions remain in effect. Settings do not travel with saves or synchronize between players.
+The eleven options are shared locally. Confirm to save or cancel to discard changes. Campaigns keep their own rules and leave tournament settings unchanged. Tutorial restrictions remain in effect. New saves retain the tier and options chosen at map creation. Loading a game restores its settings without changing menu preferences. Multiplayer settings do not synchronize automatically.
 
 ### 1. Ignore slowest troop for land movement
 
@@ -139,7 +139,7 @@ Drag identical artifacts together to stack up to 99 copies. The Horn of Plenty, 
 
 - Hold Caps Lock and left-click an equipped or packed stack to split one copy into a free backpack slot.
 - Manual assembly can use equipped items and loose components in any of the 512 slots. Split stacked materials first.
-- Keep the option enabled when loading saves with stacks. Split off single items before using the altar.
+- Keep the option enabled when loading older saves that contain stacks and lack saved settings. Split off single items before using the altar.
 
 #### Backpack and battle loot
 
@@ -158,9 +158,9 @@ Show hero and town markers on the minimap. This option starts off. Travel costs 
 
 Gao’s DLC is included. Enable it in Other Options and confirm. All 12 original gold specialists stay on page two at both Limit Break tiers. The large backpack provides 512 slots and resource artifact stacking. Only equipped resource artifacts generate income.
 
-The new heroes replace Mirlanda and Inteus in the picker. Turning the option off restores the original choices. Gelu, Dracon and Bidley appear only once. Limit Break heroes take priority. The four revised Conflux specialties are Logistics, Estates, Offense and Learning. The Bulwark preview switches between Eagle Eye and Estates with the option. With the DLC on, the Bulwark gold specialist provides one wood and one ore per day in place of 350 gold. Estates income is separate.
+The new heroes replace Mirlanda and Inteus in the picker. Turning the option off restores the original choices. Gelu, Dracon and Bidley appear only once. The four revised Conflux specialties are Logistics, Estates, Offense and Learning. The Bulwark preview switches between Eagle Eye and Estates with the option. With the DLC on, the Bulwark gold specialist provides one wood and one ore per day in place of 350 gold. Estates income is separate.
 
-The switch also enables the included creature changes and four additional combination artifacts. The morale and luck combinations remain available independently. Kija’s nine sword bonuses, Erebus’s Dracolich and Lord Haart’s Death Knight upgrade require Limit Break II. See pages 68–70 of the handbook.
+The switch also enables the included creature changes and four additional combination artifacts. The morale and luck combinations remain available independently. The Elf Queen’s combat form, Kija’s nine sword bonuses, Erebus’s Dracolich and Lord Haart’s Death Knight upgrade require Limit Break II. Gao’s DLC takes precedence for conflicting values. It changes the cost of a Dracolich from 5 Bone Dragons or 3 Ghost Dragons to 10 Bone Dragons or 5 Ghost Dragons.
 
 ### Per-hero equipment sets
 
@@ -168,4 +168,4 @@ On a hero’s screen, hold Left Ctrl and press 1–9 on the number row to store 
 
 Back up your saves before upgrading. Shared sets from earlier versions do not transfer to individual heroes. Save each hero’s sets again and use a new save file. If you roll back, restore the original save.
 
-[See pages 3–15, 58, 60–70 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf)
+[See the updated illustrated handbook in Chinese](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6)

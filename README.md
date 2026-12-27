@@ -9,28 +9,30 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip">兼容 ZIP / ZIP edition</a>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=ff89f517b62c">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=ce1d19e203f9">兼容 ZIP / ZIP edition</a>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf">中英文手册 / Handbook (75 页 · PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6">新版中文手册（60 页 · PDF）</a></strong>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf">全局实机图解 / Global Options (27 页 · PDF)</a></strong>
-  · <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf">老高的DLC / Gao’s DLC (8 页 · PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf?v=4ccdaba01836">全局选项图解（29 页 · PDF）</a></strong>
+  · <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e">老高的DLC（8 页 · PDF）</a></strong>
 </p>
 
 <p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.04.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
 
-<p align="center"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></p>
+<p align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></a></p>
 
 <p align="center"><sub>展开下方的中文或英文栏目查看英雄资料。<br>Expand either language section below to browse the hero profiles.</sub></p>
 
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器和中英文手册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
+在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器和新版中文手册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
 
-在主菜单点击碧丽珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。手册开头的 A–E 页按阵营列出了两阶英雄池。
+在主菜单点击碧丽珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。手册开篇按阵营列出英雄池。
 
-单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。请在开局前选好阶位和全局选项，续玩时保持一致。
+**橙焰** 标出Ⅰ阶原创英雄和六位加强的原版英雄。**蓝焰** 标出Ⅱ阶新增或再次加强的英雄。其余橙焰保留，仅解除选将限制的英雄不带火焰。
+
+单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
 ## 第一大类  原创英雄
 
@@ -309,7 +311,7 @@
 
 **英雄阵营：** 墓园阵营。
 
-**特长效果：** <br>**Ⅰ** 破灭重塑——可将1-6级墓园兵种转化为骨龙。有龙族时，非龙单位不能参战。余兵放入首个空格，有余兵且满队时无法转化。左键点特长图标查看献祭表。<br>**Ⅱ** 破灭重塑——可将1-6级墓园兵种转化为骨龙。10只骨龙或5只幽灵龙可换1只龙巫妖。有龙族时，非龙单位不能参战。余兵放入首个空格，有余兵且满队时无法转化。左键点特长图标查看献祭表。
+**特长效果：** <br>**Ⅰ** 破灭重塑——可将1-6级墓园兵种转化为骨龙。有龙族时，非龙单位不能参战。余兵放入首个空格，有余兵且满队时无法转化。左键点特长图标查看献祭表。<br>**Ⅱ（老高的DLC关闭）** 破灭重塑——可将1-6级墓园兵种转化为骨龙。5只骨龙或3只幽灵龙可换1只龙巫妖。有龙族时，非龙单位不能参战。余兵放入首个空格，有余兵且满队时无法转化。左键点特长图标查看献祭表。<br>**Ⅱ（老高的DLC开启）** 破灭重塑——可将1-6级墓园兵种转化为骨龙。10只骨龙或5只幽灵龙可换1只龙巫妖。有龙族时，非龙单位不能参战。余兵放入首个空格，有余兵且满队时无法转化。左键点特长图标查看献祭表。
 
 **初始兵力：** 1 骨龙。
 
@@ -325,7 +327,7 @@
 
 #### 破灭重塑使用说明
 
-厄瑞玻斯的「破灭重塑」支持左键查看献祭表。Ⅰ、Ⅱ阶都会把整只余兵放进第一个空位。有余兵且满队时不扣兵，整除时可直接转换。暴风鸟不能转骨龙。Ⅱ阶每 10 只骨龙或 5 只幽灵龙可换 1 只龙巫妖。
+厄瑞玻斯的「破灭重塑」支持左键查看献祭表。Ⅰ、Ⅱ阶都会把整只余兵放进第一个空位。有余兵且满队时不扣兵，整除时可直接转换。暴风鸟不能转骨龙。Ⅱ阶每 5 只骨龙或 3 只幽灵龙可换 1 只龙巫妖。开启老高的DLC后，消耗改为 10 只骨龙或 5 只幽灵龙。
 
 - 单队墓园 1–6 级兵种按总基础生命值计算骨龙数，向下取整。每只骨龙所需生命依次为 360、432、384、336、288、240。详见[献祭说明](docs/SPECIAL_MECHANICS.md)。
 - 仅能在冒险地图中厄瑞玻斯自己的英雄军队兵种信息窗使用；战斗、城镇驻军及另一名英雄的军队不能直接献祭。
@@ -450,9 +452,9 @@
 
 **英雄阵营：** 元素城阵营。
 
-**特长效果：** 仙灵——仙灵和妖精杀伤力+1，速度+1。
+**特长效果：** <br>**Ⅰ** 仙灵——仙灵和妖精杀伤力+1，速度+1。<br>**Ⅱ** 仙灵——仙灵和妖精杀伤力+1，速度+1。<br>埃尔芙亲自参战，能施展女王魔法。<br>她的实力随英雄等级的提高而增强。<br>她可从己方元素城免费征召仙灵和妖精，<br>并将麾下的仙灵免费升级为妖精。
 
-**初始兵力：** 25 仙灵 / 25 仙灵 / 25 仙灵。
+**初始兵力：** <br>**Ⅰ** 25 仙灵 / 25 仙灵 / 25 仙灵。<br>**Ⅱ** 1 埃尔芙 / 25 仙灵 / 25 仙灵 / 25 仙灵。
 
 **职业：** 位面行者
 
@@ -630,11 +632,11 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors and the bilingual handbook. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors and the updated Chinese handbook. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04.
 
-Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. See pages A–E for all faction rosters. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
+Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and six returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
 
-Open Other Options in a standalone scenario or random map, or left-click the difficulty piece in a campaign. The eleven options include a separate switch for **Gao’s DLC**. Confirm to refresh the roster and previews. Keep the same tier and settings when resuming a game.
+Open Other Options in a standalone scenario or random map, or left-click the difficulty piece in a campaign. The eleven options include a separate switch for **Gao’s DLC**. Confirm to refresh the roster and previews. New saves retain the tier and options chosen when the map was created.
 
 ## Category One  Original Heroes
 
@@ -913,7 +915,7 @@ War-machine action-chain extensions, post-combat repair and dynamic bonuses, Amm
 
 **Hero faction:** Necropolis.
 
-**Specialty effect:** <br>**Ⅰ** Ruinous Reforging — Can convert tier 1–6 Necropolis creatures into Bone Dragons. When dragons are present, non-dragon units cannot enter combat. Remaining creatures go into the first empty slot. If any would be left over and the army is full, conversion is unavailable. Left-click the specialty icon to see the sacrifice table.<br>**Ⅱ** Ruinous Reforging — Can convert tier 1–6 Necropolis creatures into Bone Dragons. 10 Bone Dragons or 5 Ghost Dragons can be exchanged for 1 Dracolich. When dragons are present, non-dragon units cannot enter combat. Remaining creatures go into the first empty slot. If any would be left over and the army is full, conversion is unavailable. Left-click the specialty icon to see the sacrifice table.
+**Specialty effect:** <br>**Ⅰ** Ruinous Reforging — Can convert tier 1–6 Necropolis creatures into Bone Dragons. When dragons are present, non-dragon units cannot enter combat. Remaining creatures go into the first empty slot. If any would be left over and the army is full, conversion is unavailable. Left-click the specialty icon to see the sacrifice table.<br>**Ⅱ (Gao’s DLC off)** Ruinous Reforging — Can convert tier 1–6 Necropolis creatures into Bone Dragons. 5 Bone Dragons or 3 Ghost Dragons can be exchanged for 1 Dracolich. When dragons are present, non-dragon units cannot enter combat. Remaining creatures go into the first empty slot. If any would be left over and the army is full, conversion is unavailable. Left-click the specialty icon to see the sacrifice table.<br>**Ⅱ (Gao’s DLC on)** Ruinous Reforging — Can convert tier 1–6 Necropolis creatures into Bone Dragons. 10 Bone Dragons or 5 Ghost Dragons can be exchanged for 1 Dracolich. When dragons are present, non-dragon units cannot enter combat. Remaining creatures go into the first empty slot. If any would be left over and the army is full, conversion is unavailable. Left-click the specialty icon to see the sacrifice table.
 
 **Starting army:** 1 Bone Dragon.
 
@@ -929,7 +931,7 @@ Creature-conversion framework design, base-HP sacrifice settlement, custom butto
 
 #### Ruinous Reforging Rules
 
-Click Erebus’s specialty icon for the conversion table. Both tiers return whole leftover creatures to the first free slot. A full army blocks conversion only if space is needed. Stormbirds cannot become Bone Dragons. At II, 10 Bone Dragons or 5 Ghost Dragons make one Dracolich.
+Click Erebus’s specialty icon for the conversion table. Both tiers return whole leftover creatures to the first free slot. A full army blocks conversion only if space is needed. Stormbirds cannot become Bone Dragons. At Tier II, one Dracolich costs 5 Bone Dragons or 3 Ghost Dragons. With Gao’s DLC enabled, the cost rises to 10 Bone Dragons or 5 Ghost Dragons.
 
 - Divide the stack’s total base HP by the cost for its tier and round down. The costs for tiers 1–6 are 360, 432, 384, 336, 288 and 240 HP. See [conversion details](docs/SPECIAL_MECHANICS.md).
 - Available only from Erebus's own hero-army creature window on the adventure map; never in combat, a town garrison, or another hero's army.
@@ -1020,9 +1022,9 @@ Click Erebus’s specialty icon for the conversion table. Both tiers return whol
 
 **Hero faction:** Conflux.
 
-**Specialty effect:** Pixies — Pixies and Sprites gain +1 Damage and +1 Speed.
+**Specialty effect:** <br>**Ⅰ** Pixies — Pixies and Sprites gain +1 Damage and +1 Speed.<br>**Ⅱ** Pixies — Pixies and Sprites gain +1 Damage and +1 Speed.<br>The Elf Queen joins the battle and can cast her own spells.<br>She grows stronger as the hero gains levels.<br>She can recruit Pixies and Sprites from friendly Conflux towns for free<br>and upgrade Pixies in her army to Sprites at no cost.
 
-**Starting army:** 25 Pixies / 25 Pixies / 25 Pixies.
+**Starting army:** <br>**Ⅰ** 25 Pixies / 25 Pixies / 25 Pixies.<br>**Ⅱ** 1 Elf Queen / 25 Pixies / 25 Pixies / 25 Pixies.
 
 **Class:** Planeswalker
 
