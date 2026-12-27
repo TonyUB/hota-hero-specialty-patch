@@ -1,12 +1,20 @@
 # 公开版本摘要 / Release History
 
+## 史诗英雄 V1.04 / Epic Heroes V1.04
+
+2026-12-26 · 两阶界限突破、独立英雄位置、两页选将和老高的DLC。更新献祭余兵处理、预览与说明，新增优化 7z 包和 70 页中英文手册。
+
+Two Limit Break tiers, separate hero slots, a second roster page and Gao’s DLC. Revised conversions, previews and tooltips. Includes a smaller 7z option and the 70-page bilingual handbook.
+
+[当前版本说明 / Current release](releases/Epic_Heroes_V1.04.md) · [历史版本 / Previous versions](../OLD/README.md)
+
 ## 史诗英雄 V1.03C / Epic Heroes V1.03C
 
 2026-12-24 · 官图与战役可用全局选项。新增加强小地图、背包一键整理和一键组合。修复跨页手动组合、资源宝叠加、缺件换装、战前存档、经验结算与战役返回主菜单时的画面残留。
 
 Global settings now work in standalone scenarios and campaigns. New minimap markers, Sort and Combine controls, and fixes for manual assembly, stacking, partial sets, pre-battle saves, experience and the campaign menu.
 
-[当前版本说明 / Current release](releases/Epic_Heroes_V1.03C.md) · [历史版本 / Previous versions](../OLD/README.md)
+[版本说明 / Release notes](releases/Epic_Heroes_V1.03C.md) · [历史版本 / Previous versions](../OLD/README.md)
 
 ## 史诗英雄 V1.03B / Epic Heroes V1.03B
 

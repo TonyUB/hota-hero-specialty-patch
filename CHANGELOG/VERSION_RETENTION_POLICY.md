@@ -1,8 +1,15 @@
 # 正式版本保留与还原
 
+## 史诗英雄 V1.04 · 2026-12-26
+
+当前正式版 [Epic Heroes V1.04](releases/Epic_Heroes_V1.04.md) 使用独立标签 `epic-heroes-v1.04`。两个包解压后 147 个文件逐项一致。仓库 Download 保留优化 7z，Release 同时提供 7z 与 ZIP。
+
+- Epic_Heroes_V1.04.7z · 75.2 MiB · `c9fb0c59a7cc9ae0ca39722b35b59cdd9a1244dc909051719d68f8e8b4e60238`
+- Epic_Heroes_V1.04.zip · 91.6 MiB · `2d4eb892a36ecc90c2a580e887b81e2761c47ab303588194e1b1249c5d69e14c`
+
 ## 史诗英雄 V1.03C · 2026-12-24
 
-当前正式版 [Epic Heroes V1.03C](releases/Epic_Heroes_V1.03C.md) 使用独立标签 `epic-heroes-v1.03c`。完整包 SHA-256 为 `5cb706e85de2ef036f2bbe856125adb16624b73717fc099cd6906f55c9a035e6`。还原时从[历史版本](../OLD/README.md)下载对应完整包，并使用升级前的存档。
+历史版本 [Epic Heroes V1.03C](releases/Epic_Heroes_V1.03C.md) 使用独立标签 `epic-heroes-v1.03c`。完整包 SHA-256 为 `5cb706e85de2ef036f2bbe856125adb16624b73717fc099cd6906f55c9a035e6`。还原时从[历史版本](../OLD/README.md)下载对应完整包，并使用升级前的存档。
 
 ## 史诗英雄 V1.03B · 2026-12-22
 

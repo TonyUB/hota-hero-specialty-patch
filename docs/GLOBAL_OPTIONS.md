@@ -1,10 +1,12 @@
 # 全局按钮说明 / Global Options
 
-[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Global_Options.pdf)
+[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf)
 
-在 **HotA 1.8.0 中文 HD 版 · 史诗英雄 V1.03C**，开随机图或单张场景时进入 **新游戏 → 单人场景 → 其它选项…**。战役选关时左键点难度棋子，右键仍查看难度说明。使用下方箭头调整难度。
+在 **HotA 1.8.0 中文 HD 版 · 史诗英雄 V1.04**，开随机图或单张场景时进入 **新游戏 → 单人场景 → 其它选项…**。战役选关时左键点难度棋子，右键仍查看难度说明。使用下方箭头调整难度。
 
-十项扩展功能共用本机设置，点确定保存，点取消放弃本次改动。官图等固定场景也可使用。战役保留原有规则，不写入对战规则。教学模式沿用原限制。设置不会随存档转移或在联机玩家之间同步。
+十一项扩展功能共用本机设置，点确定保存，点取消放弃本次改动。官图等固定场景也可使用。战役保留原有规则，不写入对战规则。教学模式沿用原限制。设置不会随存档转移或在联机玩家之间同步。
+
+![全局选项 / Global Options](../assets/ui/options-104.png)
 
 ## 1. 取消养步规则
 
@@ -67,19 +69,27 @@
 
 显示英雄和城镇标记，默认关闭。大地图上的移动消耗、绿色「已访问」与红色「未访问」提示独立显示。
 
+## 11. 老高的DLC
+
+弥瑞尔和沃拉克分别接替麦林德和恩托斯的选将位置。关闭后恢复原将。格鲁、德肯、彼得利与突破名单去重，同时开启时突破英雄优先。莫奈尔、索尔那、费拉、凯尔特的特长分别切换为后勤学、理财术、进攻术、学习能力。薇尔的初始技能预览随开关在鹰眼术和理财术间切换。
+
+此开关还控制本版收录的兵种改动、四件额外组合宝物和背包资源收益。士气与幸运组合宝物仍可独立使用。姬嘉的九项持剑加成、厄瑞玻斯的龙巫妖和墓园罗德-哈特的死亡骑士升级由界限突破Ⅱ控制。完整对照见手册第 68–70 页。
+
+![第二页选将 / Second page](../assets/ui/roster-104.png)
+
 ## 每名英雄的装备预设
 
 打开己方英雄面板，按左 Ctrl + 主键盘数字 1–9 保存当前装备，按 1–9 换装，按 0 撤回上一次成功换装。每名英雄的 9 套方案独立保存。背包满时仍能记录，换装时会按需拆分或组装组合宝。缺件时会列出缺失物品并尽量穿上现有装备。仍遵循地图的配方限制。若换完后放不下，保留原装备。战前自动存档也会记录套装和扩展背包。
 
 升级前请备份存档。旧存档中的共用方案不会自动转入个人预设，请为各英雄重新保存装备并另存新档。回退时使用原存档。
 
-[图文与示例见使用手册第 3–15、58、60 和 61 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
+[图文与示例见使用手册第 3–15、58、60–70 页](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf)
 
 ## Global Options
 
-In **Epic Heroes V1.03C for Chinese HotA 1.8.0 HD**, open **New Game → Single Scenario → Other Options** for random maps or standalone scenarios. In a campaign, left-click the difficulty piece for settings. Right-click for details and use the arrows to change difficulty.
+In **Epic Heroes V1.04 for Chinese HotA 1.8.0 HD**, open **New Game → Single Scenario → Other Options** for random maps or standalone scenarios. In a campaign, left-click the difficulty piece for settings. Right-click for details and use the arrows to change difficulty.
 
-The ten options are shared locally. Confirm to save or cancel to discard changes. Campaigns keep their own rules and leave tournament settings unchanged. Tutorial restrictions remain in effect. Settings do not travel with saves or synchronize between players.
+The eleven options are shared locally. Confirm to save or cancel to discard changes. Campaigns keep their own rules and leave tournament settings unchanged. Tutorial restrictions remain in effect. Settings do not travel with saves or synchronize between players.
 
 ### 1. Ignore slowest troop for land movement
 
@@ -140,10 +150,16 @@ With stacking enabled, both human and AI winners receive stacked artifacts with 
 
 Show hero and town markers on the minimap. This option starts off. Travel costs and visit hints on the adventure map are independent. Visited locations appear in green and unvisited ones in red.
 
+### 11. Gao’s DLC
+
+The new heroes replace Mirlanda and Inteus in the picker. Turning the option off restores the original choices. Gelu, Dracon and Bidley appear only once. Limit Break heroes take priority. The four revised Conflux specialties are Logistics, Estates, Offense and Learning. The Bulwark preview switches between Eagle Eye and Estates with the option.
+
+The switch also enables the included creature changes, four additional combination artifacts and resource income from the backpack. The morale and luck combinations remain available independently. Kija’s nine sword bonuses, Erebus’s Dracolich and Lord Haart’s Death Knight upgrade require Limit Break II. See pages 68–70 of the handbook.
+
 ### Per-hero equipment sets
 
 On a hero’s screen, hold Left Ctrl and press 1–9 on the number row to store a set. Press 1–9 to equip it or 0 to undo the last successful switch. Each hero has nine sets. You can record a set with a full backpack. Switching can assemble or split artifacts, subject to map rules. Missing pieces are listed and available items are equipped. Insufficient space cancels the switch. Pre-battle saves retain the sets and extended inventory.
 
 Back up your saves before upgrading. Shared sets from earlier versions do not transfer to individual heroes. Save each hero’s sets again and use a new save file. If you roll back, restore the original save.
 
-[See pages 3–15, 58, 60 and 61 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf)
+[See pages 3–15, 58, 60–70 of the illustrated handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf)

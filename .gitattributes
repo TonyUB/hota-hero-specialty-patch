@@ -13,3 +13,6 @@ Manual/Epic_Heroes_V1.03C_*.pdf binary
 *.png binary
 *.def binary
 baselines/Patch_v1.8/** -text -diff
+*.7z binary
+*.sha256 text eol=lf
+Manual/Epic_Heroes_V1.04_*.pdf binary

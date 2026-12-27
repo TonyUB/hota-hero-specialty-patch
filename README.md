@@ -1,4 +1,4 @@
-<h1 align="center">史诗英雄 V1.03C<br>Epic Heroes V1.03C</h1>
+<h1 align="center">史诗英雄 V1.04<br>Epic Heroes V1.04</h1>
 
 <p align="center"><strong>作者 / Author：</strong><img src="assets/credits/author.png" alt="会安魂祈祷的小猫" height="23" align="middle"><br>
 <strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
@@ -9,25 +9,27 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip">下载完整补丁 / Download full patch</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip">兼容 ZIP / ZIP edition</a>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf">中英文手册 / Handbook (61 页 · PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf">中英文手册 / Handbook (70 页 · PDF)</a></strong>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Global_Options.pdf">全局实机图解 / Global Options (13 页 · PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf">全局实机图解 / Global Options (22 页 · PDF)</a></strong>
 </p>
 
-<p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.03C.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
+<p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.04.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
 
-<p align="center"><img src="assets/ui/epic-103c.png" alt="史诗英雄 V1.03C 游戏主菜单 / Epic Heroes V1.03C main menu" width="560"></p>
+<p align="center"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></p>
 
 <p align="center"><sub>展开下方的中文或英文栏目查看英雄资料。<br>Expand either language section below to browse the hero profiles.</sub></p>
 
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-完整包内含地图编辑器、随机地图模板编辑器和 PDF 手册。关闭游戏与编辑器，将压缩包解压到 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖同名文件。运行 `h3hota HD.exe`，建议新开地图。
+在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器和中英文手册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
 
-**V1.03C**　官图和随机图可在「其它选项…」中设置十项功能，战役选关时左键点击难度棋子。开启「大背包及资源宝叠加」后，背包左上可一键整理，右上可一键组合，手动组合也能识别第 512 格。新增「加强小地图」，修复战役返回背景、战前存档和套装换装。升级前请备份存档，升级后另存新档。
+在主菜单点击碧丽珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化姬嘉、厄瑞玻斯和墓园罗德-哈特。选定阵营后，在英雄列表上方翻页查找原将。
+
+单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 可单独开关，确认后刷新选将名单与预览。请在开局前选好阶位和全局选项，续玩时保持一致。
 
 ## 第一大类  原创英雄
 
@@ -37,7 +39,7 @@
 
 **英雄简介：** 当双剑相交的灭世阴影悄然笼罩恩洛斯时，三名自称“挽昼”的异界旅者穿越时空裂隙降临于此。尽管他们的装束与战法在世人眼中显得格外奇异，但其阻止毁灭降临的决心却毋庸置疑。为了改写这个世界注定崩塌的终局，三人并肩踏上了战火纷飞的征途，试图逆转恩洛斯覆灭的命运。
 
-**英雄阵营：** 城堡阵营；替换原狮鹫特长英雄艾得力克。
+**英雄阵营：** 城堡阵营。
 
 **特长效果：** 挽昼——艾尔妲·挽昼、林德薇恩·挽昼和德蕾琪娜·挽昼加入英雄麾下作战。三人无法交换，其他兵种无法出战。随着英雄等级提升，三人的魔力上限提高，魔法减伤逐步提升至95%。艾尔妲与林德薇恩额外提升杀伤力，德蕾琪娜额外提升生命上限和防御力。
 
@@ -99,9 +101,9 @@
 
 **英雄简介：** 在尼贡的术士眼中，黑龙已是地底力量的巅峰，但克拉斯却将目光投向了传说中的圣龙。为了通过召唤之门触及这份禁忌之力，他钻研出了一套惨烈至极的古老献祭仪式。只要能换来一条圣龙的降临，他会毫不犹豫地将一整座城镇彻底夷平，并连同城中的生命和财富付之一炬。
 
-**英雄阵营：** 地下城阵营；替换原鹰眼术特长英雄吉恩。
+**英雄阵营：** 地下城阵营。
 
-**特长效果：** 圣龙——克拉斯无法挖掘，但是可以焚毁城镇，并通过献祭至少一只龙族和足量驻扎在城中的驻军以及金币与资源（资源算5点，每100金币算1点，累计1000点），召唤一条圣龙。
+**特长效果：** 圣龙——克拉斯无法挖掘，但是可以焚毁城镇，前提是城中驻军至少有一只龙族，且驻军生命值与国库折算值合计达到1000点（资源算5点，每100金币算1点）。焚毁时献祭全部驻军，并消耗国库中的全部金币与资源，召唤一条圣龙。
 
 **初始兵力：** 1 赤龙。
 
@@ -127,9 +129,9 @@
 
 **英雄简介：** 作为科尔格的第三任妻子，姬嘉为了巩固自己的地位，前往沃里夺取寒冰之剑。她在混战中被塔南击败并囚禁，但她很快就利用狡黠的手腕逃脱了监禁。最终，她将寒冰之剑连同末日的阴影一起带回了野蛮人的领地。
 
-**英雄阵营：** 棱堡阵营；替换原外交术英雄奥伊达娜。
+**英雄阵营：** 棱堡阵营。
 
-**特长效果：** 寒冰之剑——英雄初始携带寒冰之剑，并依据所掌握的技能解锁相应的额外加成。
+**特长效果：** <br>**Ⅰ** 寒冰之剑——装备寒冰之剑时，按技能等级获得加成。<br>学习能力 中级四项基本属性各加2，<br>高级各加4。<br>智慧术 中级可用3级及以下常规水系魔法，<br>高级可用全部常规水系魔法。<br>**Ⅱ** 寒冰之剑——装备寒冰之剑时，随技能等级获得额外加成。<br>左键点击特长图标查看完整说明。
 
 **初始兵力：** 20–30 狗头人 / 6–8 山羚 / 3–5 雪精灵。
 
@@ -144,8 +146,8 @@
 #### 寒冰之剑使用说明
 
 - 装备寒冰之剑可施放凛冬裁决。这是消耗 24 点魔法值的 4 级水系战斗魔法，冻结可受影响的敌军 3 回合。冻结单位受到首次兵种物理攻击时，伤害增加 25%，随后解除冻结。
-- 姬嘉持剑时可随所学技能获得额外加成。技能及中、高级效果见中英文英雄手册。
-- 姬嘉持剑时，中级／高级符文术在开战时额外叠加 3／6 层符文。中级／高级气系魔法使己方部队速度 +1／+2。
+- Ⅰ阶持剑时只有学习能力和智慧术两项加成。Ⅱ阶开放九项，左键点特长图标可查看完整说明。
+- Ⅱ阶姬嘉持剑时，中级／高级符文术在开战时额外叠加 3／6 层符文。中级／高级气系魔法使己方部队速度 +1／+2。
 - 周一酒馆自然刷新时，姬嘉只保留原有的寒冰之剑。
 
 ---
@@ -155,9 +157,9 @@
 
 **英雄简介：** 烬原本只是一具供布拉卡达法师驱使的普通魔像，却在一场失控的炼金爆炸中意外诞生了灵智。从焦黑的工坊废墟中苏醒后，他以“烬”为名，凭着惊人的悟性钻研起造物主遗留的秘典。如今，他致力于重塑自己的同类，能将粗糙的石头人与铁人淬炼为无坚不摧的金人与钻石人。
 
-**英雄阵营：** 塔楼阵营；替换原石人特长英雄琼斯菲尔。
+**英雄阵营：** 塔楼阵营。
 
-**特长效果：** 傀儡——麾下四种魔像免疫减速且拥有[先制反击]特技；速度+1，石、铁魔像可升级为金或钻石魔像；每只金魔像每日产出50金币；钻石魔像受到的物理伤害降低40%；初始掌握源质重构，可永久复活己方魔像。麾下有非亡灵无生命体时，仅这些部队出战；否则全军出战。麾下的金人与钻石人视雪地为优势地形，雪地作战时攻击、防御和速度各加1，行军时按雪地原生部队计算移动消耗。
+**特长效果：** 傀儡——麾下四种魔像免疫减速且拥有[先制反击]特技；速度+1，石、铁魔像可升级为金或钻石魔像；每只金魔像每日产出50金币；钻石魔像受到的物理伤害降低40%；初始掌握源质重构，可永久复活己方魔像。麾下有非亡灵无生命体时，仅这些部队出战；否则全军出战。麾下的金人与钻石人视雪地为优势地形。
 
 **初始兵力：** 30–40 精怪 / 4–5 石魔像 / 4–5 石魔像。
 
@@ -181,7 +183,7 @@
 
 **英雄简介：** 作为埃里半人马部落中极具威望的领袖，瓦伦拒绝让自己的族人仅仅充当精灵大军的附庸。他极其了解半人马的习性与技巧，创建了独属于自己的精英半人马部队。精通射术的半人马射手与来去如风的半人马斥候，让埃里的敌人们尝尽了苦头。
 
-**英雄阵营：** 壁垒阵营；替换原鹰眼术英雄马尔凯姆。
+**英雄阵营：** 壁垒阵营。
 
 **特长效果：** 人马统领——半人马兵种的速度+1，且每1级增加其10%的攻击和防御（向上取整）。你可以用金币把麾下的半人马升级为首领、射手或斥候，并互相转换。
 
@@ -213,7 +215,7 @@
 
 **英雄简介：** 塔博克是泰塔利亚边境一个部落的酋长。他只对沼泽深处的九头怪感兴趣。凡是由他统领的九头怪，总能在混战中给敌人留下极其惨痛的教训。
 
-**英雄阵营：** 要塞阵营；替换原鹰眼术英雄蒂娃。
+**英雄阵营：** 要塞阵营。
 
 **特长效果：** 九头之主——英雄麾下的九头怪和终极九头怪获得钻地移动能力。九头怪每回合额外反击一次，终极九头怪可无限反击。
 
@@ -242,7 +244,7 @@
 
 **英雄简介：** 与传统的战斗法师不同，奥蕾加将全部魔法天赋都用于探索未知的宝物。当克鲁罗德的其他法师在战场上制造毁灭时，她却运用法术来透视王国的贫瘠废土。凭借独有的寻宝术，她总能从荒芜之地发掘出深埋地底的宝藏。
 
-**英雄阵营：** 据点阵营；替换原鹰眼术英雄奥力斯。
+**英雄阵营：** 据点阵营。
 
 **特长效果：** 寻宝术——英雄可以在移动后挖掘，但至少需要200点行动力。每次挖掘会随机获得一座尚未访问的方尖塔所提供的藏宝图信息，以及奖池中的一项奖励。
 
@@ -269,7 +271,7 @@
 
 **英雄简介：** 在被提拔为恶魔将军之前，阿萨泽尔曾是地狱深渊中最冷酷的军械监工。在他看来，血肉注定会衰败，钢铁与烈火才是最可靠的毁灭手段。阿萨泽尔在战争机器的制造与运用上有着非凡天赋，并因此在地狱军中迅速崭露头角。经他改良的攻城器械不仅能摧毁坚固的城防，也能在野战中撕开最严密的阵线。
 
-**英雄阵营：** 地狱阵营；替换原连珠火球英雄夏洛克斯。
+**英雄阵营：** 地狱阵营。
 
 **特长效果：** 战争机器——弩车、加农炮和投石车每次行动额外射击1次；胜利后修复战前拥有且被摧毁的战争机器。补给车存活时，射手、弩车和加农炮攻击力+4，补给车单次受击最多损失40%最大生命。中级及以上炮术使弩车和加农炮对部队无视50%防御；高级炮术还使其无视射程与城墙惩罚；同时掌握高级弹道术和高级炮术时，战争机器优先行动。
 
@@ -300,9 +302,9 @@
 
 **英雄简介：** 厄瑞玻斯是远古时代最早诞生的纯血黑龙之一。他自愿拥抱死亡并凭借自身意志重生，成为世间第一位鬼龙之王。环绕其身的破灭之力扭曲了死灵法则，在他的威压下，普通亡灵的骨骸会崩解重组，化作令人胆寒的骨龙为他而战。
 
-**英雄阵营：** 墓园阵营；替换原鹰眼术英雄尼姆巴斯。
+**英雄阵营：** 墓园阵营。
 
-**特长效果：** 破灭重塑——允许英雄将麾下1-6级墓园兵种转化为骨龙，有龙族时，非龙单位不能参战。
+**特长效果：** <br>**Ⅰ** 破灭重塑——可将1-6级墓园兵种转化为骨龙。有龙族时，非龙单位不能参战。余兵放入首个空格，有余兵且满队时无法转化。左键点特长图标查看献祭表。<br>**Ⅱ** 破灭重塑——可将1-6级墓园兵种转化为骨龙。10只骨龙或5只幽灵龙可换1只龙巫妖。有龙族时，非龙单位不能参战。余兵放入首个空格，有余兵且满队时无法转化。左键点特长图标查看献祭表。
 
 **初始兵力：** 1 骨龙。
 
@@ -318,16 +320,16 @@
 
 #### 破灭重塑使用说明
 
-厄瑞玻斯现占墓园 75 号位，替换原鹰眼术英雄尼姆巴斯。64 号位为斯强克，使用「雷暴」特长。
+厄瑞玻斯的「破灭重塑」支持左键查看献祭表。Ⅰ、Ⅱ阶都会把整只余兵放进第一个空位。有余兵且满队时不扣兵，整除时可直接转换。暴风鸟不能转骨龙。Ⅱ阶每 10 只骨龙或 5 只幽灵龙可换 1 只龙巫妖。
 
-- 骷髅兵和骷髅勇士每60只转化1只骨龙，自动计算最大数量，余数放入空兵槽；需要保留余数而没有空位时提示部队已满，不结算。其他兵种的等级倍率按来源兵种等级计算：1级 2.0、2级 1.8、3级 1.6、4级 1.4、5级 1.2、6级 1.0；对应生命门槛为 `240 × 等级倍率`。
+- 单队墓园 1–6 级兵种按总基础生命值计算骨龙数，向下取整。每只骨龙所需生命依次为 360、432、384、336、288、240。详见[献祭说明](docs/SPECIAL_MECHANICS.md)。
 - 仅能在冒险地图中厄瑞玻斯自己的英雄军队兵种信息窗使用；战斗、城镇驻军及另一名英雄的军队不能直接献祭。
-- 可献祭墓园 1—6 级基础及升级兵种；骨龙、鬼龙及其他不在白名单中的生物不能献祭。
+- 墓园 1–6 级基础及升级兵种可以转化为骨龙。骨龙和幽灵龙仅在Ⅱ阶可继续转化。
 - 只读取兵种数据库基础生命值，不计算生命类宝物、血瓶、急救术或其他临时加成。
-- 骨龙在原兵槽生成。骷髅兵和骷髅勇士按上述规则保留余数；其他兵种维持原有整队献祭结算。
+- 产物占用来源兵槽。剩余生命不足一整只的部分不计入余兵。
 - 结果为 0、来源不合格或取消操作时，部队保持不变。
 - 厄瑞玻斯的原升级按钮已专用于献祭；如需普通城镇升级，请先把部队交给其他英雄。
-- 按钮、右键说明、确认弹窗和结算均正常。
+- 右键查看简要说明，左键点击特长图标查看献祭表。
 - 龙族范围与“龙之血瓶”一致：绿龙、金龙、骨龙、鬼龙、红龙、黑龙、圣龙、水晶龙、魔法龙、毒龙。
 - 当军中至少存在一队龙族时，只有上述龙族能够进入战场；非龙单位仍可随身携带。获胜后未参战单位原位保留，失败、撤退或投降时不恢复。
 - 当军中至少存在一队龙族时，每日陆地移动力只按龙族部队的原生速度标准计算；多队龙族仍由最慢的一队决定。后勤术、宝物、马厩、地形等修正保持原生结算。
@@ -341,7 +343,7 @@
 
 **英雄简介：** 薇薇安继承了父亲的魔力和母亲与元素沟通的天赋。她以法师为荣，宁可远远击溃敌人。左键点击头像，阅读完整传记。
 
-**英雄阵营：** 地下城阵营；替换原石肤英雄达克斯多。
+**英雄阵营：** 地下城阵营。
 
 **特长效果：** 元素巫裔——元素学派、同系元素和超额法力都能强化伤害魔法。薇薇安每轮可施法两次。左键点击特长图标，查看完整技能说明。
 
@@ -383,7 +385,7 @@
 
 **英雄简介：** 埃拉西亚沦陷后，农家出身的牧师乔安黛在祈祷中获得号令天使的权柄，披上白袍，召集军民踏上归乡之路。左键点击头像，阅读完整传记。
 
-**英雄阵营：** 城堡阵营；替换原鹰眼术英雄塞亚。
+**英雄阵营：** 城堡阵营。
 
 **特长效果：** 神谕——乔安黛以天使和城堡军光复埃拉西亚。领导术逐级解锁各兵种的神迹，高级时可感召野外城堡部队。左键点击特长图标，查看完整技能说明。
 
@@ -441,7 +443,7 @@
 
 **英雄简介：** 埃尔芙是妖精一族的女王，她的名字长久以来只存在于吟游诗人的古老歌谣中。她以绝世容貌与卓越的战术才能闻名。当埃拉西亚陷入危难时，她打破避世誓言，响应元素城的召唤，亲率部众为这片大陆而战。
 
-**英雄阵营：** 元素城阵营；替换原毁灭之光英雄阿奈尔。
+**英雄阵营：** 元素城阵营。
 
 **特长效果：** 仙灵——仙灵和妖精杀伤力+1，速度+1。
 
@@ -467,13 +469,13 @@
 
 <p><img src="assets/portraits/straker.png" alt="斯强克头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/straker.png" alt="斯强克特长图标" height="72">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="魔法书" title="魔法书" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spells/haste.png" alt="初始魔法：攻击加速" title="初始魔法：攻击加速" height="72"></p>
 
-**英雄简介：** 斯强克选择了巫术这一黑暗道路，但很快发现他的格斗技巧大大超过他的魔法能力。他现在在迪雅的不死军团中服役，梦想着有一天能加入到真正的巫师行列中。
+**英雄简介：** 斯强克选择了亡灵巫师这条黑暗的道路，但他很快就发现，他的战斗技巧远远胜过他的魔法能力。现在他在迪雅的亡灵军队中服役，希望有一天能加入真正的亡灵巫师行列
 
 **英雄阵营：** 墓园阵营。
 
 **特长效果：** 雷暴——麾下的行尸和僵尸速度+1。每次攻击或反击命中后，它们都会对目标释放一次雷鸣爆弹，基础伤害为英雄当前力量×75＋100，不消耗魔法值。战后招魂只能唤起未升级的行尸。
 
-**初始兵力：** 4–6 行尸 / 4–6 行尸 / 4–6 行尸。
+**初始兵力：** 6–8 行尸 / 6–8 行尸 / 6–8 行尸。
 
 **职业：** 死亡骑士
 
@@ -623,9 +625,11 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-The full patch includes the map editor, random map template editor and bilingual PDF handbook. Close the game and both editors. Extract the ZIP into the folder containing `h3hota HD.exe`, merge folders and replace matching files. Launch `h3hota HD.exe` and start a new map for the full starting setup.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors and the bilingual handbook. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04.
 
-**V1.03C** brings ten options to standalone scenarios, random maps and campaigns. Left-click the campaign difficulty piece to open them. Enable the 512-slot backpack and stacking option for Sort and Combine. Manual assembly also checks all 512 slots. This version adds minimap markers and fixes the campaign menu background, pre-battle saves and equipment switching. Back up your saves and use a fresh save slot after upgrading.
+Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes.
+
+Open Other Options in a standalone scenario or random map, or left-click the difficulty piece in a campaign. The eleven options include a separate switch for **Gao’s DLC**. Confirm to refresh the roster and previews. Keep the same tier and settings when resuming a game.
 
 ## Category One  Original Heroes
 
@@ -635,7 +639,7 @@ The full patch includes the map editor, random map template editor and bilingual
 
 **Hero biography:** As the shadow of the world’s destruction fell over Enroth with the crossing of the two blades, three travelers calling themselves the Sunbringers arrived through a rift in space and time. Their dress and fighting arts seemed strange to the people of Enroth, but their resolve to avert its destruction was beyond doubt. The three set out together across a land at war, determined to change the fate of a world destined to fall.
 
-**Hero faction:** Castle; replaces Edric, the Griffin specialist.
+**Hero faction:** Castle.
 
 **Specialty effect:** Sunbringers — Elda, Lindvein and Draykina join the hero. The three cannot be traded, and other creatures cannot enter combat. As the hero gains levels, their maximum mana increases and their magic damage reduction rises to 95%. Elda and Lindvein also gain damage, and Draykina gains maximum health and Defense.
 
@@ -697,9 +701,9 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 **Hero biography:** To the warlocks of Nighon, black dragons are the pinnacle of power beneath the earth, but Klas has set his sights on the legendary Azure Dragon. To reach this forbidden power through the Portal of Summoning, he devised a brutal ritual of sacrifice. If it would bring forth an Azure Dragon, he would level an entire town without hesitation and consign its lives and wealth to the flames.
 
-**Hero faction:** Dungeon. Replaces Geon, the Eagle Eye specialist.
+**Hero faction:** Dungeon.
 
-**Specialty effect:** Azure Dragon — Klas cannot dig, but he can burn down a town and summon one Azure Dragon by sacrificing at least one dragon, enough troops stationed in the town, and gold and resources (5 points per unit of resource, 1 point per 100 gold, 1,000 points in total).
+**Specialty effect:** Azure Dragon — Klas cannot dig, but he can burn down a town if its garrison includes at least one dragon and the garrison’s hit points and the value of the treasury total at least 1,000 points (5 points per unit of resource and 1 point per 100 gold). Burning down the town sacrifices the entire garrison and consumes all the gold and resources in the treasury to summon one Azure Dragon.
 
 **Starting army:** 1 Red Dragon.
 
@@ -725,9 +729,9 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 **Hero biography:** As Kilgor's third wife, Kija traveled to Vori to seize the Sword of Frost and secure her position. Tarnum defeated and imprisoned her during the conflict, but she soon escaped through her cunning. In the end, she brought the Sword of Frost, together with the shadow of doom, back to the barbarians' lands.
 
-**Hero faction:** Bulwark; replaces Oydana, the Diplomacy specialist.
+**Hero faction:** Bulwark.
 
-**Specialty effect:** Sword of Frost — The hero starts with the Sword of Frost and unlocks corresponding additional bonuses through the skills she has mastered.
+**Specialty effect:** <br>**Ⅰ** Sword of Frost — While the Sword of Frost is equipped, bonuses depend on skill level.<br>Learning grants +2 to each of the four primary skills at Advanced level and +4 at Expert level.<br>Advanced Wisdom allows the use of all standard Water Magic spells up to level 3. Expert Wisdom allows all standard Water Magic spells.<br>**Ⅱ** Sword of Frost — While the Sword of Frost is equipped, each skill grants additional bonuses based on its level.<br>Left-click the specialty icon for the full description.
 
 **Starting army:** 20–30 Kobolds / 6–8 Mountain Rams / 3–5 Snow Elves.
 
@@ -742,8 +746,8 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 #### Sword of Frost Guide
 
 - Equipping the Sword of Frost grants Winter Judgment, a level-4 Water combat spell costing 24 spell points. It freezes eligible enemy stacks for 3 rounds. The first creature physical attack against a frozen stack deals 25% more damage and breaks the freeze.
-- Kija gains additional bonuses from her mastered skills while wielding the sword. The bilingual hero handbook lists each skill and its bonuses.
-- While wielding the sword, Advanced/Expert Runes adds 3/6 rune stacks at combat start, and Advanced/Expert Air Magic gives friendly creatures +1/+2 Speed.
+- At I, the sword grants only Learning and Wisdom bonuses. At II, click the specialty icon to view all nine bonuses.
+- At II, while wielding the sword, Advanced/Expert Runes adds 3/6 rune stacks at combat start, and Advanced/Expert Air Magic gives friendly creatures +1/+2 Speed.
 - The Monday tavern refresh no longer gives Kija a second Sword of Frost.
 
 ---
@@ -753,9 +757,9 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 **Hero biography:** Ash was once an ordinary golem in the service of Bracada’s mages, until a runaway alchemical explosion gave him a mind of his own. He awoke in the charred ruins of the workshop, took the name Ash, and turned his remarkable intellect to the tomes his creators had left behind. Now he devotes himself to reshaping his own kind, refining crude Stone and Iron Golems into indomitable Gold and Diamond Golems.
 
-**Hero faction:** Tower; replaces Josephine, the Stone Golem specialist.
+**Hero faction:** Tower.
 
-**Specialty effect:** Golems — His four golem types are immune to Slow and have [Preemptive Retaliation]. They gain +1 Speed, and Stone and Iron Golems can be upgraded to Gold or Diamond Golems. Each Gold Golem yields 50 gold per day. Diamond Golems take 40% less physical damage. Ash starts with Elemental Reconstruction, which permanently resurrects friendly golems. If his army has non-undead, non-living creatures, only they enter battle. Otherwise the entire army fights. His Gold and Diamond Golems treat snow as native terrain. On snow they gain +1 Attack, Defense and Speed, and count as snow-native troops for movement.
+**Specialty effect:** Golems — His four golem types are immune to Slow and have [Preemptive Retaliation]. They gain +1 Speed, and Stone and Iron Golems can be upgraded to Gold or Diamond Golems. Each Gold Golem yields 50 gold per day. Diamond Golems take 40% less physical damage. Ash starts with Elemental Reconstruction, which permanently resurrects friendly golems. If his army has non-undead, non-living creatures, only they enter battle. Otherwise the entire army fights. His Gold and Diamond Golems treat snow as native terrain.
 
 **Starting army:** 30–40 Gremlins / 4–5 Stone Golems / 4–5 Stone Golems.
 
@@ -779,7 +783,7 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 **Hero biography:** Valen is a highly respected leader among the centaur tribes of AvLee. Refusing to let his people serve merely as auxiliaries to the elven armies, he draws on a deep understanding of their nature and skills to form elite centaur troops of his own. His expert Centaur Archers and swift Centaur Scouts have made the enemies of AvLee suffer dearly.
 
-**Hero faction:** Rampart; replaces Malcom, the Eagle Eye specialist.
+**Hero faction:** Rampart.
 
 **Specialty effect:** Centaur Command — Centaur creatures gain +1 Speed and 10% Attack and Defense per hero level, rounded up. You can spend gold to upgrade Centaurs under your command into Captains, Archers, or Scouts, and convert between them.
 
@@ -811,7 +815,7 @@ Two new creatures, native three-choice quantity upgrades, shooting and flight, c
 
 **Hero biography:** Tabok is the chieftain of a tribe on the borders of Tatalia. He cares only for the Hydras that dwell deep in the swamps. Under his command, these creatures inflict devastating punishment on their enemies in the chaos of battle.
 
-**Hero faction:** Fortress; replaces Tiva, the Eagle Eye specialist.
+**Hero faction:** Fortress.
 
 **Specialty effect:** Lord of Hydras — Hydras and Chaos Hydras under the hero’s command gain burrowing movement. Hydras gain one additional retaliation per round; Chaos Hydras retaliate without limit.
 
@@ -840,7 +844,7 @@ Hero-scoped burrowing, separate retaliation rules for both Hydra types, custom d
 
 **Hero biography:** Unlike traditional Battle Mages, Orega devotes all of her magical talent to exploring for unknown treasures. While Krewlod's other mages use magic to wreak destruction on the battlefield, she employs her spells to peer beneath the kingdom's barren wastes. With her unique Treasure Hunt specialty, she can always unearth treasures buried deep beneath desolate lands.
 
-**Hero faction:** Stronghold; replaces Oris, the Eagle Eye specialist.
+**Hero faction:** Stronghold.
 
 **Specialty effect:** Treasure Hunt — The hero may dig after moving, but needs at least 200 movement points. Each dig randomly reveals the treasure-map information from one unvisited Obelisk and grants one reward from the prize pool.
 
@@ -867,7 +871,7 @@ Digging after movement, synchronized Obelisk state, and dual pity mechanism desi
 
 **Hero biography:** Before his promotion to demon general, Azazel was the most ruthless armaments overseer in the infernal abyss. To him, flesh is destined to decay; steel and fire are the only reliable instruments of destruction. His extraordinary gift for designing and operating war machines carried him rapidly through the infernal ranks. The siege engines he improved can shatter fortified defenses and tear open even the tightest field formations.
 
-**Hero faction:** Inferno; replaces Xarfax, the Fireball specialist.
+**Hero faction:** Inferno.
 
 **Specialty effect:** War Machines — The Ballista, Cannon, and Catapult fire one additional shot per action; victory repairs war machines owned before battle that were destroyed. While the Ammo Cart survives, shooters, the Ballista, and the Cannon gain +4 Attack; a single hit removes at most 40% of the cart’s maximum HP. Advanced or Expert Artillery lets the Ballista and Cannon ignore 50% Defense against creatures; Expert Artillery also removes range and wall penalties. With both Expert Ballistics and Expert Artillery, war machines act first.
 
@@ -898,9 +902,9 @@ War-machine action-chain extensions, post-combat repair and dynamic bonuses, Amm
 
 **Hero biography:** Erebus was one of the earliest pure-blooded Black Dragons born in the ancient age. He willingly embraced death and, through sheer force of will, returned as the world's first Ghost Dragon king. The power of annihilation surrounding him twists the laws of necromancy; under his dominion, the bones of lesser undead collapse and reform into terrifying Bone Dragons that fight for him.
 
-**Hero faction:** Necropolis; replaces Nimbus, the Eagle Eye specialist.
+**Hero faction:** Necropolis.
 
-**Specialty effect:** Ruinous Reforging — Allows the hero to convert tier 1–6 Necropolis creatures under his command into Bone Dragons. When dragons are present, non-dragon units cannot enter combat.
+**Specialty effect:** <br>**Ⅰ** Ruinous Reforging — Can convert tier 1–6 Necropolis creatures into Bone Dragons. When dragons are present, non-dragon units cannot enter combat. Remaining creatures go into the first empty slot. If any would be left over and the army is full, conversion is unavailable. Left-click the specialty icon to see the sacrifice table.<br>**Ⅱ** Ruinous Reforging — Can convert tier 1–6 Necropolis creatures into Bone Dragons. 10 Bone Dragons or 5 Ghost Dragons can be exchanged for 1 Dracolich. When dragons are present, non-dragon units cannot enter combat. Remaining creatures go into the first empty slot. If any would be left over and the army is full, conversion is unavailable. Left-click the specialty icon to see the sacrifice table.
 
 **Starting army:** 1 Bone Dragon.
 
@@ -916,16 +920,16 @@ Creature-conversion framework design, base-HP sacrifice settlement, custom butto
 
 #### Ruinous Reforging Rules
 
-Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Straker occupies slot 64 with Thunderstorm.
+Click Erebus’s specialty icon for the conversion table. Both tiers return whole leftover creatures to the first free slot. A full army blocks conversion only if space is needed. Stormbirds cannot become Bone Dragons. At II, 10 Bone Dragons or 5 Ghost Dragons make one Dracolich.
 
-- Skeletons and Skeleton Warriors convert at 60 per Bone Dragon. The maximum number is calculated automatically and any remaining skeletons use a free army slot. If a remainder requires a slot and none is free, the native army-full warning appears and nothing is changed. Other creatures retain the tier multiplier of 2.0 / 1.8 / 1.6 / 1.4 / 1.2 / 1.0 for tiers 1–6 respectively; the required HP threshold is `240 × tier multiplier`.
+- Divide the stack’s total base HP by the cost for its tier and round down. The costs for tiers 1–6 are 360, 432, 384, 336, 288 and 240 HP. See [conversion details](docs/SPECIAL_MECHANICS.md).
 - Available only from Erebus's own hero-army creature window on the adventure map; never in combat, a town garrison, or another hero's army.
-- Eligible sources are Necropolis tier 1–6 base and upgraded creatures. Bone Dragons, Ghost Dragons, and other non-whitelisted creatures are excluded.
+- Basic and upgraded tier 1–6 Necropolis creatures can become Bone Dragons. Bone and Ghost Dragons can be converted further at II only.
 - Only database base HP is used; artifacts, Elixir-style bonuses, First Aid, and temporary effects are ignored.
-- Bone Dragons replace the source stack in the same slot. Skeletons and Skeleton Warriors retain their remainder in a free slot; other creatures retain their existing whole-stack settlement.
+- The result occupies the original slot. Only whole source creatures are returned.
 - An ineligible source, a zero result, or canceling leaves the army unchanged.
 - Erebus's one native upgrade button is dedicated to sacrifice; transfer troops to another hero for ordinary town upgrades.
-- The button, right-click help, confirmation dialog, and settlement all work normally.
+- Right-click for short help or left-click the specialty icon for the conversion table.
 - The dragon set matches Vial of Dragon Blood eligibility: Green, Gold, Bone, Ghost, Red, Black, Azure, Crystal, Faerie, and Rust Dragons.
 - If at least one dragon stack is present, only those dragons enter combat. Non-dragons may still be carried. They return in place after victory, but are not restored after defeat, retreat, or surrender.
 - If at least one dragon stack is present, daily land movement uses only the dragons' native speed baseline; the slowest dragon still governs a mixed-dragon army. Logistics, artifacts, Stables, terrain, and other modifiers remain native.
@@ -939,7 +943,7 @@ Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Str
 
 **Hero biography:** Vivian inherited her father’s magical power and her mother’s gift for communicating with elementals. She takes pride in being a mage and would rather strike down her enemies from afar. Left-click her portrait to read the full biography.
 
-**Hero faction:** Dungeon; replaces Daxtos, the Stone Skin specialist.
+**Hero faction:** Dungeon.
 
 **Specialty effect:** Elemental Scion — Elemental Magic skills, matching elementals, and spell points above her normal maximum all strengthen damage spells. Vivian can cast twice per round. Left-click the specialty icon to read the full skill rules.
 
@@ -973,7 +977,7 @@ Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Str
 
 **Hero biography:** After Erathia fell, Joandane, a cleric from a farming family, received the power to command angels in answer to her prayers. She put on her white robes and rallied soldiers and civilians to lead them home. Left-click her portrait to read the full biography.
 
-**Hero faction:** Castle; replaces Sanya, the Eagle Eye specialist.
+**Hero faction:** Castle.
 
 **Specialty effect:** Oracle — Joandane leads angels and Castle troops to reclaim Erathia. Each rank of Leadership unlocks new miracles for her troops. At Expert, she can persuade wandering Castle creatures to join. Left-click the specialty icon to read the full skill rules.
 
@@ -1005,7 +1009,7 @@ Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Str
 
 **Hero biography:** The Elf Queen is the queen of the fairies. For ages, her name existed only in the ancient songs of wandering bards. Renowned for her peerless beauty and outstanding tactical ability, she broke her vow of seclusion when Erathia fell into peril, answered the call of the Conflux, and personally led her people into battle for the land.
 
-**Hero faction:** Conflux; replaces Aenain, the Disrupting Ray specialist.
+**Hero faction:** Conflux.
 
 **Specialty effect:** Pixies — Pixies and Sprites gain +1 Damage and +1 Speed.
 
@@ -1031,13 +1035,13 @@ Where the project began and the technical foundation for every original hero; ne
 
 <p><img src="assets/portraits/straker.png" alt="Straker portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/specialties/straker.png" alt="Straker specialty icon" height="72">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="Spell book" title="Spell book" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spells/haste.png" alt="Starting spell: Haste" title="Starting spell: Haste" height="72"></p>
 
-**Hero biography:** Straker chose the dark path of sorcery, but soon discovered that his fighting skills far surpassed his magical abilities. He now serves in Deyja’s undead legions, dreaming of the day he can join the ranks of the true sorcerers.
+**Hero biography:** Straker chose the dark path of the necromancer, but soon discovered that his combat skills far surpassed his magical abilities. He now serves in Deyja’s undead army, hoping one day to join the ranks of the true necromancers.
 
 **Hero faction:** Necropolis.
 
 **Specialty effect:** Thunderstorm — Walking Dead and Zombies under his command gain +1 Speed. Each time their attack or retaliation hits, they cast Implosion on the target. Its base damage is 75 × the hero’s current Spell Power + 100, and it costs no spell points. After battle, Necromancy can raise only unupgraded Walking Dead.
 
-**Starting army:** 4–6 Walking Dead / 4–6 Walking Dead / 4–6 Walking Dead.
+**Starting army:** 6–8 Walking Dead / 6–8 Walking Dead / 6–8 Walking Dead.
 
 **Class:** Death Knight
 

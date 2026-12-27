@@ -116,15 +116,15 @@ See the complete icon gallery: [奖池详情](OLEGA_PRIZE_POOLS.md#prize-pool-ga
 
 ## 破灭重塑 / Ruinous Reforging
 
-厄瑞玻斯现占墓园 75 号位，替换原鹰眼术英雄尼姆巴斯。64 号位为斯强克，使用「雷暴」特长。
+厄瑞玻斯的「破灭重塑」支持左键查看献祭表。Ⅰ、Ⅱ阶都会把整只余兵放进第一个空位。有余兵且满队时不扣兵，整除时可直接转换。暴风鸟不能转骨龙。Ⅱ阶每 10 只骨龙或 5 只幽灵龙可换 1 只龙巫妖。
 
-Erebus now replaces Nimbus, the Eagle Eye specialist, in Necropolis slot 75. Straker occupies slot 64 with Thunderstorm.
+Click Erebus’s specialty icon for the conversion table. Both tiers return whole leftover creatures to the first free slot. A full army blocks conversion only if space is needed. Stormbirds cannot become Bone Dragons. At II, 10 Bone Dragons or 5 Ghost Dragons make one Dracolich.
 
-### 骷髅余数 / Skeleton remainder
+### 批量转化与余兵 / Batch conversions and remainders
 
-骷髅兵和骷髅勇士每60只兑换1只骨龙，自动计算可兑换的最大骨龙数量。骨龙放回来源兵槽；余下的骷髅保留到空余部队栏。没有余数时无需空位；有余数但没有空位时，提示正常的部队已满，部队和资源不变。其他兵种的兑换比例和结算不变。
+首只所需数量仅为最低门槛。批量按整队总基础生命结算。例如 57 只行尸可换 1 只骨龙，返还 28 只行尸。15 只尸巫王可换 2 只骨龙，剩余 24 点生命不足一只。
 
-Skeletons and Skeleton Warriors convert at 60 per Bone Dragon, using the maximum possible quantity. Bone Dragons occupy the source slot and leftover skeletons use a free army slot. Exact multiples need no extra slot. With a remainder and no free slot, the native army-full warning appears and the army and resources remain unchanged. Other creatures retain their existing conversion rates and settlement.
+The first-unit threshold is a minimum. Batch conversions use total base HP. For example, 57 Walking Dead yield one Bone Dragon and 28 Walking Dead. Fifteen Power Liches yield two Bone Dragons, with only 24 HP left over.
 
 
 ![献祭按钮 / Sacrifice button](../assets/ui/erebus-sacrifice.png)
@@ -134,13 +134,13 @@ Skeletons and Skeleton Warriors convert at 60 per Bone Dragon, using the maximum
 | 项目 | 当前正式规则 |
 | --- | --- |
 | 使用位置 | 仅限冒险地图中厄瑞玻斯自己的英雄军队兵种信息窗；战斗、城镇驻军及另一名英雄的军队不能直接献祭。 |
-| 可用来源 | 墓园 1—6 级基础及升级兵种。 |
-| 禁止来源 | 骨龙、鬼龙及其他不在白名单中的生物。 |
+| 可用来源 | 两阶均可用墓园 1–6 级基础或升级兵种转骨龙。Ⅱ阶还可单队使用骨龙或幽灵龙转龙巫妖。 |
+| 禁止来源 | 暴风鸟等名单外兵种。不同兵种不能混算。 |
 | 生命值口径 | 使用兵种数据库基础生命值；不计生命戒指、生命之戒、活力之戒、血瓶、急救术或其他临时加成。 |
-| 计算公式 | 骷髅兵与骷髅勇士按60:1；其他兵种使用 `骨龙数量 = floor(单支来源部队数量 × 该兵种基础生命值 ÷ (240 × 等级倍率))`。 |
-| 等级倍率 | 来源兵种 1—6 级依次为 `2.0 / 1.8 / 1.6 / 1.4 / 1.2 / 1.0`，对应生命门槛为 `480 / 432 / 384 / 336 / 288 / 240`。基础与升级形态使用同一等级倍率。 |
-| 余数处理 | 骷髅兵和骷髅勇士每60只兑换1只骨龙，自动计算最大数量并保留余下骷髅；其他兵种维持原整队结算。 |
-| 兵槽处理 | 骨龙生成在来源兵槽。骷髅有余数时需要空余兵槽；没有空位则提示正常的部队已满且不结算。没有余数时无需空位。 |
+| 骨龙数量 | 单队总基础生命值除以对应消耗，向下取整。 |
+| 每只骨龙消耗 | 1–6 级依次为 360、432、384、336、288、240 点生命。 |
+| 余兵 | 剩余生命除以原兵种单只生命，向下取整。龙巫妖转化直接按 10 或 5 取余。 |
+| 兵槽 | 产物原位生成，余兵放进第一个空位。需要返还且没有空位时取消整笔转换。 |
 | 零结果/取消 | 计算结果为 0、来源不合格或取消确认时，部队不发生变化；达不到对应兵种的献祭门槛时按钮显示为禁用态。 |
 | 界面与结算 | 按钮、右键说明、确认弹窗和结算均正常。 |
 | 普通升级 | 厄瑞玻斯的该按钮专用于献祭，不能同时承担城镇内普通升级；需要升级时请把部队交给其他英雄。 |
@@ -158,13 +158,13 @@ Skeletons and Skeleton Warriors convert at 60 per Bone Dragon, using the maximum
 | Item | Current release behavior |
 | --- | --- |
 | Where it works | Only in Erebus's own hero-army creature window on the adventure map; it cannot be used in combat, a town garrison, or another hero's army. |
-| Eligible sources | Necropolis tier 1–6 base and upgraded creatures. |
-| Ineligible sources | Bone Dragons, Ghost Dragons, and all other non-whitelisted creatures. |
+| Eligible sources | Both tiers accept regular and upgraded Necropolis tiers 1–6. Tier II also converts a stack of Bone Dragons or Ghost Dragons into Dracoliches. |
+| Ineligible sources | Stormbirds and all unlisted creatures. Stacks cannot be pooled. |
 | HP source | Database base HP only; artifacts, First Aid, temporary bonuses, and similar effects are ignored. |
-| Formula | Skeletons and Skeleton Warriors use 60:1; other creatures use `Bone Dragons = floor(source stack count × base HP / (240 × tier multiplier))`. |
-| Tier multipliers | Source tiers 1–6 use `2.0 / 1.8 / 1.6 / 1.4 / 1.2 / 1.0`, producing HP thresholds of `480 / 432 / 384 / 336 / 288 / 240`. Base and upgraded forms share their tier multiplier. |
-| Remainder | Skeletons and Skeleton Warriors convert at 60 per Bone Dragon and retain leftover skeletons; other creatures retain their existing whole-stack settlement. |
-| Slot behavior | Bone Dragons replace the source stack. Leftover skeletons require a free slot; if none is free, conversion is rejected with the native army-full warning and no changes. Exact multiples need no extra slot. |
+| Bone Dragons | Divide total stack base HP by the tier cost and round down. |
+| Cost per Bone Dragon | Tiers 1–6 cost 360, 432, 384, 336, 288 and 240 HP respectively. |
+| Remainder | Divide unused HP by source HP and round down. Dracolich conversions use the remainder after division by 10 or 5. |
+| Slot behavior | The result occupies the original slot. Leftovers need a free slot or the entire conversion is canceled. |
 | Zero/cancel | An ineligible source, a zero result, or canceling leaves the army unchanged; a stack below its applicable threshold shows the disabled state. |
 | UI and settlement | The button, right-click help, confirmation dialog, and settlement all work normally. |
 | Normal upgrades | Erebus's one native button is dedicated to sacrifice; transfer a stack to another hero for an ordinary town upgrade. |

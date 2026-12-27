@@ -1,19 +1,16 @@
-# 史诗英雄 V1.03C / Epic Heroes V1.03C
+# 史诗英雄 V1.04 / Epic Heroes V1.04
 
-[下载完整补丁 ZIP / Download full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C.zip) · [中英文手册 PDF · 61 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Handbook.pdf) · [全局实机图解 PDF · 13 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.03c/Epic_Heroes_V1.03C_Global_Options.pdf)
+[下载完整补丁 7z / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z) · [兼容 ZIP / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip)
 
-完整包保留首发手册。上方 PDF 为实机图解新版。
+[中英文手册 PDF · 70 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf) · [全局实机图解 PDF · 22 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf)
 
-The ZIP retains the original handbook. The PDFs above include the new illustrated guide.
+在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器和中英文手册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
 
-适用于 HotA 1.8.0 中文 HD 版，已包含两个编辑器和「究极龙」随机地图模板。请保留压缩包中的目录结构。安装后，游戏主菜单显示「史诗英雄 V1.03C」。
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors and the bilingual handbook. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04.
 
-For Chinese HotA 1.8.0 HD. Includes both editors and the Ultimate Dragon random map template. Preserve the folder structure when extracting. The main menu displays Epic Heroes V1.03C after installation.
+[安装说明 / Installation](Epic_Heroes_V1.04_README.md) · [校验清单 / Manifest](Epic_Heroes_V1.04_manifest.json) · [更新说明 / Notes](../CHANGELOG/releases/Epic_Heroes_V1.04.md) · [旧版 / Older versions](../OLD/README.md)
 
-> 升级前请备份存档。旧存档中的共用方案不会自动转入个人预设，请为各英雄重新保存装备并另存新档。回退时使用原存档。
->
-> Back up your saves before upgrading. Shared sets from earlier versions do not transfer to individual heroes. Save each hero’s sets again and use a new save file. If you roll back, restore the original save.
+## SHA-256
 
-[安装说明 / Installation](Epic_Heroes_V1.03C_README.md) · [文件清单 / Manifest](Epic_Heroes_V1.03C_manifest.json) · [旧版补丁导航 / Previous versions](../OLD/README.md)
-
-**ZIP SHA-256**  `5cb706e85de2ef036f2bbe856125adb16624b73717fc099cd6906f55c9a035e6`
+- Epic_Heroes_V1.04.7z · 75.2 MiB · `c9fb0c59a7cc9ae0ca39722b35b59cdd9a1244dc909051719d68f8e8b4e60238`
+- Epic_Heroes_V1.04.zip · 91.6 MiB · `2d4eb892a36ecc90c2a580e887b81e2761c47ab303588194e1b1249c5d69e14c`
