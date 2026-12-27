@@ -1,13 +1,14 @@
 # 史诗英雄 V1.04 使用手册 / Epic Heroes V1.04 Handbook
 
-[中英文手册 PDF · 70 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf) · [全局实机图解 PDF · 22 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf)
+[中英文手册 PDF · 75 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf) · [全局实机图解 PDF · 27 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf) · [老高的DLC 手册 PDF · 8 页 / Gao’s DLC (Chinese)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf)
 
-分册沿用完整手册页码，收录第 3–15、62–70 页。第 68–70 页为「老高的DLC」。
+先看主册封面后的 A–E 页，按阵营对照未突破、Ⅰ阶和Ⅱ阶可选英雄。全局分册以同一份导读开篇，后续沿用主册页码，收录第 3–15、62–70 页。第 68–70 页为「老高的DLC」。
 
-The standalone guide keeps the page numbers of the full edition. It includes pages 3–15 and 62–70, with Gao’s DLC on pages 68–70.
+Start with pages A–E for Limit Break tiers and faction rosters. The standalone guide keeps the page numbers of the full edition. It includes pages 3–15 and 62–70, with Gao’s DLC on pages 68–70.
 
 | 页码 / Pages | 内容 / Section |
 | --- | --- |
+| A–E | 突破规则、12 个阵营的英雄池与 DLC 开关 / Limit Break, all 12 faction rosters and the DLC switch |
 | 2 | 目录 / Contents |
 | 3–4 | 全局索引、单人场景与战役入口 / Global index, scenario and campaign settings |
 | 5–15 | 前十项全局功能 / First ten options |
@@ -20,8 +21,12 @@ The standalone guide keeps the page numbers of the full edition. It includes pag
 | 65–67 | 姬嘉、厄瑞玻斯、罗德-哈特 / Kija, Erebus and Lord Haart |
 | 68–70 | 老高的DLC、英雄、兵种和宝物 / Gao’s DLC, heroes, creatures and artifacts |
 
-7z 与 ZIP 内附的完整手册和本页 70 页版本完全一致。
+7z 与 ZIP 内附的完整手册和本页 75 页版本完全一致。
 
-The full handbook in each archive matches the 70-page edition linked above.
+The full handbook in each archive matches the 75-page edition linked above.
 
 [返回首页 / Home](../README.md) · [旧版补丁与手册 / Previous versions](../OLD/README.md)
+
+两种压缩包也内附 8 页老高手册。全局分册可单独下载。
+
+Both archives include the eight-page Chinese DLC guide. Global Options is available separately.

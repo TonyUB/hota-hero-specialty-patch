@@ -1,6 +1,6 @@
 # 全局按钮说明 / Global Options
 
-[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf)
+[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf) · [老高的DLC 手册 PDF · 8 页 / Gao’s DLC (Chinese)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf)
 
 在 **HotA 1.8.0 中文 HD 版 · 史诗英雄 V1.04**，开随机图或单张场景时进入 **新游戏 → 单人场景 → 其它选项…**。战役选关时左键点难度棋子，右键仍查看难度说明。使用下方箭头调整难度。
 
@@ -71,9 +71,13 @@
 
 ## 11. 老高的DLC
 
-弥瑞尔和沃拉克分别接替麦林德和恩托斯的选将位置。关闭后恢复原将。格鲁、德肯、彼得利与突破名单去重，同时开启时突破英雄优先。莫奈尔、索尔那、费拉、凯尔特的特长分别切换为后勤学、理财术、进攻术、学习能力。薇尔的初始技能预览随开关在鹰眼术和理财术间切换。
+老高的DLC 已随《史诗英雄》V1.04 整包安装。在「其它选项…」中勾选「老高的DLC」并确认即可开启，无需另装。原有的 12 名 350 金币特长英雄在两阶突破中都留在第二页。「大背包及资源宝叠加」管理 512 格背包和叠加。资源宝只有装备后才产生收益。
 
-此开关还控制本版收录的兵种改动、四件额外组合宝物和背包资源收益。士气与幸运组合宝物仍可独立使用。姬嘉的九项持剑加成、厄瑞玻斯的龙巫妖和墓园罗德-哈特的死亡骑士升级由界限突破Ⅱ控制。完整对照见手册第 68–70 页。
+[老高的DLC 手册（PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf)
+
+弥瑞尔和沃拉克分别接替麦林德和恩托斯的选将位置。关闭后恢复原将。格鲁、德肯、彼得利与突破名单去重，同时开启时突破英雄优先。莫奈尔、索尔那、费拉、凯尔特的特长分别切换为后勤学、理财术、进攻术、学习能力。薇尔的初始技能预览随开关在鹰眼术和理财术间切换。开启后，薇尔每日获得 1 木材和 1 矿石，取代原有的 350 金币。理财术收入单独计算。
+
+此开关还控制本版收录的兵种改动和四件额外组合宝物。士气与幸运组合宝物仍可独立使用。姬嘉的九项持剑加成、厄瑞玻斯的龙巫妖和墓园罗德-哈特的死亡骑士升级由界限突破Ⅱ控制。完整对照见手册第 68–70 页。
 
 ![第二页选将 / Second page](../assets/ui/roster-104.png)
 
@@ -152,9 +156,11 @@ Show hero and town markers on the minimap. This option starts off. Travel costs 
 
 ### 11. Gao’s DLC
 
-The new heroes replace Mirlanda and Inteus in the picker. Turning the option off restores the original choices. Gelu, Dracon and Bidley appear only once. Limit Break heroes take priority. The four revised Conflux specialties are Logistics, Estates, Offense and Learning. The Bulwark preview switches between Eagle Eye and Estates with the option.
+Gao’s DLC is included. Enable it in Other Options and confirm. All 12 original gold specialists stay on page two at both Limit Break tiers. The large backpack provides 512 slots and resource artifact stacking. Only equipped resource artifacts generate income.
 
-The switch also enables the included creature changes, four additional combination artifacts and resource income from the backpack. The morale and luck combinations remain available independently. Kija’s nine sword bonuses, Erebus’s Dracolich and Lord Haart’s Death Knight upgrade require Limit Break II. See pages 68–70 of the handbook.
+The new heroes replace Mirlanda and Inteus in the picker. Turning the option off restores the original choices. Gelu, Dracon and Bidley appear only once. Limit Break heroes take priority. The four revised Conflux specialties are Logistics, Estates, Offense and Learning. The Bulwark preview switches between Eagle Eye and Estates with the option. With the DLC on, the Bulwark gold specialist provides one wood and one ore per day in place of 350 gold. Estates income is separate.
+
+The switch also enables the included creature changes and four additional combination artifacts. The morale and luck combinations remain available independently. Kija’s nine sword bonuses, Erebus’s Dracolich and Lord Haart’s Death Knight upgrade require Limit Break II. See pages 68–70 of the handbook.
 
 ### Per-hero equipment sets
 

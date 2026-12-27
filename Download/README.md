@@ -2,7 +2,7 @@
 
 [下载完整补丁 7z / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z) · [兼容 ZIP / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip)
 
-[中英文手册 PDF · 70 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf) · [全局实机图解 PDF · 22 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf)
+[中英文手册 PDF · 75 页 / Handbook](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf) · [全局实机图解 PDF · 27 页 / Global Options](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf) · [老高的DLC 手册 PDF · 8 页 / Gao’s DLC (Chinese)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf)
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器和中英文手册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
 
@@ -10,7 +10,11 @@ Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both in
 
 [安装说明 / Installation](Epic_Heroes_V1.04_README.md) · [校验清单 / Manifest](Epic_Heroes_V1.04_manifest.json) · [更新说明 / Notes](../CHANGELOG/releases/Epic_Heroes_V1.04.md) · [旧版 / Older versions](../OLD/README.md)
 
+老高的DLC 已随《史诗英雄》V1.04 整包安装。在「其它选项…」中勾选「老高的DLC」并确认即可开启，无需另装。原有的 12 名 350 金币特长英雄在两阶突破中都留在第二页。「大背包及资源宝叠加」管理 512 格背包和叠加。资源宝只有装备后才产生收益。
+
+Gao’s DLC is included. Enable it in Other Options and confirm. All 12 original gold specialists stay on page two at both Limit Break tiers. The large backpack provides 512 slots and resource artifact stacking. Only equipped resource artifacts generate income.
+
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 75.2 MiB · `c9fb0c59a7cc9ae0ca39722b35b59cdd9a1244dc909051719d68f8e8b4e60238`
-- Epic_Heroes_V1.04.zip · 91.6 MiB · `2d4eb892a36ecc90c2a580e887b81e2761c47ab303588194e1b1249c5d69e14c`
+- Epic_Heroes_V1.04.7z · 78.3 MiB · `8d5d0f057bc83b40ec825343f4d6c7c2ce2da2b4accc3d387b963b4961c5ab71`
+- Epic_Heroes_V1.04.zip · 94.7 MiB · `a86fdfbd7ca59da2f611912e72d796934b63ae65e97b9a5e50e0b2804899d41a`

@@ -11,9 +11,10 @@
 <p align="center">
   <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip">兼容 ZIP / ZIP edition</a>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf">中英文手册 / Handbook (70 页 · PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf">中英文手册 / Handbook (75 页 · PDF)</a></strong>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf">全局实机图解 / Global Options (22 页 · PDF)</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf">全局实机图解 / Global Options (27 页 · PDF)</a></strong>
+  · <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf">老高的DLC / Gao’s DLC (8 页 · PDF)</a></strong>
 </p>
 
 <p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.04.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
@@ -27,9 +28,9 @@
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器和中英文手册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
 
-在主菜单点击碧丽珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化姬嘉、厄瑞玻斯和墓园罗德-哈特。选定阵营后，在英雄列表上方翻页查找原将。
+在主菜单点击碧丽珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。手册开头的 A–E 页按阵营列出了两阶英雄池。
 
-单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 可单独开关，确认后刷新选将名单与预览。请在开局前选好阶位和全局选项，续玩时保持一致。
+单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。请在开局前选好阶位和全局选项，续玩时保持一致。
 
 ## 第一大类  原创英雄
 
@@ -631,7 +632,7 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 
 Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors and the bilingual handbook. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04.
 
-Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes.
+Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. See pages A–E for all faction rosters. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
 
 Open Other Options in a standalone scenario or random map, or left-click the difficulty piece in a campaign. The eleven options include a separate switch for **Gao’s DLC**. Confirm to refresh the roster and previews. Keep the same tier and settings when resuming a game.
 

@@ -1,24 +1,30 @@
 {
   "version": "1.04",
+  "edition": "revised",
+  "previous_zip_sha256": "2d4eb892a36ecc90c2a580e887b81e2761c47ab303588194e1b1249c5d69e14c",
   "target": "HotA 1.8.0 Chinese HD",
   "tag": "epic-heroes-v1.04",
-  "file_count": 147,
+  "file_count": 148,
   "assets": {
     "Epic_Heroes_V1.04.7z": {
-      "bytes": 78885057,
-      "sha256": "c9fb0c59a7cc9ae0ca39722b35b59cdd9a1244dc909051719d68f8e8b4e60238"
+      "bytes": 82102852,
+      "sha256": "8d5d0f057bc83b40ec825343f4d6c7c2ce2da2b4accc3d387b963b4961c5ab71"
     },
     "Epic_Heroes_V1.04.zip": {
-      "bytes": 95998778,
-      "sha256": "2d4eb892a36ecc90c2a580e887b81e2761c47ab303588194e1b1249c5d69e14c"
+      "bytes": 99275834,
+      "sha256": "a86fdfbd7ca59da2f611912e72d796934b63ae65e97b9a5e50e0b2804899d41a"
     },
     "Epic_Heroes_V1.04_Handbook.pdf": {
-      "bytes": 8338243,
-      "sha256": "f048acc3fa2c4af370cdb76cd5b1f513df75b15e701d186d8b10f01afc72df09"
+      "bytes": 8859208,
+      "sha256": "98eb4a8a038324daba0de3a1f73adce4daaf1223cd917345039879b4f851ea54"
     },
     "Epic_Heroes_V1.04_Global_Options.pdf": {
-      "bytes": 5105405,
-      "sha256": "a871d2e3d7397c85be5eb8b45236e60a4c98eca00a3ef7ad6afde961aed71b26"
+      "bytes": 5627382,
+      "sha256": "9aef8a787332f561e50e85dadf0aeb34715e06de1389b4688a94bae94f3f7fff"
+    },
+    "Epic_Heroes_V1.04_Gao_DLC.pdf": {
+      "bytes": 3234712,
+      "sha256": "b7aafdedd4ff032821fde0cdb0fb89ed717dad91530ec89fcf3cec394d134837"
     }
   },
   "files": [
@@ -589,8 +595,8 @@
     },
     {
       "path": "README.txt",
-      "bytes": 4963,
-      "sha256": "02cda43aacd2dffd3758e30ad6831e5f30094c869b8adaa472f995adcf9e6fbc"
+      "bytes": 5850,
+      "sha256": "11e4e02a4576e80cb51da6b75f85fe2e3359f9bb00b3a00e2cd14482bbb160ed"
     },
     {
       "path": "_HD3_Data/Common/Fix.Cosmetic/Files.ini",
@@ -634,8 +640,8 @@
     },
     {
       "path": "_HD3_Data/Compability/#hota15/GU44.DEF",
-      "bytes": 1786477,
-      "sha256": "38569d3578fe53978a55fc82780eae83945f40e606541dabb153431bd5543190"
+      "bytes": 1794278,
+      "sha256": "72dd1cbdab0456e399c829f07729d4f63bf9e042c0b8faf5a3110095afedf162"
     },
     {
       "path": "_HD3_Data/Compability/#hota15/Pack.ini",
@@ -649,8 +655,8 @@
     },
     {
       "path": "_HD3_Data/Compability/#hota15/UN44.DEF",
-      "bytes": 1786477,
-      "sha256": "ff0b63c766e0e8f4ca53e6da96c28ec24c811fb93525d1245060591333791720"
+      "bytes": 1794278,
+      "sha256": "43b51f8997f59da47a67b88a77efb0ba8711cab098ba4595946c7cee715a759f"
     },
     {
       "path": "_HD3_Data/Packs/H3中文-基础资源/HCTRAITS.TXT",
@@ -690,7 +696,7 @@
     {
       "path": "h3hota HD.exe",
       "bytes": 12472320,
-      "sha256": "f6e3022424f3b70b8e98a2198dc69ecdb9e06ec37f63f4d9a9dec098bf111cab"
+      "sha256": "2c431903da8287b601cf78377f0c2549682821572d1d9f3276e64addc84a6f7c"
     },
     {
       "path": "h3hota.exe",
@@ -754,8 +760,13 @@
     },
     {
       "path": "史诗英雄V1.04_使用手册.pdf",
-      "bytes": 8338243,
-      "sha256": "f048acc3fa2c4af370cdb76cd5b1f513df75b15e701d186d8b10f01afc72df09"
+      "bytes": 8859208,
+      "sha256": "98eb4a8a038324daba0de3a1f73adce4daaf1223cd917345039879b4f851ea54"
+    },
+    {
+      "path": "老高的DLC_V1.04_使用手册.pdf",
+      "bytes": 3234712,
+      "sha256": "b7aafdedd4ff032821fde0cdb0fb89ed717dad91530ec89fcf3cec394d134837"
     }
   ]
 }
