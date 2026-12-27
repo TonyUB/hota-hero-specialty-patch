@@ -199,6 +199,8 @@
 
 新增两种兵种、原生三选数量升级、射击与飞行机制、完整像素动画和界面实时刷新。
 
+**创作难度：** 4.5 星
+
 #### 人马统领使用说明
 
 - 从瓦伦麾下半人马的兵种信息窗点击原升级按钮，选择兵种和升级数量。首领、斥候、射手可以相互转换；首领与斥候互转免费，转为射手每只补10金币，射手转回首领或斥候免费且不退差价。高级人马不能转回基础半人马。
@@ -230,6 +232,8 @@
 #### 创作方向
 
 英雄限定钻地移动、分级反击机制、大小九头破土动画，以及头像与兵种说明整合。
+
+**创作难度：** 4.5 星
 
 #### 九头之主使用说明
 
@@ -799,6 +803,8 @@ On the fighter’s turn, open her book with the gold fingertip button. Left-clic
 
 Two new creatures, native three-choice quantity upgrades, shooting and flight, complete pixel animations, and live interface updates.
 
+**Design difficulty:** 4.5 stars
+
 #### Centaur Command Guide
 
 - Click the normal upgrade button in a base Centaur stack’s information window under Valen, then choose the unit and quantity. Captains, Scouts, and Archers can convert between each other. Captain–Scout conversion is free; converting to Archers costs 10 gold per creature. Archers convert to Captains or Scouts for free, without a refund. Advanced centaurs cannot convert back to base Centaurs.
@@ -830,6 +836,8 @@ Two new creatures, native three-choice quantity upgrades, shooting and flight, c
 #### Creative Direction
 
 Hero-scoped burrowing, separate retaliation rules for both Hydra types, custom dirt effects, portraits, and creature descriptions.
+
+**Design difficulty:** 4.5 stars
 
 #### Lord of Hydras Guide
 
