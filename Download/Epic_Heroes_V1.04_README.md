@@ -1,10 +1,16 @@
 # 史诗英雄 V1.04
 
-《英雄无敌Ⅲ：深渊号角》1.8.0 汉化 HD 版　2026-12-27
+《英雄无敌Ⅲ：深渊号角》1.8.0 汉化 HD 版　2026-12-28
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=d2e1aaf01341) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=58ba08058ad3)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=1f6716ec6e75) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=133cf27670d6)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
+
+## 12 月 28 日修正
+
+- **埃尔芙**　女王本人攻击时，敌人无法反击。征召时，守城英雄若还有其他兵种，仙灵和妖精可全部征走。若守城英雄只带仙灵或妖精，则共留一只。
+- **瓦伦**　Ⅰ阶和Ⅱ阶均可在半人马的兵种窗口升级为首领、射手或斥候，三种进阶兵种可互相转换。
+- **墓园罗德哈特**　Ⅱ阶升级出的死亡骑士获得攻击、防御、杀伤各 +10。游戏内特长说明已同步更新。
 
 ## 界限突破与选将
 
@@ -24,13 +30,13 @@
 
 3. 启动 h3hota HD.exe，确认主菜单显示「史诗英雄 V1.04」。本补丁不含完整游戏。
 
-如果已安装上一版 1.04，关闭游戏后只需从整包中提取 `HD_HOTA.dll`，覆盖游戏目录中的同名文件。保留了突破阶位的 1.04 存档可直接继续。更早版本建议另开地图。
+已安装 1.04 酒馆点将修正版的玩家，关闭游戏和编辑器后，只需从整包提取 `h3hota HD.exe`、`HotA.dat` 和 `centaur_probe.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
 4. 本版新存档会记录建图时的突破阶位、老高的DLC和其他全局选项。之后改变主菜单或开局设置，不会改写该存档。老存档没有完整选项记录，请保留原件。
 
 ## 二阶英雄
 
-埃尔芙亲自参战，可在本队七格间移动。点仙灵兵种面板的升级按钮即可免费升为妖精。在女王兵种面板点征召图标，选己方元素城，确认后按兵种分别并入最前一队。驻守英雄拥有仙灵或妖精时，至少为其保留一只。
+埃尔芙亲自参战，可在本队七格间移动。点仙灵兵种面板的升级按钮即可免费升为妖精。在女王兵种面板点征召图标，选己方元素城，确认后按兵种分别并入最前一队。
 
 女王的三种专属魔法每场战斗共用三次。号令依次施放高级加速、祝福、嗜血和幸运。恩典只复活己方阵亡的仙灵与妖精。庇护为己方各队提供两层免伤。战后次数重置，下一场女王以满生命出战。
 
@@ -62,5 +68,5 @@ https://freesound.org/people/mvVoiceActing/sounds/347342/
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `d2e1aaf0134154bd8e51894d21cd953fe434257f29ed839e0512d3d039d5b787`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `1f6716ec6e75c1e23fd971ca6d4d4e1420c6356db156e61a19314cc81cc57af7`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `133cf27670d65bf16343b5f7163681186b5b9f3b8cde327f25ba2894fa54190b`

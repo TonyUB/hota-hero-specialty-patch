@@ -1,12 +1,18 @@
 # 史诗英雄 V1.04
 
-HotA 1.8.0 汉化 HD 版 · 2026-12-27 同版更新
+HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=d2e1aaf01341) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=58ba08058ad3)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=1f6716ec6e75) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=133cf27670d6)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
 全局选项图解见主手册第 5–12 页。《老高的DLC》分册随完整补丁提供，解压后与主手册放在同一目录即可。
+
+## 12 月 28 日修正
+
+- **埃尔芙**　女王本人攻击时，敌人无法反击。征召时，守城英雄若还有其他兵种，仙灵和妖精可全部征走。若守城英雄只带仙灵或妖精，则共留一只。
+- **瓦伦**　Ⅰ阶和Ⅱ阶均可在半人马的兵种窗口升级为首领、射手或斥候，三种进阶兵种可互相转换。
+- **墓园罗德哈特**　Ⅱ阶升级出的死亡骑士获得攻击、防御、杀伤各 +10。游戏内特长说明已同步更新。
 
 ## 界限突破与选将
 
@@ -20,7 +26,7 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-27 同版更新
 
 ## 埃尔芙与二阶能力
 
-- 埃尔芙以元素城六级兵的身份参战，能在本队七格内调整位置。她可从己方元素城免费征召仙灵和妖精，也能将仙灵免费升级为妖精。为持有仙灵或妖精的守城英雄至少留一只。
+- 埃尔芙以元素城六级兵的身份参战，能在本队七格内调整位置。她可从己方元素城免费征召仙灵和妖精，也能将仙灵免费升级为妖精。
 - 女王的三种专属魔法每场合计可用三次。号令依次施放高级攻击加速、祝福、嗜血奇术和幸运之神。恩典只复活己方阵亡的仙灵和妖精。庇护为女王和每队友军各挡两次伤害。下一战女王满生命，施法次数恢复。
 - 姬嘉Ⅰ阶持剑仅获得学习能力和智慧术加成，Ⅱ阶开放全部九项。墓园罗德哈特Ⅱ阶可升级死亡骑士。
 - 厄瑞玻斯的「破灭重塑」支持左键查看献祭表。Ⅰ、Ⅱ阶都会把整只余兵放进第一个空位。有余兵且满队时不扣兵，整除时可直接转换。暴风鸟不能转骨龙。Ⅱ阶每 5 只骨龙或 3 只幽灵龙可换 1 只龙巫妖。开启老高的DLC后，消耗改为 10 只骨龙或 5 只幽灵龙。
@@ -29,13 +35,19 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-27 同版更新
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
-如果已安装上一版 1.04，关闭游戏后只需从整包中提取 `HD_HOTA.dll`，覆盖游戏目录中的同名文件。保留了突破阶位的 1.04 存档可直接继续。更早版本建议另开地图。
+已安装 1.04 酒馆点将修正版的玩家，关闭游戏和编辑器后，只需从整包提取 `h3hota HD.exe`、`HotA.dat` 和 `centaur_probe.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
 单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
 开启老高的DLC时，冲突数值按该选项执行。旧档可能没有完整的选项记录，请保留原件。
 
 ## Epic Heroes V1.04
+
+**December 28 update**
+
+- Enemies cannot retaliate against the Elf Queen herself. Her call to arms leaves one Pixie or Sprite with a garrison hero only if taking them all would leave the hero without troops.
+- At both tiers, Valen can upgrade Centaurs to Chiefs, Archers or Scouts and switch between the three advanced forms.
+- At Tier II, the Necropolis Lord Haart grants Death Knights +10 Attack, +10 Defense and +10 damage.
 
 **Tavern fix.** Invite Hero now includes the eight original heroes at Tier I and all twelve at Tier II, subject to availability. If the other tavern slot already has a hero of the same class, select that slot and try again.
 
@@ -45,11 +57,11 @@ Click the orb to cycle through **Off → Limit Break I → Limit Break II → Of
 
 Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook.
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you have the preceding 1.04 build, close the game and replace only `HD_HOTA.dll` from this archive. You can continue a 1.04 save that recorded the tier. For earlier versions, start a new map. New saves retain the tier and options chosen when the map was created.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you already installed the 1.04 tavern fix, close the game and editors and replace only `h3hota HD.exe`, `HotA.dat` and `centaur_probe.dll` in your game folder. For older builds, install the full archive. New saves retain the tier and options chosen when the map was created.
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `d2e1aaf0134154bd8e51894d21cd953fe434257f29ed839e0512d3d039d5b787`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `1f6716ec6e75c1e23fd971ca6d4d4e1420c6356db156e61a19314cc81cc57af7`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `133cf27670d65bf16343b5f7163681186b5b9f3b8cde327f25ba2894fa54190b`
 
-[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=eefca5fd79ff) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=dd4d1007fe74) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=5bf4960633cf) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
+[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=ecda424826a3) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=549a76acb3cd) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=634515cea562) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)

@@ -1,6 +1,6 @@
 # 史诗英雄 V1.04 / Epic Heroes V1.04
 
-[下载完整补丁 7z / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=d2e1aaf01341) · [兼容 ZIP / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=58ba08058ad3)
+[下载完整补丁 7z / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=1f6716ec6e75) · [兼容 ZIP / Full patch](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=133cf27670d6)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
@@ -8,9 +8,9 @@
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
-如果已安装上一版 1.04，关闭游戏后只需从整包中提取 `HD_HOTA.dll`，覆盖游戏目录中的同名文件。保留了突破阶位的 1.04 存档可直接继续。更早版本建议另开地图。
+已安装 1.04 酒馆点将修正版的玩家，关闭游戏和编辑器后，只需从整包提取 `h3hota HD.exe`、`HotA.dat` 和 `centaur_probe.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you have the preceding 1.04 build, close the game and replace only `HD_HOTA.dll` from this archive. You can continue a 1.04 save that recorded the tier. For earlier versions, start a new map.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you already installed the 1.04 tavern fix, close the game and editors and replace only `h3hota HD.exe`, `HotA.dat` and `centaur_probe.dll` in your game folder. For older builds, install the full archive.
 
 [安装说明 / Installation](Epic_Heroes_V1.04_README.md) · [校验清单 / Manifest](Epic_Heroes_V1.04_manifest.json) · [更新说明 / Notes](../CHANGELOG/releases/Epic_Heroes_V1.04.md) · [旧版 / Older versions](../OLD/README.md)
 
@@ -20,5 +20,5 @@ Gao’s DLC is included. Enable it in Other Options and confirm. All 12 original
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `d2e1aaf0134154bd8e51894d21cd953fe434257f29ed839e0512d3d039d5b787`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `1f6716ec6e75c1e23fd971ca6d4d4e1420c6356db156e61a19314cc81cc57af7`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `133cf27670d65bf16343b5f7163681186b5b9f3b8cde327f25ba2894fa54190b`
