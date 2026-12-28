@@ -2,11 +2,13 @@
 
 《英雄无敌Ⅲ：深渊号角》1.8.0 汉化 HD 版　2026-12-27
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=952c29cc5d9c) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=43be3bd9302e)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=d2e1aaf01341) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=58ba08058ad3)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
 ## 界限突破与选将
+
+**酒馆点将修复**　修复了开启界限突破后，酒馆「邀请英雄」列表漏掉原创英雄的问题。Ⅰ阶可邀请 8 名原创英雄，Ⅱ阶可邀请全部 12 名。若另一栏已有同职业英雄，可切换到那一栏再点将。已被雇用、其他酒馆占用或仍在监狱中的英雄不会重复出现。
 
 点击主菜单宝珠，依次切换未突破、界限突破Ⅰ、界限突破Ⅱ，再点一次回到未突破。
 
@@ -20,7 +22,9 @@
 
 2. 将本整包解压至 h3hota HD.exe 所在目录，保留目录结构，合并同名文件夹并覆盖。无需叠加安装旧版或老高的DLC。
 
-3. 启动 h3hota HD.exe，确认主菜单显示「史诗英雄 V1.04」。请用新版另开地图并另存进度，原来的游戏副本用于继续旧档。本补丁不含完整游戏。
+3. 启动 h3hota HD.exe，确认主菜单显示「史诗英雄 V1.04」。本补丁不含完整游戏。
+
+如果已安装上一版 1.04，关闭游戏后只需从整包中提取 `HD_HOTA.dll`，覆盖游戏目录中的同名文件。保留了突破阶位的 1.04 存档可直接继续。更早版本建议另开地图。
 
 4. 本版新存档会记录建图时的突破阶位、老高的DLC和其他全局选项。之后改变主菜单或开局设置，不会改写该存档。老存档没有完整选项记录，请保留原件。
 
@@ -58,5 +62,5 @@ https://freesound.org/people/mvVoiceActing/sounds/347342/
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `952c29cc5d9c17b55c92b0b9c05a4549ddc6955348284a9f018338ea3ca53173`
-- Epic_Heroes_V1.04.zip · 103.3 MiB · `43be3bd9302e0103c258df5bc44235a0e21bd79332baf43c4632e298f4f684b5`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `d2e1aaf0134154bd8e51894d21cd953fe434257f29ed839e0512d3d039d5b787`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07`

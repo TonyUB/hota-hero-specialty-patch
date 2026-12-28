@@ -2,13 +2,15 @@
 
 HotA 1.8.0 汉化 HD 版 · 2026-12-27 同版更新
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=952c29cc5d9c) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=43be3bd9302e)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=d2e1aaf01341) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=58ba08058ad3)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
 全局选项图解见主手册第 5–12 页。《老高的DLC》分册随完整补丁提供，解压后与主手册放在同一目录即可。
 
 ## 界限突破与选将
+
+**酒馆点将修复**　修复了开启界限突破后，酒馆「邀请英雄」列表漏掉原创英雄的问题。Ⅰ阶可邀请 8 名原创英雄，Ⅱ阶可邀请全部 12 名。若另一栏已有同职业英雄，可切换到那一栏再点将。已被雇用、其他酒馆占用或仍在监狱中的英雄不会重复出现。
 
 在主菜单点击宝珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。主手册第 3 页可按姓名跳转至 21 位英雄的介绍。
 
@@ -25,7 +27,9 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-27 同版更新
 
 ## 安装与存档
 
-在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
+在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
+
+如果已安装上一版 1.04，关闭游戏后只需从整包中提取 `HD_HOTA.dll`，覆盖游戏目录中的同名文件。保留了突破阶位的 1.04 存档可直接继续。更早版本建议另开地图。
 
 单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
@@ -33,17 +37,19 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-27 同版更新
 
 ## Epic Heroes V1.04
 
+**Tavern fix.** Invite Hero now includes the eight original heroes at Tier I and all twelve at Tier II, subject to availability. If the other tavern slot already has a hero of the same class, select that slot and try again.
+
 The Elf Queen joins the battle at Tier II, commands three spells with a shared limit of three casts per battle, and recruits Pixies and Sprites from friendly Conflux towns. Grace brings back fallen Pixies and Sprites only.
 
 Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and eight returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
 
 Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook.
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04. New saves retain the tier and options chosen when the map was created.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you have the preceding 1.04 build, close the game and replace only `HD_HOTA.dll` from this archive. You can continue a 1.04 save that recorded the tier. For earlier versions, start a new map. New saves retain the tier and options chosen when the map was created.
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `952c29cc5d9c17b55c92b0b9c05a4549ddc6955348284a9f018338ea3ca53173`
-- Epic_Heroes_V1.04.zip · 103.3 MiB · `43be3bd9302e0103c258df5bc44235a0e21bd79332baf43c4632e298f4f684b5`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `d2e1aaf0134154bd8e51894d21cd953fe434257f29ed839e0512d3d039d5b787`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07`
 
-[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=31f8bb819444) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=3d7075a26155) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=381f0c0e6cfb) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
+[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=eefca5fd79ff) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=dd4d1007fe74) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=5bf4960633cf) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)

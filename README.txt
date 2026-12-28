@@ -2,10 +2,10 @@
 HotA 1.8.0 汉化 HD 版
 
 完整补丁（7z）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=952c29cc5d9c
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=d2e1aaf01341
 
 完整补丁（ZIP）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=43be3bd9302e
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=58ba08058ad3
 
 中文主手册（41 页 · PDF）
 https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1
@@ -16,5 +16,5 @@ https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroe
 https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md
 
 SHA-256
-- Epic_Heroes_V1.04.7z · 83.2 MiB · 952c29cc5d9c17b55c92b0b9c05a4549ddc6955348284a9f018338ea3ca53173
-- Epic_Heroes_V1.04.zip · 103.3 MiB · 43be3bd9302e0103c258df5bc44235a0e21bd79332baf43c4632e298f4f684b5
+- Epic_Heroes_V1.04.7z · 83.2 MiB · d2e1aaf0134154bd8e51894d21cd953fe434257f29ed839e0512d3d039d5b787
+- Epic_Heroes_V1.04.zip · 103.4 MiB · 58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07

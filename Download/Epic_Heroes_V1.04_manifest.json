@@ -1,18 +1,18 @@
 {
   "version": "1.04",
   "edition": "2026-12-27",
-  "previous_zip_sha256": "ce1d19e203f944eaaa80227e190ed94961b1c03509aea9c672aa8681ec5ac902",
+  "previous_zip_sha256": "43be3bd9302e0103c258df5bc44235a0e21bd79332baf43c4632e298f4f684b5",
   "target": "HotA 1.8.0 Chinese HD",
   "tag": "epic-heroes-v1.04",
   "file_count": 152,
   "assets": {
     "Epic_Heroes_V1.04.7z": {
-      "bytes": 87216445,
-      "sha256": "952c29cc5d9c17b55c92b0b9c05a4549ddc6955348284a9f018338ea3ca53173"
+      "bytes": 87216643,
+      "sha256": "d2e1aaf0134154bd8e51894d21cd953fe434257f29ed839e0512d3d039d5b787"
     },
     "Epic_Heroes_V1.04.zip": {
-      "bytes": 108341317,
-      "sha256": "43be3bd9302e0103c258df5bc44235a0e21bd79332baf43c4632e298f4f684b5"
+      "bytes": 108379338,
+      "sha256": "58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07"
     },
     "Epic_Heroes_V1.04_Handbook.pdf": {
       "bytes": 4696586,
@@ -592,8 +592,8 @@
     },
     {
       "path": "HD_HOTA.dll",
-      "bytes": 2954752,
-      "sha256": "2625ddc79850441fa0a571e3c75ef358685dc70b7c7c6d498ee1e0907b055650"
+      "bytes": 2955264,
+      "sha256": "f80c7604b43a9ee98efc38407dfaf7851159bf96528e3e09265c7f61a79f3db9"
     },
     {
       "path": "heroscroll.dll",
