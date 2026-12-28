@@ -9,7 +9,7 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=007eea40e80a">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=abbd3623f123">兼容 ZIP / ZIP edition</a>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f0ad5efe3f71">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=c891b6ab0657">兼容 ZIP / ZIP edition</a>
   &nbsp; · &nbsp;
   <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1">中文主手册（41 页 · PDF）</a></strong>
 </p>
@@ -25,7 +25,7 @@
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
-如果已经安装了含埃尔芙、瓦伦和墓园罗德哈特三项修正的 1.04，可关闭游戏和编辑器，从整包提取 `h3hota HD.exe`、`aztown.dll`、`wzmarks.dll`、`wzstate.dll` 和 `wzthird.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
+如果已安装支持女王连续征召的上一版 1.04，关闭游戏和编辑器后，只需从整包中提取 `h3hota HD.exe` 和 `HD_HOTA.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
 在主菜单点击宝珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。主手册第 3 页可按姓名跳转至 21 位英雄的介绍。
 
@@ -633,7 +633,7 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you have the 1.04 build with the Elf Queen, Valen and Lord Haart fixes, close the game and editors and replace `h3hota HD.exe`, `aztown.dll`, `wzmarks.dll`, `wzstate.dll` and `wzthird.dll` in your game folder. For older builds, install the full archive.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you installed the previous 1.04 build that keeps the Queen’s recruitment window open, close the game and editors, then extract just `h3hota HD.exe` and `HD_HOTA.dll` from the archive into the game folder and replace the existing files. For older builds, install the full archive.
 
 Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and eight returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
 

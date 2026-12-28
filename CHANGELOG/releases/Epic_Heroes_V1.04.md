@@ -2,7 +2,7 @@
 
 HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=007eea40e80a) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=abbd3623f123)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f0ad5efe3f71) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=c891b6ab0657)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
@@ -10,6 +10,9 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
 ## 12 月 28 日修正
 
+- **法师之戒**　开启老高的 DLC 后，查看魔法项圈、魔法戒或魔法披风时，会列出整套组件。绿色表示已经持有，红色表示尚缺。
+- **敌军移动范围**　在战斗选项中开启「移动阴影」后，将鼠标停在敌方部队所在的六角格上，即可查看它的移动范围。移开鼠标后恢复己方范围。
+- **女王的庇护**　施法时预先加载两种护盾图标，减少连续受击和敌方群体施法时的重复计算。每队仍可抵挡两次伤害。
 - **女王的征召**　征召后列表保持开启并刷新数量，可以接着选择下一座城。点击取消或按 Esc 退出。关闭窗口会保留已征召的部队。
 - **官图选将**　开启界限突破或老高的 DLC 后，仍遵守地图的英雄限制，监狱囚犯和地图为其他玩家保留的英雄不会被额外解锁。
 - **战斗与存档**　减少战斗中重复的状态检查、绘制和过夜存档写入，修正 HD 战前存档未保留开局选项的问题。
@@ -38,7 +41,7 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
-如果已经安装了含埃尔芙、瓦伦和墓园罗德哈特三项修正的 1.04，可关闭游戏和编辑器，从整包提取 `h3hota HD.exe`、`aztown.dll`、`wzmarks.dll`、`wzstate.dll` 和 `wzthird.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
+如果已安装支持女王连续征召的上一版 1.04，关闭游戏和编辑器后，只需从整包中提取 `h3hota HD.exe` 和 `HD_HOTA.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
 单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
@@ -48,6 +51,9 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
 **December 28 update**
 
+- With Gao’s DLC enabled, each piece of the Ring of the Magi lists all three components. Green marks pieces you own and red marks missing pieces.
+- With Movement Shadow enabled, hover over an enemy stack’s hex to see its movement range. Move the pointer away to restore your own range.
+- The Queen’s protection spell now preloads both shield icons and reduces repeated checks when several stacks take damage. Each stack still blocks two hits.
 - The Queen’s recruitment window stays open after each transfer and updates the available count. Choose another town or press Esc to close the window. Recruited units stay in the army.
 - Limit Break and Gao’s DLC now respect scenario restrictions on prisoners and heroes reserved for other players.
 - This build reduces repeated battle checks, status drawing and save writes. New HD pre-battle saves retain the map’s starting options.
@@ -63,11 +69,11 @@ Click the orb to cycle through **Off → Limit Break I → Limit Break II → Of
 
 Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook.
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you have the 1.04 build with the Elf Queen, Valen and Lord Haart fixes, close the game and editors and replace `h3hota HD.exe`, `aztown.dll`, `wzmarks.dll`, `wzstate.dll` and `wzthird.dll` in your game folder. For older builds, install the full archive. New saves retain the tier and options chosen when the map was created.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you installed the previous 1.04 build that keeps the Queen’s recruitment window open, close the game and editors, then extract just `h3hota HD.exe` and `HD_HOTA.dll` from the archive into the game folder and replace the existing files. For older builds, install the full archive. New saves retain the tier and options chosen when the map was created.
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `007eea40e80a6b0aef24b216262156b09ee325a73d9ffe7cabb968f0d58bf73d`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `abbd3623f123f4e60566e75f6362d643b26a7f020c3444d05fc17b1131d5a893`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `f0ad5efe3f71dc8d7be2a7ecbb7774e8f4473ef177d0540ed212a9ef87256564`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `c891b6ab06573ec2ef48d856c7b8fbefeac2bb65d710740cf239de764327418b`
 
-[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=960024c9c173) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=6fb82f4bb2a9) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=a999263ff863) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
+[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=44b79cd31255) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=b62744b07ece) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=ee15b529b0be) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)

@@ -2,12 +2,15 @@
 
 《英雄无敌Ⅲ：深渊号角》1.8.0 汉化 HD 版　2026-12-28
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=007eea40e80a) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=abbd3623f123)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f0ad5efe3f71) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=c891b6ab0657)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
 ## 12 月 28 日修正
 
+- **法师之戒**　开启老高的 DLC 后，查看魔法项圈、魔法戒或魔法披风时，会列出整套组件。绿色表示已经持有，红色表示尚缺。
+- **敌军移动范围**　在战斗选项中开启「移动阴影」后，将鼠标停在敌方部队所在的六角格上，即可查看它的移动范围。移开鼠标后恢复己方范围。
+- **女王的庇护**　施法时预先加载两种护盾图标，减少连续受击和敌方群体施法时的重复计算。每队仍可抵挡两次伤害。
 - **女王的征召**　征召后列表保持开启并刷新数量，可以接着选择下一座城。点击取消或按 Esc 退出。关闭窗口会保留已征召的部队。
 - **官图选将**　开启界限突破或老高的 DLC 后，仍遵守地图的英雄限制，监狱囚犯和地图为其他玩家保留的英雄不会被额外解锁。
 - **战斗与存档**　减少战斗中重复的状态检查、绘制和过夜存档写入，修正 HD 战前存档未保留开局选项的问题。
@@ -33,7 +36,7 @@
 
 3. 启动 h3hota HD.exe，确认主菜单显示「史诗英雄 V1.04」。本补丁不含完整游戏。
 
-如果已经安装了含埃尔芙、瓦伦和墓园罗德哈特三项修正的 1.04，可关闭游戏和编辑器，从整包提取 `h3hota HD.exe`、`aztown.dll`、`wzmarks.dll`、`wzstate.dll` 和 `wzthird.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
+如果已安装支持女王连续征召的上一版 1.04，关闭游戏和编辑器后，只需从整包中提取 `h3hota HD.exe` 和 `HD_HOTA.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
 4. 本版新存档会记录建图时的突破阶位、老高的DLC和其他全局选项。之后改变主菜单或开局设置，不会改写该存档。老存档没有完整选项记录，请保留原件。
 
@@ -71,5 +74,5 @@ https://freesound.org/people/mvVoiceActing/sounds/347342/
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `007eea40e80a6b0aef24b216262156b09ee325a73d9ffe7cabb968f0d58bf73d`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `abbd3623f123f4e60566e75f6362d643b26a7f020c3444d05fc17b1131d5a893`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `f0ad5efe3f71dc8d7be2a7ecbb7774e8f4473ef177d0540ed212a9ef87256564`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `c891b6ab06573ec2ef48d856c7b8fbefeac2bb65d710740cf239de764327418b`
