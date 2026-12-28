@@ -9,28 +9,27 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=ff89f517b62c">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=ce1d19e203f9">兼容 ZIP / ZIP edition</a>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=952c29cc5d9c">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=43be3bd9302e">兼容 ZIP / ZIP edition</a>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6">新版中文手册（60 页 · PDF）</a></strong>
-  &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf?v=4ccdaba01836">全局选项图解（29 页 · PDF）</a></strong>
-  · <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e">老高的DLC（8 页 · PDF）</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1">中文主手册（41 页 · PDF）</a></strong>
 </p>
 
 <p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.04.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
 
-<p align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></a></p>
+<p align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></a></p>
 
-<p align="center"><sub>展开下方的中文或英文栏目查看英雄资料。<br>Expand either language section below to browse the hero profiles.</sub></p>
+<p align="center"><sub>全局选项见主手册第 5–12 页。《老高的DLC》分册随完整补丁提供。<br>See pages 5–12 for global options. The DLC guide is included in both archives.</sub></p>
 
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器和新版中文手册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
+在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。请保留旧版与存档，在 V1.04 新开地图。
 
-在主菜单点击碧丽珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。手册开篇按阵营列出英雄池。
+在主菜单点击宝珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。主手册第 3 页可按姓名跳转至 21 位英雄的介绍。
 
-**橙焰** 标出Ⅰ阶原创英雄和六位加强的原版英雄。**蓝焰** 标出Ⅱ阶新增或再次加强的英雄。其余橙焰保留，仅解除选将限制的英雄不带火焰。
+**橙焰** 标出Ⅰ阶原创英雄和八位加强的原版英雄。**蓝焰** 标出Ⅱ阶新增或再次加强的英雄。其余橙焰保留，仅解除选将限制的英雄不带火焰。
+
+Ⅰ阶新增两位原版加强英雄，分别是壁垒的艾丽斯和港口的安娜贝尔，均收录自 LB 的十八英雄整合包。详见中文主手册第 38、39 页。
 
 单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
@@ -632,9 +631,9 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors and the updated Chinese handbook. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. Keep your old installation for existing saves and start a new map in V1.04.
 
-Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and six returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
+Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and eight returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
 
 Open Other Options in a standalone scenario or random map, or left-click the difficulty piece in a campaign. The eleven options include a separate switch for **Gao’s DLC**. Confirm to refresh the roster and previews. New saves retain the tier and options chosen when the map was created.
 

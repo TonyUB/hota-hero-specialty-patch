@@ -1,6 +1,6 @@
 # 全局按钮说明 / Global Options
 
-[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [全局实机图解 / Illustrated guide (PDF)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf?v=4ccdaba01836) · [老高的DLC 手册 PDF / Gao’s DLC (Chinese)](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e)
+[返回首页 / Back to the project page](../README.md) · [English](#global-options) · [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
 在 **HotA 1.8.0 中文 HD 版 · 史诗英雄 V1.04**，开随机图或单张场景时进入 **新游戏 → 单人场景 → 其它选项…**。战役选关时左键点难度棋子，右键仍查看难度说明。使用下方箭头调整难度。
 
@@ -73,7 +73,7 @@
 
 老高的DLC 已随《史诗英雄》V1.04 整包安装。在「其它选项…」中勾选「老高的DLC」并确认即可开启，无需另装。原有的 12 名 350 金币特长英雄在两阶突破中都留在第二页。「大背包及资源宝叠加」管理 512 格背包和叠加。资源宝只有装备后才产生收益。
 
-[老高的DLC 手册（PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e)
+《老高的DLC》分册随完整补丁提供，解压后即可查阅。
 
 弥瑞尔和沃拉克分别接替麦林德和恩托斯的选将位置。关闭后恢复原将。格鲁、德肯、彼得利与突破名单去重，重复将领只显示一次。莫奈尔、索尔那、费拉、凯尔特的特长分别切换为后勤学、理财术、进攻术、学习能力。薇尔的初始技能预览随开关在鹰眼术和理财术间切换。开启后，薇尔每日获得 1 木材和 1 矿石，取代原有的 350 金币。理财术收入单独计算。
 
@@ -87,7 +87,7 @@
 
 升级前请备份存档。旧存档中的共用方案不会自动转入个人预设，请为各英雄重新保存装备并另存新档。回退时使用原存档。
 
-[查看新版中文手册与实机示例](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6)
+[查看新版中文手册与实机示例](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
 ## Global Options
 
@@ -168,4 +168,4 @@ On a hero’s screen, hold Left Ctrl and press 1–9 on the number row to store 
 
 Back up your saves before upgrading. Shared sets from earlier versions do not transfer to individual heroes. Save each hero’s sets again and use a new save file. If you roll back, restore the original save.
 
-[See the updated illustrated handbook in Chinese](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6)
+[See the updated illustrated handbook in Chinese](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)

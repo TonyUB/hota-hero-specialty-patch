@@ -1,14 +1,18 @@
 # 史诗英雄 V1.04 使用手册
 
-[新版中文手册（60 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6) · [全局选项图解（29 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf?v=4ccdaba01836) · [老高的DLC（8 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e)
+[中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1) · [下载完整补丁](../Download/README.md)
 
-主册第 1–2 页介绍主菜单的碧丽珠与选将火焰。第 3–6 页按阵营列出英雄，第 7 页可点击头像或章节跳转。
+主手册收录 12 位原创英雄和 9 位原版加强英雄。点击封面的导航按钮、第 2 页的彩色姓名或第 3 页的头像，即可跳转。
 
-| 需要查找的内容 | 推荐阅读 |
+| 查阅内容 | 页码 |
 | --- | --- |
-| 一阶橙焰与二阶蓝焰、选将翻页、存档设置 | [主册开篇](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6) |
-| 二阶登场与强化，姬嘉 32–33 页、厄瑞玻斯 40–41 页、墓园罗德哈特 42 页、埃尔芙 45–46 页 | [主册英雄篇](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6) |
-| 设置入口、战役、背包与套装 | [全局选项图解](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf?v=4ccdaba01836) |
-| 老高的DLC开关、英雄与兵种改动、组合宝物 | [老高的DLC分册](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e) |
+| 宝珠、突破阶位与选将火焰 | 1–2 |
+| 英雄目录 | 3 |
+| 安装与存档 | 4 |
+| 全局选项、背包与套装预设 | 5–12 |
+| 原创英雄 | 13–30 |
+| 原版加强英雄 | 31–39 |
+| LB 的艾丽斯、安娜贝尔 | 38–39 |
+| 版权与修改记录 | 40–41 |
 
-[下载本版补丁](../Download/README.md) · [查看 2026 年 12 月 26 日的三本手册备份](Archive/2026-12-26)
+《老高的DLC》分册随 7z 和 ZIP 完整补丁提供。解压后将两册放在同一目录，主手册第 5 页可跳转至分册。

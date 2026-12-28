@@ -2,23 +2,19 @@
 HotA 1.8.0 汉化 HD 版
 
 完整补丁（7z）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=ff89f517b62c
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=952c29cc5d9c
 
 完整补丁（ZIP）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=ce1d19e203f9
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=43be3bd9302e
 
-新版中文手册（60 页 · PDF）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=75e43b2b1fb6
+中文主手册（41 页 · PDF）
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1
 
-全局选项图解（29 页 · PDF）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Global_Options.pdf?v=4ccdaba01836
-
-老高的DLC（8 页 · PDF）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Gao_DLC.pdf?v=f5272343682e
+全局选项图解见主手册第 5–12 页。《老高的DLC》分册随完整补丁提供，解压后与主手册放在同一目录即可。
 
 历史版本
 https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md
 
 SHA-256
-- Epic_Heroes_V1.04.7z · 91.7 MiB · ff89f517b62cd1c2da639afc87c095f853f34df497c3061257646a5f7b5ba3d7
-- Epic_Heroes_V1.04.zip · 108.7 MiB · ce1d19e203f944eaaa80227e190ed94961b1c03509aea9c672aa8681ec5ac902
+- Epic_Heroes_V1.04.7z · 83.2 MiB · 952c29cc5d9c17b55c92b0b9c05a4549ddc6955348284a9f018338ea3ca53173
+- Epic_Heroes_V1.04.zip · 103.3 MiB · 43be3bd9302e0103c258df5bc44235a0e21bd79332baf43c4632e298f4f684b5
