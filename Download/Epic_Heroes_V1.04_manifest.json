@@ -1,18 +1,18 @@
 {
   "version": "1.04",
   "edition": "2026-12-28",
-  "previous_zip_sha256": "58ba08058ad37ed0b0718418b078b6717e4abe30efe8473ce0fb966cd683ad07",
+  "previous_zip_sha256": "133cf27670d65bf16343b5f7163681186b5b9f3b8cde327f25ba2894fa54190b",
   "target": "HotA 1.8.0 Chinese HD",
   "tag": "epic-heroes-v1.04",
   "file_count": 152,
   "assets": {
     "Epic_Heroes_V1.04.7z": {
-      "bytes": 87216010,
-      "sha256": "1f6716ec6e75c1e23fd971ca6d4d4e1420c6356db156e61a19314cc81cc57af7"
+      "bytes": 87215881,
+      "sha256": "007eea40e80a6b0aef24b216262156b09ee325a73d9ffe7cabb968f0d58bf73d"
     },
     "Epic_Heroes_V1.04.zip": {
-      "bytes": 108379352,
-      "sha256": "133cf27670d65bf16343b5f7163681186b5b9f3b8cde327f25ba2894fa54190b"
+      "bytes": 108379747,
+      "sha256": "abbd3623f123f4e60566e75f6362d643b26a7f020c3444d05fc17b1131d5a893"
     },
     "Epic_Heroes_V1.04_Handbook.pdf": {
       "bytes": 4696586,
@@ -23,7 +23,7 @@
     {
       "path": "aztown.dll",
       "bytes": 29184,
-      "sha256": "a068ad813e376d1993b916d288cf41809b5a6a049720c47cbf83c9d32488ad02"
+      "sha256": "c1839eec07f6c10f9f3b205b99c2b4ba2a5a447ddbcd32e133d553ac883fa5ac"
     },
     {
       "path": "centaur_probe.dll",
@@ -568,7 +568,7 @@
     {
       "path": "h3hota HD.exe",
       "bytes": 12472320,
-      "sha256": "da60f551c2977fe4c536774e1543feea0f4e7f0e2aa57714f4d984ce2c98d26b"
+      "sha256": "14f88af0232157455d3d92f4fc557ef0cb3825a80f762868cf416f71158aa7f1"
     },
     {
       "path": "h3hota.exe",
@@ -653,17 +653,17 @@
     {
       "path": "wzmarks.dll",
       "bytes": 8704,
-      "sha256": "2c61513aceb70aa8c0514a5deda9566d63d064403caf77fbe12d630177db72da"
+      "sha256": "4213b6a9dc33b78411f101a40d4963fd371434faf5eed5b0d662de78f121851d"
     },
     {
       "path": "wzstate.dll",
       "bytes": 23040,
-      "sha256": "a3f495c2a2efe3e402cefa157f1bec35bb21ef1257d00a25210c084e41b21bf9"
+      "sha256": "ebdeb4d61967dd203715149b20f7f2849c1d728074042fd54916c425c32ecfc3"
     },
     {
       "path": "wzthird.dll",
       "bytes": 41984,
-      "sha256": "65b036c8564c0a82cc3c0b97cc1f635c0f4ed7af1e4bc8dce6574a6e3adc466c"
+      "sha256": "e498470ed1f33835f3608edea2bc8d385331b0419747f57ca4df34013942737b"
     },
     {
       "path": "_HD3_Data/Common/Fix.Cosmetic/azurshot.82m",

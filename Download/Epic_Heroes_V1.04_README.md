@@ -2,12 +2,15 @@
 
 《英雄无敌Ⅲ：深渊号角》1.8.0 汉化 HD 版　2026-12-28
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=1f6716ec6e75) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=133cf27670d6)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=007eea40e80a) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=abbd3623f123)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
 ## 12 月 28 日修正
 
+- **女王的征召**　征召后列表保持开启并刷新数量，可以接着选择下一座城。点击取消或按 Esc 退出。关闭窗口会保留已征召的部队。
+- **官图选将**　开启界限突破或老高的 DLC 后，仍遵守地图的英雄限制，监狱囚犯和地图为其他玩家保留的英雄不会被额外解锁。
+- **战斗与存档**　减少战斗中重复的状态检查、绘制和过夜存档写入，修正 HD 战前存档未保留开局选项的问题。
 - **埃尔芙**　女王本人攻击时，敌人无法反击。征召时，守城英雄若还有其他兵种，仙灵和妖精可全部征走。若守城英雄只带仙灵或妖精，则共留一只。
 - **瓦伦**　Ⅰ阶和Ⅱ阶均可在半人马的兵种窗口升级为首领、射手或斥候，三种进阶兵种可互相转换。
 - **墓园罗德哈特**　Ⅱ阶升级出的死亡骑士获得攻击、防御、杀伤各 +10。游戏内特长说明已同步更新。
@@ -30,7 +33,7 @@
 
 3. 启动 h3hota HD.exe，确认主菜单显示「史诗英雄 V1.04」。本补丁不含完整游戏。
 
-已安装 1.04 酒馆点将修正版的玩家，关闭游戏和编辑器后，只需从整包提取 `h3hota HD.exe`、`HotA.dat` 和 `centaur_probe.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
+如果已经安装了含埃尔芙、瓦伦和墓园罗德哈特三项修正的 1.04，可关闭游戏和编辑器，从整包提取 `h3hota HD.exe`、`aztown.dll`、`wzmarks.dll`、`wzstate.dll` 和 `wzthird.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
 4. 本版新存档会记录建图时的突破阶位、老高的DLC和其他全局选项。之后改变主菜单或开局设置，不会改写该存档。老存档没有完整选项记录，请保留原件。
 
@@ -68,5 +71,5 @@ https://freesound.org/people/mvVoiceActing/sounds/347342/
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `1f6716ec6e75c1e23fd971ca6d4d4e1420c6356db156e61a19314cc81cc57af7`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `133cf27670d65bf16343b5f7163681186b5b9f3b8cde327f25ba2894fa54190b`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `007eea40e80a6b0aef24b216262156b09ee325a73d9ffe7cabb968f0d58bf73d`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `abbd3623f123f4e60566e75f6362d643b26a7f020c3444d05fc17b1131d5a893`

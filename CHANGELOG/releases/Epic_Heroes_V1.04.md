@@ -2,7 +2,7 @@
 
 HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=1f6716ec6e75) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=133cf27670d6)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=007eea40e80a) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=abbd3623f123)
 
 [中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
 
@@ -10,6 +10,9 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
 ## 12 月 28 日修正
 
+- **女王的征召**　征召后列表保持开启并刷新数量，可以接着选择下一座城。点击取消或按 Esc 退出。关闭窗口会保留已征召的部队。
+- **官图选将**　开启界限突破或老高的 DLC 后，仍遵守地图的英雄限制，监狱囚犯和地图为其他玩家保留的英雄不会被额外解锁。
+- **战斗与存档**　减少战斗中重复的状态检查、绘制和过夜存档写入，修正 HD 战前存档未保留开局选项的问题。
 - **埃尔芙**　女王本人攻击时，敌人无法反击。征召时，守城英雄若还有其他兵种，仙灵和妖精可全部征走。若守城英雄只带仙灵或妖精，则共留一只。
 - **瓦伦**　Ⅰ阶和Ⅱ阶均可在半人马的兵种窗口升级为首领、射手或斥候，三种进阶兵种可互相转换。
 - **墓园罗德哈特**　Ⅱ阶升级出的死亡骑士获得攻击、防御、杀伤各 +10。游戏内特长说明已同步更新。
@@ -35,7 +38,7 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
-已安装 1.04 酒馆点将修正版的玩家，关闭游戏和编辑器后，只需从整包提取 `h3hota HD.exe`、`HotA.dat` 和 `centaur_probe.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
+如果已经安装了含埃尔芙、瓦伦和墓园罗德哈特三项修正的 1.04，可关闭游戏和编辑器，从整包提取 `h3hota HD.exe`、`aztown.dll`、`wzmarks.dll`、`wzstate.dll` 和 `wzthird.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
 
 单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
@@ -45,6 +48,9 @@ HotA 1.8.0 汉化 HD 版 · 2026-12-28 同版更新
 
 **December 28 update**
 
+- The Queen’s recruitment window stays open after each transfer and updates the available count. Choose another town or press Esc to close the window. Recruited units stay in the army.
+- Limit Break and Gao’s DLC now respect scenario restrictions on prisoners and heroes reserved for other players.
+- This build reduces repeated battle checks, status drawing and save writes. New HD pre-battle saves retain the map’s starting options.
 - Enemies cannot retaliate against the Elf Queen herself. Her call to arms leaves one Pixie or Sprite with a garrison hero only if taking them all would leave the hero without troops.
 - At both tiers, Valen can upgrade Centaurs to Chiefs, Archers or Scouts and switch between the three advanced forms.
 - At Tier II, the Necropolis Lord Haart grants Death Knights +10 Attack, +10 Defense and +10 damage.
@@ -57,11 +63,11 @@ Click the orb to cycle through **Off → Limit Break I → Limit Break II → Of
 
 Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook.
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you already installed the 1.04 tavern fix, close the game and editors and replace only `h3hota HD.exe`, `HotA.dat` and `centaur_probe.dll` in your game folder. For older builds, install the full archive. New saves retain the tier and options chosen when the map was created.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you have the 1.04 build with the Elf Queen, Valen and Lord Haart fixes, close the game and editors and replace `h3hota HD.exe`, `aztown.dll`, `wzmarks.dll`, `wzstate.dll` and `wzthird.dll` in your game folder. For older builds, install the full archive. New saves retain the tier and options chosen when the map was created.
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `1f6716ec6e75c1e23fd971ca6d4d4e1420c6356db156e61a19314cc81cc57af7`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `133cf27670d65bf16343b5f7163681186b5b9f3b8cde327f25ba2894fa54190b`
+- Epic_Heroes_V1.04.7z · 83.2 MiB · `007eea40e80a6b0aef24b216262156b09ee325a73d9ffe7cabb968f0d58bf73d`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `abbd3623f123f4e60566e75f6362d643b26a7f020c3444d05fc17b1131d5a893`
 
-[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=ecda424826a3) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=549a76acb3cd) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=634515cea562) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
+[7z 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z.sha256?v=960024c9c173) · [ZIP 校验值](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip.sha256?v=6fb82f4bb2a9) · [152 个文件校验清单](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_manifest.json?v=a999263ff863) · [历史版本](https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md)
