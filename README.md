@@ -9,14 +9,14 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f0ad5efe3f71">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=c891b6ab0657">兼容 ZIP / ZIP edition</a>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397">兼容 ZIP / ZIP edition</a>
   &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1">中文主手册（41 页 · PDF）</a></strong>
+  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58">中文主手册（40 页 · PDF）</a></strong>
 </p>
 
 <p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.04.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
 
-<p align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></a></p>
+<p align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></a></p>
 
 <p align="center"><sub>全局选项见主手册第 5–12 页。《老高的DLC》分册随完整补丁提供。<br>See pages 5–12 for global options. The DLC guide is included in both archives.</sub></p>
 
@@ -25,13 +25,15 @@
 
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
-如果已安装支持女王连续征召的上一版 1.04，关闭游戏和编辑器后，只需从整包中提取 `h3hota HD.exe` 和 `HD_HOTA.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
+如已安装包含法师之戒组件提示和敌军移动范围预览的上一版 1.04，关闭游戏和编辑器后，从整包提取 `h3hota HD.exe` 覆盖同名文件即可。新版中文主手册可单独下载。更早的版本请使用完整包。
 
-在主菜单点击宝珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。主手册第 3 页可按姓名跳转至 21 位英雄的介绍。
+在主菜单点击宝珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化露娜、埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。主手册第 3 页可按姓名跳转至 22 位英雄的介绍。
 
 **橙焰** 标出Ⅰ阶原创英雄和八位加强的原版英雄。**蓝焰** 标出Ⅱ阶新增或再次加强的英雄。其余橙焰保留，仅解除选将限制的英雄不带火焰。
 
-Ⅰ阶新增两位原版加强英雄，分别是壁垒的艾丽斯和港口的安娜贝尔，均收录自 LB 的十八英雄整合包。详见中文主手册第 38、39 页。
+**Ⅱ阶露娜** 从自己的魔法书施放火墙不消耗魔法值，伤害加成仍为 25%。火墙持续到战斗结束或被高级驱魔清除。露娜的Ⅱ阶火墙见第 31 页。治愈特长的尤兰德与阿斯特拉见第 35 页，幸运特长的马洛迪亚与黛瑞丝见第 36 页。
+
+Ⅰ阶新增两位原版加强英雄，分别是壁垒的艾丽斯和港口的安娜贝尔，均收录自 LB 的十八英雄整合包。详见中文主手册第 37、38 页。
 
 单人场景、随机图在「其它选项…」设置十一项扩展功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
@@ -471,6 +473,26 @@
 
 ## 第二大类  原版英雄加强
 
+### 火墙特长英雄
+
+#### 露娜（Ⅱ阶突破强化）
+
+<p><img src="assets/ui/luna-portrait.png" alt="露娜头像" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/ui/luna-specialty.png" alt="露娜特长图标" height="72">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="魔法书" title="魔法书" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/ui/luna-fire-wall.png" alt="初始魔法：火墙" title="初始魔法：火墙" height="72"></p>
+
+**英雄简介：** 露娜原本是恩洛斯的一名女魔法师，她感受到了元素之力的召唤，于是来到了埃拉西亚。一到埃拉西亚，露娜就不得不放弃她的水系天赋，转而努力发展她的火系魔法技能。
+
+**英雄阵营：** 元素城阵营。
+
+**特长效果：** 火墙——火墙的伤害增加25%，并且在战场上持续存在，仅限于露娜的魔法书，使用火墙不消耗魔法值
+
+**初始兵力：** 15–25 仙灵 / 3–5 气元素 / 3–5 水元素。
+
+**职业：** 元素使
+
+**四维：** 0/0/3/3
+
+**初始技能：** 初级智慧术 / 初级火系魔法。魔法书自带火墙。
+
 ### 雷暴特长英雄
 
 #### 斯强克
@@ -633,9 +655,11 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If you installed the previous 1.04 build that keeps the Queen’s recruitment window open, close the game and editors, then extract just `h3hota HD.exe` and `HD_HOTA.dll` from the archive into the game folder and replace the existing files. For older builds, install the full archive.
+Install on a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If your 1.04 build already includes the Ring of the Magi component list and enemy movement preview, close the game and editors and replace only `h3hota HD.exe` from the archive. You can download the updated Chinese handbook separately. For older builds, install the full archive.
 
-Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and eight returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
+Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With Gao’s DLC off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens Luna, the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and eight returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. At Tier II, Luna can cast Fire Wall for free from her own spellbook. It retains its 25% damage bonus and lasts until the battle ends or Expert Dispel clears it. See page 31 of the Chinese handbook for Luna and pages 35–36 for the Cure and Luck specialists.
+
+Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 37 and 38 of the Chinese handbook. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
 
 Open Other Options in a standalone scenario or random map, or left-click the difficulty piece in a campaign. The eleven options include a separate switch for **Gao’s DLC**. Confirm to refresh the roster and previews. New saves retain the tier and options chosen when the map was created.
 
@@ -1040,6 +1064,26 @@ Where the project began and the technical foundation for every original hero; ne
 ---
 
 ## Category Two  Enhanced Original Heroes
+
+### Fire Wall Specialty Hero
+
+#### Luna (Tier II enhancement)
+
+<p><img src="assets/ui/luna-portrait.png" alt="Luna portrait" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/ui/luna-specialty.png" alt="Luna specialty icon" height="72">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/spellbook/spellbook.png" alt="Spell book" title="Spell book" height="72">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/ui/luna-fire-wall.png" alt="Starting spell: Fire Wall" title="Starting spell: Fire Wall" height="72"></p>
+
+**Hero biography:** Once a sorceress in Enroth, Luna felt the call of the elemental forces and came to Erathia. Upon arriving in Erathia, she had to give up her natural affinity for Water Magic and work to develop her skill in Fire Magic.
+
+**Hero faction:** Conflux.
+
+**Specialty effect:** Fire Wall — Fire Wall deals 25% more damage and remains on the battlefield. Casting Fire Wall from Luna’s own spellbook costs no spell points.
+
+**Starting army:** 15–25 Pixies / 3–5 Air Elementals / 3–5 Water Elementals.
+
+**Class:** Elementalist
+
+**Primary stats:** 0/0/3/3
+
+**Starting skills:** Basic Wisdom / Basic Fire Magic. Starts with Fire Wall in the spellbook.
 
 ### Thunderstorm Specialty Hero
 

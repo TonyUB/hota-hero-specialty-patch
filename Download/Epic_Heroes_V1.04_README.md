@@ -1,10 +1,15 @@
 # 史诗英雄 V1.04
 
-《英雄无敌Ⅲ：深渊号角》1.8.0 汉化 HD 版　2026-12-28
+《英雄无敌Ⅲ：深渊号角》1.8.0 汉化 HD 版　2026-12-29
 
-[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f0ad5efe3f71) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=c891b6ab0657)
+[完整补丁（7z）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3) · [完整补丁（ZIP）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397)
 
-[中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1)
+[中文主手册（40 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58)
+
+## 12 月 29 日更新
+
+- **Ⅱ阶露娜**　从自己的魔法书施放火墙不消耗魔法值。火墙保留 HotA 1.8.0 的 25% 伤害加成，持续到战斗结束或被高级驱魔清除。未突破和Ⅰ阶仍按原有规则施放。
+- **中文主手册**　共 40 页，收录 22 位英雄。露娜列在原版加强英雄之首（第 31 页）。第 35 页并列介绍尤兰德和阿斯特拉的治愈效果，第 36 页并列介绍马洛迪亚和黛瑞丝的幸运效果。
 
 ## 12 月 28 日修正
 
@@ -24,7 +29,7 @@
 
 点击主菜单宝珠，依次切换未突破、界限突破Ⅰ、界限突破Ⅱ，再点一次回到未突破。
 
-关闭老高的DLC时，未突破保留原选将名单。Ⅰ阶加入八名原创英雄，开放符合条件的隐藏和受限英雄。Ⅱ阶再加入乔安黛、薇薇安、克拉斯和挽昼，并强化埃尔芙、姬嘉、厄瑞玻斯和墓园罗德哈特。
+关闭老高的DLC时，未突破保留原选将名单。Ⅰ阶加入八名原创英雄，开放符合条件的隐藏和受限英雄。Ⅱ阶再加入乔安黛、薇薇安、克拉斯和挽昼，并强化露娜、埃尔芙、姬嘉、厄瑞玻斯和墓园罗德哈特。
 
 橙焰标出Ⅰ阶原创英雄和八名原版加强英雄，其中包括 LB 的艾丽斯「银翼突袭」和安娜贝尔「海盗女王」。蓝焰标出二阶新增或进一步加强的英雄，其余橙焰保留。仅解禁的英雄没有火焰。选将窗口中可点上页、下页查找原将。地图固定分配和其他玩家已经选走的英雄仍受限制。
 
@@ -36,7 +41,7 @@
 
 3. 启动 h3hota HD.exe，确认主菜单显示「史诗英雄 V1.04」。本补丁不含完整游戏。
 
-如果已安装支持女王连续征召的上一版 1.04，关闭游戏和编辑器后，只需从整包中提取 `h3hota HD.exe` 和 `HD_HOTA.dll`，覆盖游戏根目录中的同名文件。更早的版本请使用完整包。
+如已安装包含法师之戒组件提示和敌军移动范围预览的上一版 1.04，关闭游戏和编辑器后，从整包提取 `h3hota HD.exe` 覆盖同名文件即可。新版中文主手册可单独下载。更早的版本请使用完整包。
 
 4. 本版新存档会记录建图时的突破阶位、老高的DLC和其他全局选项。之后改变主菜单或开局设置，不会改写该存档。老存档没有完整选项记录，请保留原件。
 
@@ -74,5 +79,5 @@ https://freesound.org/people/mvVoiceActing/sounds/347342/
 
 ## SHA-256
 
-- Epic_Heroes_V1.04.7z · 83.2 MiB · `f0ad5efe3f71dc8d7be2a7ecbb7774e8f4473ef177d0540ed212a9ef87256564`
-- Epic_Heroes_V1.04.zip · 103.4 MiB · `c891b6ab06573ec2ef48d856c7b8fbefeac2bb65d710740cf239de764327418b`
+- Epic_Heroes_V1.04.7z · 83.3 MiB · `f202bb980cc3ce2406269fbe554e9e5acaebe9757b3c7e35131f999afe652c66`
+- Epic_Heroes_V1.04.zip · 103.4 MiB · `cae3c1c323976b4e9a6c248deeb0cbbcada2b6444b7daaff7a5f1375ed7a77bf`

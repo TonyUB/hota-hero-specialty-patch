@@ -1,22 +1,22 @@
 {
   "version": "1.04",
-  "edition": "2026-12-28",
-  "previous_zip_sha256": "abbd3623f123f4e60566e75f6362d643b26a7f020c3444d05fc17b1131d5a893",
+  "edition": "2026-12-29",
+  "previous_zip_sha256": "c891b6ab06573ec2ef48d856c7b8fbefeac2bb65d710740cf239de764327418b",
   "target": "HotA 1.8.0 Chinese HD",
   "tag": "epic-heroes-v1.04",
   "file_count": 152,
   "assets": {
     "Epic_Heroes_V1.04.7z": {
-      "bytes": 87216757,
-      "sha256": "f0ad5efe3f71dc8d7be2a7ecbb7774e8f4473ef177d0540ed212a9ef87256564"
+      "bytes": 87299255,
+      "sha256": "f202bb980cc3ce2406269fbe554e9e5acaebe9757b3c7e35131f999afe652c66"
     },
     "Epic_Heroes_V1.04.zip": {
-      "bytes": 108380113,
-      "sha256": "c891b6ab06573ec2ef48d856c7b8fbefeac2bb65d710740cf239de764327418b"
+      "bytes": 108462591,
+      "sha256": "cae3c1c323976b4e9a6c248deeb0cbbcada2b6444b7daaff7a5f1375ed7a77bf"
     },
     "Epic_Heroes_V1.04_Handbook.pdf": {
-      "bytes": 4696586,
-      "sha256": "2455fe090cd164c79c0bbbe6b41f6a63b055231df1d410da1b57aa1ec72ad287"
+      "bytes": 4782299,
+      "sha256": "2847cfcfdf583577d021b89c459ab823bfeae8620f275810a2656d560e365181"
     }
   },
   "files": [
@@ -568,7 +568,7 @@
     {
       "path": "h3hota HD.exe",
       "bytes": 12472320,
-      "sha256": "0e1845df266af813892ee547cbe5d2a06a6b67d3688e6d375305fcea1fbecb9a"
+      "sha256": "c3d611f60474500450f6081a230c1692ccc29e78c08fce6b5de2066320976fc5"
     },
     {
       "path": "h3hota.exe",
@@ -627,8 +627,8 @@
     },
     {
       "path": "README.txt",
-      "bytes": 3907,
-      "sha256": "10bba19e5ba05d82ef1d7d4dfb3cbc81e225a6a2a7e468b2b27d0279d342ccbe"
+      "bytes": 4273,
+      "sha256": "ff27c00596ccc35c6c47cc3531dfdbd7578ca9f27be476bfe9ffc904c7091b5e"
     },
     {
       "path": "skillchoice.dll",
@@ -752,8 +752,8 @@
     },
     {
       "path": "史诗英雄V1.04_使用手册.pdf",
-      "bytes": 4696586,
-      "sha256": "2455fe090cd164c79c0bbbe6b41f6a63b055231df1d410da1b57aa1ec72ad287"
+      "bytes": 4782299,
+      "sha256": "2847cfcfdf583577d021b89c459ab823bfeae8620f275810a2656d560e365181"
     },
     {
       "path": "老高的DLC_V1.04_使用手册.pdf",

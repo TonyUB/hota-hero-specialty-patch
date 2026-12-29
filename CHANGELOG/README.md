@@ -2,6 +2,10 @@
 
 ## 史诗英雄 V1.04 / Epic Heroes V1.04
 
+2026-12-29 · Ⅱ阶露娜可从自己的魔法书免费施放火墙，保留 25% 伤害加成，持续至战斗结束或被高级驱魔清除。新版主手册将露娜列在原版加强英雄首位，治愈与幸运英雄分组介绍。
+
+At Tier II, Luna’s Fire Wall retains its 25% damage bonus, costs no spell points from her own spellbook and lasts until the battle ends or Expert Dispel clears it. The Chinese handbook now groups the Cure and Luck specialists by specialty.
+
 2026-12-28 · 补全法师之戒散件的红绿组件清单，悬停敌军可查看移动范围，优化女王庇护的扣层和图标刷新。
 
 2026-12-28 · 女王可连续征召，官图选将遵守地图限制。减少重复战斗检查和过夜存档写入，修正 HD 战前存档的开局选项。
@@ -10,13 +14,13 @@
 
 2026-12-27 · 修复了开启界限突破后，酒馆「邀请英雄」列表漏掉原创英雄的问题。Ⅰ阶可邀请 8 名原创英雄，Ⅱ阶可邀请全部 12 名。
 
-2026-12-27 · Ⅰ阶新增两位原版加强英雄，分别是壁垒的艾丽斯和港口的安娜贝尔，均收录自 LB 的十八英雄整合包。详见中文主手册第 38、39 页。全局选项图解并入主手册，老高的DLC分册随整包提供。
+2026-12-27 · Ⅰ阶新增两位原版加强英雄，分别是壁垒的艾丽斯和港口的安娜贝尔，均收录自 LB 的十八英雄整合包。详见中文主手册第 37、38 页。全局选项图解并入主手册，老高的DLC分册随整包提供。
 
 2026-12-27 · 史诗英雄 V1.04 同版更新。埃尔芙在Ⅱ阶亲自参战，选将时以橙焰和蓝焰区分强化阶段。建图设置随新存档保留。新版中文手册以界限突破开篇，二阶能力列在对应英雄页。
 
 2026-12-26 · 修复 350 金币英雄分页和薇尔的资源显示，移除背包收益，新增老高分册及开篇英雄池索引。
 
-Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 38 and 39 of the Chinese handbook. The Elf Queen joins the battle at Tier II. Animated portrait frames distinguish the two tiers. New saves retain map settings. The revised Chinese handbook opens with Limit Break and details each hero’s Tier II abilities.
+Tier I now also strengthens Aeris and Anabel, adapted from LB’s hero pack. See pages 37 and 38 of the Chinese handbook. The Elf Queen joins the battle at Tier II. Animated portrait frames distinguish the two tiers. New saves retain map settings. The revised Chinese handbook opens with Limit Break and details each hero’s Tier II abilities.
 
 [当前版本说明 / Current release](releases/Epic_Heroes_V1.04.md) · [历史版本 / Previous versions](../OLD/README.md)
 

@@ -1,20 +1,20 @@
-史诗英雄 V1.04　2026-12-28
+史诗英雄 V1.04　2026-12-29
 HotA 1.8.0 汉化 HD 版
 
 完整补丁（7z）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f0ad5efe3f71
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3
 
 完整补丁（ZIP）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=c891b6ab0657
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397
 
-中文主手册（41 页 · PDF）
-https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1
+中文主手册（40 页 · PDF）
+https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58
 
-全局选项图解见主手册第 5–12 页。《老高的DLC》分册随完整补丁提供，解压后与主手册放在同一目录即可。
+全局选项图解见主手册第 5–12 页。露娜的Ⅱ阶火墙见第 31 页。治愈特长的尤兰德与阿斯特拉见第 35 页，幸运特长的马洛迪亚与黛瑞丝见第 36 页。《老高的DLC》分册随完整补丁提供，解压后与主手册放在同一目录即可。
 
 历史版本
 https://github.com/TonyUB/hota-hero-specialty-patch/blob/main/OLD/README.md
 
 SHA-256
-- Epic_Heroes_V1.04.7z · 83.2 MiB · f0ad5efe3f71dc8d7be2a7ecbb7774e8f4473ef177d0540ed212a9ef87256564
-- Epic_Heroes_V1.04.zip · 103.4 MiB · c891b6ab06573ec2ef48d856c7b8fbefeac2bb65d710740cf239de764327418b
+- Epic_Heroes_V1.04.7z · 83.3 MiB · f202bb980cc3ce2406269fbe554e9e5acaebe9757b3c7e35131f999afe652c66
+- Epic_Heroes_V1.04.zip · 103.4 MiB · cae3c1c323976b4e9a6c248deeb0cbbcada2b6444b7daaff7a5f1375ed7a77bf

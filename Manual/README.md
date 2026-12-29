@@ -1,8 +1,8 @@
 # 史诗英雄 V1.04 使用手册
 
-[中文主手册（41 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2455fe090cd1) · [下载完整补丁](../Download/README.md)
+[中文主手册（40 页 · PDF）](https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58) · [下载完整补丁](../Download/README.md)
 
-主手册收录 12 位原创英雄和 9 位原版加强英雄。点击封面的导航按钮、第 2 页的彩色姓名或第 3 页的头像，即可跳转。
+主手册收录 12 位原创英雄和 10 位原版加强英雄。点击封面的导航按钮、第 2 页的彩色姓名或第 3 页的头像，即可跳转。
 
 | 查阅内容 | 页码 |
 | --- | --- |
@@ -11,8 +11,11 @@
 | 安装与存档 | 4 |
 | 全局选项、背包与套装预设 | 5–12 |
 | 原创英雄 | 13–30 |
-| 原版加强英雄 | 31–39 |
-| LB 的艾丽斯、安娜贝尔 | 38–39 |
-| 版权与修改记录 | 40–41 |
+| 原版加强英雄 | 31–38 |
+| 露娜 · Ⅱ阶火墙 | 31 |
+| 治愈 · 尤兰德、阿斯特拉 | 35 |
+| 幸运 · 马洛迪亚、黛瑞丝 | 36 |
+| LB 的艾丽斯、安娜贝尔 | 37–38 |
+| 版权与修改记录 | 39–40 |
 
 《老高的DLC》分册随 7z 和 ZIP 完整补丁提供。解压后将两册放在同一目录，主手册第 5 页可跳转至分册。
