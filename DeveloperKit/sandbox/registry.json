@@ -12,12 +12,12 @@
     },
     "tonyub/probe-b": {
       "channel": "lb",
-      "expires": 1799264417,
+      "expires": 0,
       "kind": "hero",
-      "sha256": null,
+      "sha256": "0afbc525a1047fca8dccf1c92d210ae95b777b3372aa2fc36136bcad0ff2936e",
       "slot": 248,
       "ticket": "b614530a9ac30920acbf6ee0",
-      "version": 0
+      "version": 1
     }
   },
   "schema": 1

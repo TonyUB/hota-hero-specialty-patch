@@ -1,0 +1,32 @@
+{
+  "auto_install": false,
+  "export": {
+    "game_content": false,
+    "hero_slot": 248,
+    "test_only": true
+  },
+  "files": {},
+  "project": {
+    "base": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
+    "channel": "lb",
+    "key": "tonyub/probe-b",
+    "kind": "hero",
+    "version": 1
+  },
+  "receipt": {
+    "base": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
+    "channel": "lb",
+    "key": "tonyub/probe-b",
+    "kind": "hero",
+    "previous": null,
+    "slot": 248,
+    "ticket": "b614530a9ac30920acbf6ee0"
+  },
+  "requires_core_upgrade": true,
+  "sandbox": true,
+  "schema": 1,
+  "source": {
+    "sandbox": "slot-probe-v1"
+  },
+  "status": "review_only"
+}
