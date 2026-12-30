@@ -3,12 +3,12 @@
   "entries": {
     "tonyub/fix-demo": {
       "channel": "gao",
-      "expires": 1799264443,
+      "expires": 0,
       "kind": "change",
-      "sha256": null,
+      "sha256": "f9899560880461f14725b01cfb9733dec251a6e39c4da472fa3a9c08da34060c",
       "slot": null,
       "ticket": "18c5611ddc6c510addab4521",
-      "version": 0
+      "version": 1
     },
     "tonyub/probe-a": {
       "channel": "gao",

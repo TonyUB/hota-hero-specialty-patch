@@ -1,0 +1,77 @@
+{
+  "auto_install": false,
+  "export": {
+    "change": {
+      "checks": {
+        "disabled": "关闭当前渠道后，示例预览仍为 1。",
+        "enabled": "示例预览计数为 2。",
+        "reload": "重读示例时保留原有开关，其他渠道的计数保持原值。"
+      },
+      "kind": "fix",
+      "problem": "模拟数据有两行，示例预览只计入了第一行。",
+      "proposal": "仅对示例数据计入第二行，用于验证提交流程，不接入游戏。",
+      "rollback": "丢弃本演示提案，保留原有的示例数据。",
+      "rules": [
+        {
+          "after": 2,
+          "before": 1,
+          "event": "demo_preview",
+          "parameter": "sample_count",
+          "scope": "ui"
+        }
+      ],
+      "title": "流程演示 · 校对模拟预览计数"
+    },
+    "mode": "review_only",
+    "review": {
+      "filename": "changes.patch",
+      "sha256": "7427f357d3dedf9df9e91c12b3bc6b6d8884b2c35d27064b5c24fa71229f285b",
+      "text": "--- a/review/rules.txt\n+++ b/review/rules.txt\n@@ -1 +1 @@\n-ui.demo_preview.sample_count = 1\n+ui.demo_preview.sample_count = 2\n"
+    },
+    "scope": "dlc_only"
+  },
+  "files": {
+    "changes.patch": "LS0tIGEvcmV2aWV3L3J1bGVzLnR4dAorKysgYi9yZXZpZXcvcnVsZXMudHh0CkBAIC0xICsxIEBACi11aS5kZW1vX3ByZXZpZXcuc2FtcGxlX2NvdW50ID0gMQordWkuZGVtb19wcmV2aWV3LnNhbXBsZV9jb3VudCA9IDIK"
+  },
+  "project": {
+    "base": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
+    "channel": "gao",
+    "key": "tonyub/fix-demo",
+    "kind": "change",
+    "version": 1
+  },
+  "receipt": {
+    "base": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
+    "channel": "gao",
+    "key": "tonyub/fix-demo",
+    "kind": "change",
+    "previous": null,
+    "slot": null,
+    "ticket": "18c5611ddc6c510addab4521"
+  },
+  "requires_core_upgrade": false,
+  "sandbox": true,
+  "schema": 1,
+  "source": {
+    "checks": {
+      "disabled": "关闭当前渠道后，示例预览仍为 1。",
+      "enabled": "示例预览计数为 2。",
+      "reload": "重读示例时保留原有开关，其他渠道的计数保持原值。"
+    },
+    "kind": "fix",
+    "problem": "模拟数据有两行，示例预览只计入了第一行。",
+    "proposal": "仅对示例数据计入第二行，用于验证提交流程，不接入游戏。",
+    "rollback": "丢弃本演示提案，保留原有的示例数据。",
+    "rules": [
+      {
+        "after": 2,
+        "before": 1,
+        "event": "demo_preview",
+        "parameter": "sample_count",
+        "scope": "ui"
+      }
+    ],
+    "title": "流程演示 · 校对模拟预览计数"
+  },
+  "status": "review_only"
+}
