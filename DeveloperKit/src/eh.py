@@ -42,6 +42,13 @@ def resume(folder,b,e,lab):
                 f.write(base64.b64decode(t,validate=True))
     output(dict(created=str(folder),project=p,previous=e['sha256'],next='edit, pack, submit'))
 
+def post_mirror():
+    import cnb_mirror
+    try:
+        output(cnb_mirror.publish(push=True,include_kit=False))
+    except (OSError,ValueError,KeyError,TypeError) as e:
+        raise ValueError('GitHub 已确认，CNB 尚待核对。只重试 cnb.py mirror --push，不重复投稿。'+str(e)) from None
+
 def local(args):
     path=args.dir
     if args.cmd=='new':
@@ -95,10 +102,12 @@ def local(args):
     if e['slot'] is not None:
         report['game_slot']='待核心扩容，禁止把预约号直接写进 1.04'
     output(report)
+    if getattr(args,'mirror_cnb',False):
+        post_mirror()
 
-def pull(folder,channel,lab):
+def pull(folder,channel,lab,source=gh):
     """按同一提交取回一个渠道，全部通过才生成目录。"""
-    rev,reg=gh.snapshot(lab)
+    rev,reg=source.snapshot(lab)
     core.require(not folder.exists() and not folder.is_symlink() and folder.parent.is_dir(),
                  '请指定尚不存在的审阅目录，父目录需已存在')
     index=dict(commit=rev,channel=channel,sandbox=lab,auto_install=False,modules={})
@@ -108,7 +117,7 @@ def pull(folder,channel,lab):
         for key,e in sorted(reg['entries'].items()):
             if not e['version'] or e['channel']!=channel:
                 continue
-            b=gh.read_candidate(rev,reg,key,lab)
+            b=source.read_candidate(rev,reg,key,lab)
             raw=core.encode(b)
             core.require(core.digest(raw)==e['sha256'],'远端数据格式不一致')
             filename=e['sha256']+'.json'
@@ -121,40 +130,42 @@ def pull(folder,channel,lab):
     output(dict(verified=True,commit=rev,modules=len(index['modules']),channel=channel,
                 index=str(folder/'index.json'),review_only=True))
 
-def check(args):
+def check(args,source=gh):
     if args.cmd=='doctor':
         actor=gh.identity()
         info=gh.api('repos/'+gh.REPO)
         rev,_=gh.snapshot(args.lab)
         push=info.get('permissions',{}).get('push',False)
-        output(dict(tool='0.1.0',github=actor,python=sys.version.split()[0],sandbox=args.lab,
+        output(dict(tool='0.2.0',github=actor,python=sys.version.split()[0],sandbox=args.lab,
                     repository=gh.REPO,branch=gh.BRANCH,head=rev,policy_ok=True,base=core.BASE,
                     suggested_route='--send' if push else '--fork',playable_new_slots=[]))
     elif args.cmd=='status':
-        rev,r=gh.snapshot(args.lab)
+        rev,r=source.snapshot(args.lab)
         rows=core.active(r,int(time.time()))
-        output(dict(repository=gh.REPO,branch=gh.BRANCH,commit=rev,sandbox=args.lab,base=core.BASE,
+        output(dict(repository=source.REPO,branch=source.BRANCH,commit=rev,sandbox=args.lab,base=core.BASE,
                     occupied=core.POLICY['occupied'],available_for_planning=[n for n in core.POOL if
                     all(e['slot']!=n for e in rows.values())],playable_new_slots=[],entries=rows))
     elif args.cmd=='verify':
-        raw=args.file.read_bytes()
+        with args.file.open('rb') as f:
+            raw=f.read(core.MAX+1)
+        core.require(len(raw)<=core.MAX,'候选文件过大')
         b=core.verify(core.parse(raw),args.lab)
         core.require(raw==core.encode(b),'候选包不是标准格式')
         if args.remote:
-            rev,r=gh.snapshot(args.lab)
+            rev,r=source.snapshot(args.lab)
             key=b['project']['key']
             e=core.current(r,b['project'],int(time.time()))
             core.verify_remote(raw,key,e,args.lab)
-            gh.read_candidate(rev,r,key,args.lab)
+            source.read_candidate(rev,r,key,args.lab)
         output(dict(verified=True,remote=args.remote,sha256=core.digest(raw),project=b['project']))
     elif args.cmd=='pull':
-        pull(args.out,args.channel,args.lab)
+        pull(args.out,args.channel,args.lab,source)
     elif args.cmd in ('fetch','resume'):
-        rev,r=gh.snapshot(args.lab)
+        rev,r=source.snapshot(args.lab)
         key=core.ident(args.key)
         e=core.active(r,int(time.time())).get(key)
         core.require(e and e['channel']==args.channel,'找不到该渠道的有效模块')
-        b=gh.read_candidate(rev,r,key,args.lab)
+        b=source.read_candidate(rev,r,key,args.lab)
         if args.cmd=='resume':
             resume(args.out,b,e,args.lab)
             return
@@ -170,8 +181,14 @@ def check(args):
         output(dict(status=status,record=e,commit=rev,
                     next='记录已确认，请关闭此 PR，不合并投稿分支。' if args.accept else '核对当前提交和请求内容。'))
 
+        if args.mirror_cnb:
+            post_mirror()
+
 def main():
-    parser=argparse.ArgumentParser(description='史诗英雄 1.04 | GitHub 开发者工具')
+    if sys.argv[1:2]==['--cnb']:
+        import cnb
+        return cnb.main(sys.argv[2:])
+    parser=argparse.ArgumentParser(description='史诗英雄 1.04 | GitHub 开发者工具。腾讯 CNB 请用 eh.py --cnb --help')
     parser.add_argument('--lab',action='store_true',help='独立测试表，不能转入正式候选库')
     cmds=parser.add_subparsers(dest='cmd',required=True)
     cmds.add_parser('doctor',help='检查 GitHub 身份、建议投稿途径和基底版本')
@@ -187,6 +204,7 @@ def main():
         if cmd=='reserve':
             sp.add_argument('--prefer',type=int)
         if cmd in ('reserve','submit'):
+            sp.add_argument('--mirror-cnb',action='store_true',help='配合 --send，在确认后同步 CNB')
             group=sp.add_mutually_exclusive_group()
             group.add_argument('--send',action='store_true',help='有权限的维护者正式写入开发分支，默认只预览')
             group.add_argument('--fork',action='store_true',help='在同名 fork 提交单文件请求并发起 PR')
@@ -207,7 +225,10 @@ def main():
     sp=cmds.add_parser('review',help='维护者只取 PR 数据，复核后按指定 SHA 处理')
     sp.add_argument('number',type=int)
     sp.add_argument('--accept',metavar='PR_HEAD_SHA')
+    sp.add_argument('--mirror-cnb',action='store_true',help='配合 --accept，在确认后同步 CNB')
     args=parser.parse_args()
+    if getattr(args,'mirror_cnb',False):
+        core.require(getattr(args,'send',False) or getattr(args,'accept',None),'仅确认写入 GitHub 后可同步 CNB')
     if args.cmd in ('new','reserve','sync','pack','submit'):
         local(args)
     else:

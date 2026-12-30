@@ -1,10 +1,14 @@
-# 史诗英雄 1.04 · GitHub 开发者工具
+# 史诗英雄 1.04 · GitHub 与腾讯 CNB 开发者工具
 
-**试用版 0.1.0**　适用 HotA 1.8.0 汉化高清版的双 DLC 开发基底。开发者可以预约英雄编号，制作普通兵种特长英雄数据，提交全局功能或修复提案，并取回经过校验的最新稿。
+**试用版 0.2.0**　适用 HotA 1.8.0 汉化高清版的双 DLC 开发基底。开发者可以预约英雄编号，制作普通兵种特长英雄数据，提交全局功能或修复提案，并取回经过校验的最新稿。
 
 [下载开发者工具 ZIP](https://raw.githubusercontent.com/TonyUB/hota-hero-specialty-patch/devkit-104/DeveloperKit/DeveloperKit104.zip)　·　[SHA-256](https://raw.githubusercontent.com/TonyUB/hota-hero-specialty-patch/devkit-104/DeveloperKit/DeveloperKit104.zip.sha256)　·　[查看源码](https://github.com/TonyUB/hota-hero-specialty-patch/tree/devkit-104/DeveloperKit/src)　·　[查看预约表](https://github.com/TonyUB/hota-hero-specialty-patch/blob/devkit-104/DeveloperKit/registry.json)
 
 > **目前只到开发候选库。** 现有双 DLC 基底已经使用 0–246 号。247–254 只供提前协调，尚不能直接写入游戏。所有投稿都带有 `auto_install=false`。玩家无需下载这个工具。
+
+## 选择平台
+
+国内开发者请先读 [腾讯 CNB 投稿指南](https://github.com/TonyUB/hota-hero-specialty-patch/blob/devkit-104/DeveloperKit/CNB.md)，解压后也可直接打开 CNB.md。用 `python cnb.py doctor` 检查仓库，`python cnb.py status` 查看最新同步的登记表。CNB 作者无需 GitHub 账号。两个平台使用相同的分配规则和同一份最终登记表。下文的 eh.py 示例适用于 GitHub。
 
 ## 交给 Codex
 

@@ -25,7 +25,7 @@ def encode(obj):
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
-def parse(raw):
+def parse(raw,limit=900000):
     def unique(pairs):
         out = {}
         for k,v in pairs:
@@ -34,14 +34,14 @@ def parse(raw):
         return out
     def bad(_):
         raise ValueError('JSON 不允许非有限数')
-    require(len(raw)<=900000, '文档超过限制')
+    require(len(raw)<=limit, '文档超过限制')
     return json.loads(raw.decode('utf-8-sig'),object_pairs_hook=unique,parse_constant=bad)
 
 def schema(obj, keys):
     require(type(obj) is dict and set(obj)==set(keys.split()),'字段不完整或含未允许的字段，预期 '+keys)
 
 def ident(key):
-    require(type(key) is str and re.fullmatch('[a-z0-9][a-z0-9-]{0,38}/[a-z][a-z0-9-]{1,39}',key),'模块名须为小写 github账号/英文短名，短名可含数字和短横线')
+    require(type(key) is str and re.fullmatch('(?:[a-z0-9][a-z0-9-]{0,38}|cnb_[a-f0-9]{32})/[a-z][a-z0-9-]{1,39}',key),'模块名须为小写 GitHub 账号或工具生成的 CNB 标识加 /英文短名，短名可含数字和短横线')
     a,b=key.split('/')
     require(not a.endswith('-') and '--' not in a,'GitHub 账号格式无效')
     require(not any(re.fullmatch(r'con|prn|aux|nul|com[1-9]|lpt[1-9]',s) for s in (a,b)),'项目名不能含有 Windows 保留设备名')
@@ -66,7 +66,11 @@ def validreg(reg):
     for k,e in reg['entries'].items():
         ident(k)
         if type(e) is dict and 'owner_id' in e:
-            require(type(e['owner_id']) is int and e['owner_id']>0,'项目所有人编号无效')
+            oid=e['owner_id']
+            if k.startswith('cnb_'):
+                require(type(oid) is str and re.fullmatch('cnb:[a-f0-9]{64}',oid),'CNB 作者标识无效')
+            else:
+                require(type(oid) is int and oid>0,'GitHub 项目所有人编号无效')
             schema(e,'channel kind slot ticket expires version sha256 owner_id')
         else:
             schema(e,'channel kind slot ticket expires version sha256')

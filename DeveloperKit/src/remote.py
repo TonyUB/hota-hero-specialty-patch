@@ -111,18 +111,21 @@ def check_request(req,actor,lab):
         require(encode(b['project'])==encode(p),'候选包与项目不一致')
     return p
 
-def public_owner(actor,lab):
-    if lab:
-        return None
+def published_base():
     rel=api('repos/'+REPO+'/releases/latest')
     require(rel.get('tag_name')=='epic-heroes-v1.04' and
             any(item['name']=='Epic_Heroes_V1.04.zip' and item.get('digest')=='sha256:'+POLICY['published_zip_sha256']
                 for item in rel['assets']),'公开版 ZIP 或版本已变，须先更新编号表和基线')
+def public_owner(actor,lab):
+    require(not actor.startswith('cnb_'),'CNB 项目须经 CNB 合并请求核对作者')
+    if lab:
+        return None
+    published_base()
     info=api('users/'+actor)
     require(info['login'].lower()==actor and type(info['id']) is int and info['id']>0,'请核对 GitHub 账号')
     return info['id']
 
-def check_targets(parent,reg,req,lab):
+def check_targets(parent,reg,req,lab,reader=None):
     # 两个 DLC 可以同时开启。同一个逻辑位置只有一个未经验证的提案。
     if req['action']!='submit' or req['project']['kind']!='change':
         return
@@ -131,31 +134,42 @@ def check_targets(parent,reg,req,lab):
     mine=targets(req['candidate'])
     for k,e in reg['entries'].items():
         if k!=req['project']['key'] and e['kind']=='change' and e['version']>0:
-            overlap=mine & targets(read_candidate(parent,reg,k,lab))
+            overlap=mine & targets((reader or read_candidate)(parent,reg,k,lab))
             require(not overlap,'规则位置与 '+k+' 冲突，请与维护者协调 '+str(sorted(overlap)[:3]))
 
 def plan(reg,req,actor,lab,now,owner_id=None):
     p=check_request(req,actor,lab)
-    if not lab:
-        require(type(owner_id) is int and owner_id>0,'请核验 GitHub 账号')
+    cnb=actor.startswith('cnb_')
+    if cnb or not lab:
+        if cnb:
+            require(type(owner_id) is str and re.fullmatch('cnb:[a-f0-9]{64}',owner_id),'须核验 CNB 账号')
+        else:
+            require(type(owner_id) is int and owner_id>0,'请核验 GitHub 账号')
         previous=active(reg,now).get(p['key'])
         require(not previous or previous.get('owner_id')==owner_id,'项目最初登记的账号编号不同，请联系维护者')
     if req['action']=='reserve':
         new,row=allocate(reg,p,req['preferred'],now)
-        if not lab and new!=reg:
+        if (cnb or not lab) and new!=reg:
             row['owner_id']=owner_id
         return new,row
     new=candidate(reg,req['candidate'],now,lab)
     return new,new['entries'][p['key']]
 
-def transact(req,actor,lab,write=False,first=None):
+def transact(req,actor,lab,write=False,first=None,*,cnb_owner=None):
     p=check_request(req,actor,lab)
     key=p['key']
     prefix=folder(lab)
     for attempt in range(MAX_TRIES):
         parent,reg=first if first is not None and attempt==0 else snapshot(lab)
         now=int(time.time())
-        new,e=plan(reg,req,actor,lab,now,public_owner(actor,lab))
+        if cnb_owner is not None:
+            require(actor.startswith('cnb_') and first is None,'跨平台身份不符')
+            if not lab:
+                published_base()
+            owner=cnb_owner
+        else:
+            owner=public_owner(actor,lab)
+        new,e=plan(reg,req,actor,lab,now,owner)
         check_targets(parent,reg,req,lab)
         submit=req['action']=='submit'
         if new==reg or not write:

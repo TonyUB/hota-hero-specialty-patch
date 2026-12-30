@@ -1,8 +1,12 @@
 # 交给 Codex 的开发说明
 
-本目录是史诗英雄 1.04 的数据投稿工具。先读 README.md、policy.json，再运行 `python -X utf8 -B eh.py doctor` 和 `python -X utf8 -B eh.py status`。按用户指定的工作位置，在工具目录外建独立的项目。Python 3.10 以上，无第三方 Python 依赖。访问 GitHub 需要开发者自己的 GitHub CLI 登录状态。
+本目录是史诗英雄 1.04 的数据投稿工具。先读 README.md、policy.json。使用 GitHub 时运行 `python -X utf8 -B eh.py doctor` 和 `python -X utf8 -B eh.py status`。按用户指定的工作位置，在工具目录外建独立的项目。Python 3.10 以上，无第三方 Python 依赖。访问 GitHub 需要开发者自己的 GitHub CLI 登录状态。
 
-## 执行顺序
+## 用户选腾讯 CNB 时
+
+先读 CNB.md。使用 python cnb.py doctor 和 python cnb.py status，不要求普通投稿人登录 GitHub。new 用 --account 传入本人 CNB 登录用户名、--module 传入项目短名。用 --fork 仅向本人在 CNB 的 Fork 推送独立分支，或 --export 导出 JSON 走网页。不能把本地预检号当作正式回执。维护者用 review 复核内容、作者和当前有效登记表后，以本次 review_digest 确认并同步。正式编号以 sync 的回执为准。无用户许可不新建令牌、不访问凭据内容。GitHub 和 CNB 姓名相同的账号不能代替彼此。以下步骤的权限、原文授权和提交后核对规则仍适用。
+
+## GitHub 执行顺序
 
 1. 先确认用户给的设计、授权范围、渠道（gao 老高的 DLC，lb 即 LB 英雄包）和模块名。区分新英雄 hero 与全局功能或修复 change。问清真正缺失的内容。用户只要草稿时仅做本地制作，未获准公开时不要发起远端写操作。
 2. 项目标识采用 doctor 返回的小写账号加斜线和英文短名。键已存在且已投稿，用 resume 从远端生成下一版，比较内容后再修改。只有预约且属于本人的项目可在 new 后 sync。新项目用 new，再 reserve 预检。不要使用 0–246 或 255。不要用手填回执、改校验脚本、伪造账号或删除沙盒标记的方式解决冲突。
@@ -15,6 +19,6 @@
 
 ## 工作边界
 
-只向公开库的 devkit-104 开发分支或个人同名 fork 的请求分支提交允许的数据。不要改 main、标签、Release、其他开发者的项目或现有游戏。任何未经验证的内容都只归一个 DLC，工具不自动安装、不启用 DLC，不向主程序写数据。两个 DLC 的启动默认关闭、退出复位、存档隔离属于游戏运行层，需要独立集成验证。
+只向两平台公开库的 devkit-104 开发分支或本人 fork 的请求分支提交允许的数据。不要改 main、标签、Release、其他开发者的项目或现有游戏。任何未经验证的内容都只归一个 DLC，工具不自动安装、不启用 DLC，不向主程序写数据。两个 DLC 的启动默认关闭、退出复位、存档隔离属于游戏运行层，需要独立集成验证。
 
 本目录中 test_*.py 只做离线测试，测试凭据与假头像绝不能代作正式内容。可用 `python -X utf8 -B -m unittest discover -s .` 复核工具。
