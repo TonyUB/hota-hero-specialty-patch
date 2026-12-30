@@ -1,0 +1,75 @@
+{
+  "auto_install": false,
+  "export": {
+    "change": {
+      "checks": {
+        "disabled": "关闭当前渠道后，示例预览仍为 1。",
+        "enabled": "示例预览计数为 3。",
+        "reload": "重读示例时保留原有开关，其他渠道的计数保持原值。"
+      },
+      "kind": "fix",
+      "problem": "模拟预览共有三行，上一版只计入两行。",
+      "proposal": "将模拟预览计数更新为三，用于检查版本替换。",
+      "rollback": "恢复上一版的两行模拟预览。",
+      "rules": [
+        {
+          "after": 3,
+          "before": 2,
+          "event": "demo_preview",
+          "parameter": "sample_count",
+          "scope": "ui"
+        }
+      ],
+      "title": "流程演示 · 校对模拟预览计数"
+    },
+    "mode": "review_only",
+    "review": {
+      "filename": "changes.patch",
+      "sha256": "ef1ca9327910bd33b0739b3f258cb015b70c53b6b9be0c3027e64b93dfea4645",
+      "text": "--- a/review/rules.txt\n+++ b/review/rules.txt\n@@ -1 +1 @@\n-ui.demo_preview.sample_count = 2\n+ui.demo_preview.sample_count = 3\n"
+    },
+    "scope": "dlc_only"
+  },
+  "files": {},
+  "project": {
+    "base": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
+    "channel": "gao",
+    "key": "tonyub/fix-demo",
+    "kind": "change",
+    "version": 2
+  },
+  "receipt": {
+    "base": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
+    "channel": "gao",
+    "key": "tonyub/fix-demo",
+    "kind": "change",
+    "previous": "f9899560880461f14725b01cfb9733dec251a6e39c4da472fa3a9c08da34060c",
+    "slot": null,
+    "ticket": "18c5611ddc6c510addab4521"
+  },
+  "requires_core_upgrade": false,
+  "sandbox": true,
+  "schema": 1,
+  "source": {
+    "checks": {
+      "disabled": "关闭当前渠道后，示例预览仍为 1。",
+      "enabled": "示例预览计数为 3。",
+      "reload": "重读示例时保留原有开关，其他渠道的计数保持原值。"
+    },
+    "kind": "fix",
+    "problem": "模拟预览共有三行，上一版只计入两行。",
+    "proposal": "将模拟预览计数更新为三，用于检查版本替换。",
+    "rollback": "恢复上一版的两行模拟预览。",
+    "rules": [
+      {
+        "after": 3,
+        "before": 2,
+        "event": "demo_preview",
+        "parameter": "sample_count",
+        "scope": "ui"
+      }
+    ],
+    "title": "流程演示 · 校对模拟预览计数"
+  },
+  "status": "review_only"
+}
