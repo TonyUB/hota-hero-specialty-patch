@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "game": "HotA-180-CN-HD",
+  "target": "Dual104",
+  "base_sha256": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
+  "published_zip_sha256": "cae3c1c323976b4e9a6c248deeb0cbbcada2b6444b7daaff7a5f1375ed7a77bf",
+  "occupied": [
+    [
+      0,
+      214,
+      "HotA"
+    ],
+    [
+      215,
+      226,
+      "Epic"
+    ],
+    [
+      227,
+      228,
+      "Gao"
+    ],
+    [
+      229,
+      246,
+      "LB"
+    ]
+  ],
+  "candidates": [
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254
+  ],
+  "never_assign": [
+    255
+  ],
+  "channels": [
+    "gao",
+    "lb"
+  ],
+  "auto_install": false,
+  "playable_new_slots": [],
+  "reserved_days": 7
+}
