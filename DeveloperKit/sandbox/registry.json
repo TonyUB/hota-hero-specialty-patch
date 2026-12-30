@@ -3,12 +3,12 @@
   "entries": {
     "tonyub/probe-a": {
       "channel": "gao",
-      "expires": 1799264414,
+      "expires": 0,
       "kind": "hero",
-      "sha256": null,
+      "sha256": "9694a15e2f20492d128835654283aa49052c1d288df948a70fb1b9924a8e4900",
       "slot": 247,
       "ticket": "d5542d07e89cc5356f5e53ec",
-      "version": 0
+      "version": 1
     },
     "tonyub/probe-b": {
       "channel": "lb",
