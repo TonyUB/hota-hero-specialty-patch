@@ -9,6 +9,15 @@
       "slot": 247,
       "ticket": "d5542d07e89cc5356f5e53ec",
       "version": 0
+    },
+    "tonyub/probe-b": {
+      "channel": "lb",
+      "expires": 1799264417,
+      "kind": "hero",
+      "sha256": null,
+      "slot": 248,
+      "ticket": "b614530a9ac30920acbf6ee0",
+      "version": 0
     }
   },
   "schema": 1
