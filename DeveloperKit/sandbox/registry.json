@@ -1,5 +1,15 @@
 {
-  "schema": 1,
   "base": "f500d77dbbfbfe17644f3af0191194dca8cfebc3aaec9fefb2848562af60ee7e",
-  "entries": {}
+  "entries": {
+    "tonyub/probe-a": {
+      "channel": "gao",
+      "expires": 1799264414,
+      "kind": "hero",
+      "sha256": null,
+      "slot": 247,
+      "ticket": "d5542d07e89cc5356f5e53ec",
+      "version": 0
+    }
+  },
+  "schema": 1
 }
