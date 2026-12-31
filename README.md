@@ -6,13 +6,21 @@
 <img src="assets/credits/creator.png" alt="风和自由" height="23" align="middle">　B站空间：<a href="https://space.bilibili.com/477966023">https://space.bilibili.com/477966023</a><br>
 <a href="#版权声明与发布授权">版权声明与发布授权 / Copyright and release permission</a></p>
 
-<p align="center">《英雄无敌 III：深渊号角》1.8.0 中文 HD 版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 · Chinese HD edition</p>
+<p align="center">《英雄无敌 III：深渊号角》1.8.0 / 1.8.1 汉化高清版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 / 1.8.1 · Chinese HD editions</p>
+
+<!-- 更新启动器时，只替换下一行的 GitHub 下载地址。 -->
+<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.4.zip">下载双版启动器（ZIP） / Download launcher</a></h3>
 
 <p align="center">
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3">下载完整补丁 7z / Full patch</a></strong> · <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397">兼容 ZIP / ZIP edition</a>
-  &nbsp; · &nbsp;
-  <strong><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58">中文主手册（40 页 · PDF）</a></strong>
+  <a href="https://cnb.cool/HOTA-EpicHeroes/hota-hero-specialty-patch/-/git/archive/launcher-104.zip">国内下载 / CNB</a> &nbsp; · &nbsp;
+  <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58">中文主手册（PDF） / Handbook</a>
 </p>
+
+<p align="center">解压后运行 <code>史诗英雄.exe</code>，拖入游戏本体文件夹，点击「启动游戏」即可检查更新。<br>
+Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder. Click 「启动游戏」 to check for updates and play.</p>
+
+<p align="center"><sub>仅限 1.8.0 手动安装 / Manual install for 1.8.0 only &nbsp; · &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3">7z</a> &nbsp; / &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397">ZIP</a><br>
+使用启动器可跳过下方的覆盖安装步骤。 / Launcher users can skip the manual installation steps below.</sub></p>
 
 <p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.04.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
 
