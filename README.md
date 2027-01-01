@@ -9,7 +9,7 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 / 1.8.1 汉化高清版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 / 1.8.1 · Chinese HD editions</p>
 
 <!-- 下载地址与版本号在下一行同步更新。 -->
-<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.7.zip">下载双版启动器 1.4.7（ZIP） / Download launcher</a></h3>
+<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.8.zip">下载双版启动器 1.4.8（ZIP） / Download launcher</a></h3>
 
 <p align="center">
   <a href="https://cnb.cool/HOTA-EpicHeroes/hota-hero-specialty-patch/-/git/archive/launcher-104.zip">国内下载 / CNB</a> &nbsp; · &nbsp;
@@ -46,6 +46,8 @@ Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder.
 **Ⅱ阶露娜** 从自己的魔法书施放火墙不消耗魔法值，伤害加成仍为 25%。火墙持续到战斗结束或被高级驱魔清除。露娜的Ⅱ阶火墙见新版主手册第 13 页。治愈特长的尤兰德与阿斯特拉见第 35 页，幸运特长的马洛迪亚与黛瑞丝见第 36 页。
 
 **LB 英雄包**　启动器版将艾丽斯、安娜贝尔等 18 位英雄独立加入选将名单，保留原版英雄。打开 LB 英雄包即可使用，不要求突破。两位英雄的介绍见新版中文主手册第 37、38 页。
+
+**接收 LB 更新**　使用 1.4.8 或更新版本，将 LB 移到工坊首位并勾选，取消「不更新直接启动」。作者的独立包可含程序和 DLL，首次启用时请核对作者和指纹。每次只运行顺序靠前的可用独立包，其余勾选项仅使用内置内容。
 
 单人场景、随机图在「其它选项…」设置全局功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
@@ -674,6 +676,8 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 **Dual launcher.** When you reselect the same built-in expansions, the launcher reuses verified hero data and portraits. It also skips rereading unchanged media on local NTFS drives. See page 4 of the new handbook for installation and saved games.
 
 Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With both expansions off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens Luna, the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and six returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. At Tier II, Luna can cast Fire Wall for free from her own spellbook. It retains its 25% damage bonus and lasts until the battle ends or Expert Dispel clears it. See page 13 of the updated Chinese handbook for Luna and pages 35–36 for the Cure and Luck specialists.
+
+For LB updates, use launcher 1.4.8 or later with online checks enabled and move LB to the top. Standalone packs may contain executable code. Verify the author and fingerprint before granting trust. Only the first available standalone pack runs, with other selected packs using their built-in content.
 
 In the dual launcher, enable LB’s Hero Pack to add 18 heroes, including Aeris and Anabel, alongside the original roster. No Limit Break is required. See pages 37 and 38 of the updated Chinese handbook. Gao’s DLC is bundled. Enable it in Other Options to switch the Bulwark gold specialist to one wood and one ore per day. Resource artifacts pay only while equipped.
 
