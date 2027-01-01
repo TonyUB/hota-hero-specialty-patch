@@ -1,4 +1,4 @@
-<h1 align="center">史诗英雄 V1.04<br>Epic Heroes V1.04</h1>
+<h1 align="center">史诗英雄 V1.05<br>Epic Heroes V1.05</h1>
 
 <p align="center"><strong>作者 / Author：</strong><img src="assets/credits/author.png" alt="会安魂祈祷的小猫" height="23" align="middle"><br>
 <strong>B站空间：</strong><a href="https://space.bilibili.com/2103403110">https://space.bilibili.com/2103403110</a><br>
@@ -9,20 +9,20 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 / 1.8.1 汉化高清版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 / 1.8.1 · Chinese HD editions</p>
 
 <!-- 下载地址与版本号在下一行同步更新。 -->
-<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.9.zip">下载双版启动器 1.4.9（ZIP） / Download launcher</a></h3>
+<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.05/Epic_Heroes_V1.05_Launcher_1.4.9.zip">下载史诗英雄 1.05（双版启动器 1.4.9 · ZIP） / Download Epic Heroes 1.05</a></h3>
 
 <p align="center">
   <a href="https://cnb.cool/HOTA-EpicHeroes/hota-hero-specialty-patch/-/git/archive/launcher-104.zip">国内下载 / CNB</a> &nbsp; · &nbsp;
-  <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook_1.4.7.pdf">新版中文主手册（PDF） / Chinese handbook</a>
+  <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook_1.4.7.pdf">中文主手册（1.04 参考版 PDF） / Chinese handbook</a>
 </p>
 
 <p align="center">解压后运行 <code>史诗英雄.exe</code>，拖入游戏本体文件夹，启动器会自动识别并显示当前版本。点击「启动游戏」即可检查更新，首次建立副本时可查看进度。<br>
 Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder. The launcher detects and displays the imported version. Click 「启动游戏」 to check for updates and follow the progress bar during first-time setup.</p>
 
-<p align="center"><sub>仅限 1.8.0 手动安装 / Manual install for 1.8.0 only &nbsp; · &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3">7z</a> &nbsp; / &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397">ZIP</a><br>
+<p align="center"><sub>历史版 1.04 手动包 · 仅限 1.8.0 / Legacy 1.04 for 1.8.0 only &nbsp; · &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3">7z</a> &nbsp; / &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397">ZIP</a><br>
 使用启动器无需下载手动包，手动包内保留旧版手册。 / Launcher users can skip these legacy packages.</sub></p>
 
-<p align="center"><a href="CHANGELOG/releases/Epic_Heroes_V1.04.md">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
+<p align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/tag/epic-heroes-v1.05">更新说明 / Release notes</a> · <a href="docs/GLOBAL_OPTIONS.md">全局选项 / Global options</a> · <a href="OLD/README.md">历史版本 / Previous versions</a></p>
 
 <p align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook_1.4.7.pdf"><img src="assets/ui/epic-104.png" alt="史诗英雄 V1.04 游戏主菜单 / Epic Heroes V1.04 main menu" width="560"></a></p>
 
@@ -31,7 +31,11 @@ Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder.
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-**手动安装仅适用于 1.8.0。** 请使用干净的 HotA 1.8.0 汉化 HD 副本。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
+**1.05 正式版**　解压后运行 `史诗英雄.exe`。已用双版启动器的玩家，取消「不更新直接启动」，再点「启动游戏」。更新完成后，大厅和三档门帘显示 1.05，维护工具保留启动器版本 1.4.9。新建游戏默认支持 512 位英雄。
+
+若已在 Windows 里为本体的 `h3hota HD.exe` 指定高性能显卡，运行副本会沿用该偏好。手动为副本选过显卡的玩家保留自己的设置。再次启动时，启动器在本地 NTFS 盘上复用未变更的大型资源校验结果。
+
+**1.04 历史手动包仅适用于 1.8.0。** 请使用干净的 HotA 1.8.0 汉化 HD 副本。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
 如已安装包含法师之戒组件提示和敌军移动范围预览的上一版 1.04，关闭游戏和编辑器后，从整包提取 `h3hota HD.exe` 覆盖同名文件即可。新版中文主手册可单独下载。更早的版本请使用完整包。
 
@@ -47,11 +51,11 @@ Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder.
 
 **LB 英雄包**　启动器版将艾丽斯、安娜贝尔等 18 位英雄独立加入选将名单，保留原版英雄。打开 LB 英雄包即可使用，不要求突破。两位英雄的介绍见新版中文主手册第 37、38 页。
 
-**1.4.9 更新**　修复独立副本路径过长时的选将闪退和独立包存档标记缺失。请先备份原副本，再从「维护工具 → 按存档启动」选择原副本中的 GM1。符合条件时会另存新档。
+**独立包与存档**　修复独立副本路径过长时的选将闪退和独立包存档标记缺失。请先备份原副本，再从「维护工具 → 按存档启动」选择原副本中的 GM1。符合条件时会另存新档。
 
 **接收老高或 LB 的更新**　把要使用的作者移到工坊首位并勾选，取消「不更新直接启动」。独立包可含程序和 DLL，首次启用请核对作者和指纹。同一作者、同一密钥的后续更新自动验证。每次只运行排在最前的可用独立包，其余勾选项只使用内置内容。
 
-单人场景、随机图在「其它选项…」设置全局功能。战役选关时左键点难度棋子。**老高的DLC** 已整合进 1.04，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
+单人场景、随机图在「其它选项…」设置全局功能。战役选关时左键点难度棋子。**老高的DLC** 已随主补丁提供，勾选并确认即可游玩。棱堡薇尔每日改为提供 1 木材和 1 矿石，理财术收入另计。资源宝须装备才有收益。新存档保留建图时的突破阶位和全局选项，之后改动主菜单设置不影响这局游戏。
 
 ## 第一大类  原创英雄
 
@@ -673,13 +677,15 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-**Manual installation for 1.8.0 only.** Use a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If your 1.04 build already includes the Ring of the Magi component list and enemy movement preview, close the game and editors and replace only `h3hota HD.exe` from the archive. You can download the updated Chinese handbook separately. For older builds, install the full archive.
+**Epic Heroes 1.05**　Launch `史诗英雄.exe` and import your game folder. Existing users can clear 「不更新直接启动」 and click 「启动游戏」. The lobby and all three menu screens show 1.05. Maintenance still lists launcher 1.4.9. The game copy inherits the original executable’s Windows high-performance GPU preference and keeps any explicit per-copy choice. Unchanged media on local NTFS drives can reuse cached checks.
+
+**Legacy 1.04 manual installation for 1.8.0 only.** Use a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If your 1.04 build already includes the Ring of the Magi component list and enemy movement preview, close the game and editors and replace only `h3hota HD.exe` from the archive. You can download the updated Chinese handbook separately. For older builds, install the full archive.
 
 **Dual launcher.** When you reselect the same built-in expansions, the launcher reuses verified hero data and portraits. It also skips rereading unchanged media on local NTFS drives. See page 4 of the new handbook for installation and saved games.
 
 Click the orb to cycle through **Off → Limit Break I → Limit Break II → Off**. With both expansions off, the regular HotA roster appears at Off. Tier I unlocks eight original heroes and eligible restricted heroes. Tier II adds the Sunbringers, Klas, Joandane and Vivian and strengthens Luna, the Elf Queen, Kija, Erebus and the Necropolis Lord Haart. Choose a faction and use the page controls to find the returning heroes. The 12 regular gold specialists stay on page two at both tiers. Orange flames mark original heroes and six returning heroes strengthened at Tier I. Blue flames mark heroes added or further strengthened at Tier II. Other orange frames stay orange. Unlocked heroes without changes have no flames. At Tier II, Luna can cast Fire Wall for free from her own spellbook. It retains its 25% damage bonus and lasts until the battle ends or Expert Dispel clears it. See page 13 of the updated Chinese handbook for Luna and pages 35–36 for the Cure and Luck specialists.
 
-**1.4.9 update**　Fixes a hero selection crash on long paths and restores standalone DLC save markers. Back up your original copy. Open the original GM1 in Maintenance to recover eligible saves to a separate file.
+**Standalone DLC and saves**　Fixes a hero selection crash on long paths and restores standalone DLC save markers. Back up your original copy. Open the original GM1 in Maintenance to recover eligible saves to a separate file.
 
 For updates from Gao or LB, enable online checks and move the chosen author to the top. Standalone packs may contain executable code. Verify the author and fingerprint before granting trust. Subsequent updates signed with the same key are verified automatically. Only the first available standalone pack runs. Other selected packs use their built-in content.
 
