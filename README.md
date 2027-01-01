@@ -9,15 +9,15 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 / 1.8.1 汉化高清版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 / 1.8.1 · Chinese HD editions</p>
 
 <!-- 更新启动器时，只替换下一行的 GitHub 下载地址。 -->
-<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.5.zip">下载双版启动器（ZIP） / Download launcher</a></h3>
+<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.6.zip">下载双版启动器（ZIP） / Download launcher</a></h3>
 
 <p align="center">
   <a href="https://cnb.cool/HOTA-EpicHeroes/hota-hero-specialty-patch/-/git/archive/launcher-104.zip">国内下载 / CNB</a> &nbsp; · &nbsp;
   <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58">中文主手册（PDF） / Handbook</a>
 </p>
 
-<p align="center">解压后运行 <code>史诗英雄.exe</code>，拖入游戏本体文件夹，启动器会自动识别并显示当前版本。点击「启动游戏」即可检查更新。<br>
-Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder. The launcher detects and displays the imported version. Click 「启动游戏」 to check for updates and play.</p>
+<p align="center">解压后运行 <code>史诗英雄.exe</code>，拖入游戏本体文件夹，启动器会自动识别并显示当前版本。点击「启动游戏」即可检查更新，首次建立副本时可查看进度。<br>
+Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder. The launcher detects and displays the imported version. Click 「启动游戏」 to check for updates and follow the progress bar during first-time setup.</p>
 
 <p align="center"><sub>仅限 1.8.0 手动安装 / Manual install for 1.8.0 only &nbsp; · &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3">7z</a> &nbsp; / &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397">ZIP</a><br>
 使用启动器可跳过下方的覆盖安装步骤。 / Launcher users can skip the manual installation steps below.</sub></p>
@@ -34,6 +34,8 @@ Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder.
 在干净的 HotA 1.8.0 汉化 HD 副本上安装。7z 和 ZIP 任选一个，内容相同，已含两款编辑器、中文主手册和《老高的DLC》分册。关闭游戏与编辑器，解压至 `h3hota HD.exe` 所在目录，合并同名文件夹并覆盖。
 
 如已安装包含法师之戒组件提示和敌军移动范围预览的上一版 1.04，关闭游戏和编辑器后，从整包提取 `h3hota HD.exe` 覆盖同名文件即可。新版中文主手册可单独下载。更早的版本请使用完整包。
+
+双版启动器已修正元素、塔楼等阵营的选将分页。突破后，原创与解禁英雄优先排在第一页，常规英雄另页显示。乔安黛和薇薇安随Ⅱ阶突破直接出现，无需另开 DLC。
 
 在主菜单点击宝珠切换 **未突破 → 界限突破Ⅰ → 界限突破Ⅱ → 未突破**。关闭老高的DLC时，未突破保留 HotA 选将名单。Ⅰ阶开放八名原创英雄和符合条件的受限英雄。Ⅱ阶再加入挽昼、克拉斯、乔安黛和薇薇安，并强化露娜、埃尔芙、姬嘉、厄瑞玻斯和墓园罗德-哈特。Ⅰ、Ⅱ阶中，原有的 12 名 350 金币特长英雄留在第二页。主手册第 3 页可按姓名跳转至 22 位英雄的介绍。
 
