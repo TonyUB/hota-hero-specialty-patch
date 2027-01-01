@@ -9,15 +9,15 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 / 1.8.1 汉化高清版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 / 1.8.1 · Chinese HD editions</p>
 
 <!-- 更新启动器时，只替换下一行的 GitHub 下载地址。 -->
-<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.4.zip">下载双版启动器（ZIP） / Download launcher</a></h3>
+<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Launcher_1.4.5.zip">下载双版启动器（ZIP） / Download launcher</a></h3>
 
 <p align="center">
   <a href="https://cnb.cool/HOTA-EpicHeroes/hota-hero-specialty-patch/-/git/archive/launcher-104.zip">国内下载 / CNB</a> &nbsp; · &nbsp;
   <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04_Handbook.pdf?v=2847cfcfdf58">中文主手册（PDF） / Handbook</a>
 </p>
 
-<p align="center">解压后运行 <code>史诗英雄.exe</code>，拖入游戏本体文件夹，点击「启动游戏」即可检查更新。<br>
-Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder. Click 「启动游戏」 to check for updates and play.</p>
+<p align="center">解压后运行 <code>史诗英雄.exe</code>，拖入游戏本体文件夹，启动器会自动识别并显示当前版本。点击「启动游戏」即可检查更新。<br>
+Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder. The launcher detects and displays the imported version. Click 「启动游戏」 to check for updates and play.</p>
 
 <p align="center"><sub>仅限 1.8.0 手动安装 / Manual install for 1.8.0 only &nbsp; · &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.7z?v=f202bb980cc3">7z</a> &nbsp; / &nbsp; <a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.04/Epic_Heroes_V1.04.zip?v=cae3c1c32397">ZIP</a><br>
 使用启动器可跳过下方的覆盖安装步骤。 / Launcher users can skip the manual installation steps below.</sub></p>
