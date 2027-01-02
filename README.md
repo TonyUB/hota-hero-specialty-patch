@@ -9,7 +9,7 @@
 <p align="center">《英雄无敌 III：深渊号角》1.8.0 / 1.8.1 汉化高清版<br>Heroes of Might and Magic III · Horn of the Abyss 1.8.0 / 1.8.1 · Chinese HD editions</p>
 
 <!-- 下载地址与版本号在下一行同步更新。 -->
-<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.05/Epic_Heroes_V1.05_Launcher_1.4.9.zip">下载史诗英雄 1.05（双版启动器 1.4.9 · ZIP） / Download Epic Heroes 1.05</a></h3>
+<h3 align="center"><a href="https://github.com/TonyUB/hota-hero-specialty-patch/releases/download/epic-heroes-v1.05/Epic_Heroes_V1.05_Launcher_1.4.9_r151.zip">下载史诗英雄 1.05（双版启动器 1.4.9 r151 · ZIP） / Download Epic Heroes 1.05</a></h3>
 
 <p align="center">
   <a href="https://cnb.cool/HOTA-EpicHeroes/hota-hero-specialty-patch/-/git/archive/launcher-104.zip">国内下载 / CNB</a> &nbsp; · &nbsp;
@@ -31,7 +31,7 @@ Extract the ZIP, run <code>史诗英雄.exe</code> and drag in your game folder.
 <details name="section" open>
 <summary><strong>🔴 中文说明</strong></summary>
 
-**1.05 正式版**　解压后运行 `史诗英雄.exe`。已用双版启动器的玩家，取消「不更新直接启动」，再点「启动游戏」。更新完成后，大厅和三档门帘显示 1.05，维护工具保留启动器版本 1.4.9。新建游戏默认支持 512 位英雄。
+**1.05 正式版**　解压后运行 `史诗英雄.exe`。已用双版启动器的玩家，取消「不更新直接启动」，再点「启动游戏」。更新完成后，大厅和三档门帘显示 1.05，维护工具显示 1.4.9，更新序号为 r151。主更新重启后会继续加载已勾选的独立包，无需再次启动。新建游戏默认支持 512 位英雄。
 
 若已在 Windows 里为本体的 `h3hota HD.exe` 指定高性能显卡，运行副本会沿用该偏好。手动为副本选过显卡的玩家保留自己的设置。再次启动时，启动器在本地 NTFS 盘上复用未变更的大型资源校验结果。
 
@@ -677,7 +677,7 @@ H = HotA 1.8.0 原生结算：每达到一个完整的 (8−n) 英雄等级区�
 <details name="section">
 <summary><strong>🔵 English Description</strong></summary>
 
-**Epic Heroes 1.05**　Launch `史诗英雄.exe` and import your game folder. Existing users can clear 「不更新直接启动」 and click 「启动游戏」. The lobby and all three menu screens show 1.05. Maintenance still lists launcher 1.4.9. The game copy inherits the original executable’s Windows high-performance GPU preference and keeps any explicit per-copy choice. Unchanged media on local NTFS drives can reuse cached checks.
+**Epic Heroes 1.05**　Launch `史诗英雄.exe` and import your game folder. Existing users can clear 「不更新直接启动」 and click 「启动游戏」. The lobby and all three menu screens show 1.05. Maintenance lists launcher 1.4.9 r151. Selected standalone packs now load on the first launch after a core update. The game copy inherits the original executable’s Windows high-performance GPU preference and keeps any explicit per-copy choice. Unchanged media on local NTFS drives can reuse cached checks.
 
 **Legacy 1.04 manual installation for 1.8.0 only.** Use a clean copy of HotA 1.8.0 Chinese HD. Choose either archive. Both include the two editors, the Chinese handbook and a guide to Gao’s DLC. Close the game and editors, extract to the folder containing `h3hota HD.exe` and merge the folders. If your 1.04 build already includes the Ring of the Magi component list and enemy movement preview, close the game and editors and replace only `h3hota HD.exe` from the archive. You can download the updated Chinese handbook separately. For older builds, install the full archive.
 
